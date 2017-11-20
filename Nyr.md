@@ -1,13 +1,13 @@
-#Lore
+# Lore
 
-#Facts
+# Facts
 
-#Coordinates 
+# Coordinates 
 
-#Points of Interests
+# Points of Interests
 
-#Quests
+# Quests
 
-#Pokemon spawners & EV spots
+# Pokemon spawners & EV spots
 
-#Shopkeeper Inventory
+# Shopkeeper Inventory
