@@ -1,7 +1,9 @@
 # Lore
+The ‘Last of the Kingdoms’ still sits upon its elevated perch, looking down on all others, at least that’s how most others see them. In truth, Highrifters are taught to ‘rise above’ petty arguments, see the brighter side of things, and generally have a more positive outlook on life. This of course, annoys most other citizens of Vanha.
+It has recently adopted its current tradition from the ruined town of Ner-gal, moving from flying pokemon to dragons. Striding to rise above all others within Vanha is a way of life for those that reside here. Highrift has the most citizens per city that become warriors and fight to protect The Bastion.
 
 ### Unique Areas
-Highrift rests upon a giant mountain, overlooking the ocean. The residents built their homes either on the mountains, or on the cliffs. There is a cave underneath Highrift that leads into the ocean. The gym itself is a castle resting on the peak of the mountain.
+
 ### Quests
 
 ## Notable Features
