@@ -29,9 +29,9 @@
 * TM108: Counter
 
 #### Minecraft Items
-Acacia
-Stone Brick
-Chisel Stone Brick
-Mossy Stone Brick
-Cracked Stone Brick
-Brick
+* Acacia
+* Stone Brick
+* Chisel Stone Brick
+* Mossy Stone Brick
+* Cracked Stone Brick
+* Brick
