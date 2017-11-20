@@ -12,4 +12,8 @@
 ## Shopkeepers
 ## Unique Areas
 
-# Shopkeeper Inventory
+# Economy
+## Pokeballs
+## Blocks
+## Poke Items
+## Minecraft Items
