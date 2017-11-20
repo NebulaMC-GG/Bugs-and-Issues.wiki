@@ -5,14 +5,15 @@ The town has grown to encompass all the nearby islands. The main island has a la
  
 Here you will find a wide variety Pokemon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokemon to roam freely. This is another reason new trainers like to start here.
 
-# Facts
+## Quests
 
-# Coordinates 
+# Notable Features
+##NPCs 
+##EV Training Spots
+
+# Coordinates
+##Connecting Roads
 
 # Points of Interests
-
-# Quests
-
-# Pokemon spawners & EV spots
 
 # Shopkeeper Inventory
