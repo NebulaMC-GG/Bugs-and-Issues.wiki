@@ -8,7 +8,7 @@
 - Tesla:
 - Highrift:
 
-#Gym Info
+# Gym Info
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Steel - Challenger's max level: 35
 - Kuan-Ti: Fighting - Challenger's max level: 45
