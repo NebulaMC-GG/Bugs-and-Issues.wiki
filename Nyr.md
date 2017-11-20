@@ -1,12 +1,12 @@
 # Lore
-## Unique Areas
-## Quests
+### Unique Areas
+### Quests
 
-# Notable Features
-## NPCs 
-## EV Training Spots
+## Notable Features
+### NPCs 
+### Pokémon Spawning
 
-# Economy
-## Shopkeepers
-### Pixelmon Items
-### Minecraft Items
+## Economy
+### Shopkeepers
+#### Pixelmon Items
+#### Minecraft Items
