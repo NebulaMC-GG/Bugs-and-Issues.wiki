@@ -1,7 +1,7 @@
 # Lore
 
 ### Unique Areas
-
+Tesla is the city of light, built in a savannah, there are many inns and businesses in this city. There is the ocean to the east, and a space station to the south. 
 ### Quests
 
 ## Notable Features
