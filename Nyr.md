@@ -20,6 +20,15 @@ pleb stuff only
 ### Shopkeepers
 they bought their own island
 #### Pixelmon Items
-pokéballs and pokéviagra
+Potion
+Super Potion
+Hyper Potion
+Full Heal
+Revive
+Poke Ball
+Great Ball
+Ultra Ball
+Nest Ball
 #### Minecraft Items
-dirt. sand. not diamonds.
+Dark Oak Wood
+>>food
