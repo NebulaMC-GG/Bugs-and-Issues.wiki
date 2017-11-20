@@ -8,11 +8,11 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 ## Quests
 
 # Notable Features
-##NPCs 
-##EV Training Spots
+## NPCs 
+## EV Training Spots
 
 # Coordinates
-##Connecting Roads
+## Connecting Roads
 
 # Points of Interests
 
