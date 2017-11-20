@@ -4,13 +4,11 @@
 # Notable Features
 ## NPCs 
 ## EV Training Spots
+## Shopkeepers
+## Unique Areas
 
 # Coordinates
 ## Connecting Roads
-
-# Points of Interests
-## Shopkeepers
-## Unique Areas
 
 # Economy
 ## Pokeballs
