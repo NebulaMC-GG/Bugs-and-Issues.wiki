@@ -1,9 +1,8 @@
 # Lore
-Nyr is where those battle weary humans first crossed over into this realm. Because of this it is the traditional starting point in most trainer’s career. Discovered over a century ago by a young woman the town is named after.
- 
-The town has grown to encompass all the nearby islands. The main island has a large tree in its center. This is where most trainers start their path. Nearby islands have also been converted to help these new trainers. With bustling PokeCenter and Marts encompassing them.
- 
-Here you will find a wide variety Pokemon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokemon to roam freely. This is another reason new trainers like to start here.
+Nyr is the home where battle weary humans first crossed over into this realm. Because of this, it is the traditional starting point in most trainer’s careers. Discovered over a century ago by a young woman, the town is named in her honor and name.
+Nyr has grown to encompass all the nearby islands within its grasp. The main island has a large tree in its center. This is known to be where most trainers start on their path. Nearby islands have also been converted to help these new trainers, as they provide the inhabitants with many adventurous tales. With bustling PokeCenter and Marts dotting the islands, it greets the trainers with open arms.
+Here you will find a wide variety Pokemon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokemon to roam freely, just another reason it is the perfect place for new trainers.
+
 
 ### Unique Areas
 big tree
