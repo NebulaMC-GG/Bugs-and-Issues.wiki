@@ -1,7 +1,9 @@
 # Lore
+The ‘City of the Future’ is here today! Grown on the back of scientists and the businessmen that exploit them, the city’s sprawling skyscrapers are a testament of what men can do when they don’t care about the people ‘below’ them. Filled with greed the city runs on a clock of deadlines and vile experiments.
+A new trend has hit the city, that for forecasting the future. It has taken such a hold of the city that the gym has moved from its former Electricity plant to the Observatory. Even the typing was changed, due to back alley deals and a few other underhanded methods, to Psychic.
 
 ### Unique Areas
-Tesla is the city of light, built in a savannah, there are two inns and a few businesses in this city. There is the ocean to the east, and a space station to the south. 
+ 
 ### Quests
 
 ## Notable Features
