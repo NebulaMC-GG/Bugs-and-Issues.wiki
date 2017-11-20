@@ -7,9 +7,6 @@
 ## Shopkeepers
 ## Unique Areas
 
-# Coordinates
-## Connecting Roads
-
 # Economy
 ## Pokeballs
 ## Blocks
