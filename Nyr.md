@@ -20,15 +20,15 @@ pleb stuff only
 ### Shopkeepers
 they bought their own island
 #### Pixelmon Items
-Potion
-Super Potion
-Hyper Potion
-Full Heal
-Revive
-Poke Ball
-Great Ball
-Ultra Ball
-Nest Ball
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
+* Poke Ball
+* Great Ball
+* Ultra Ball
+* Nest Ball
 #### Minecraft Items
-Dark Oak Wood
->>food
+* Dark Oak Wood
+* >>food
