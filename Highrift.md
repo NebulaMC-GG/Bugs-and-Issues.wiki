@@ -15,5 +15,22 @@ Highrift rests upon a giant mountain, overlooking the ocean. The residents built
 ### Shopkeepers
 
 #### Pixelmon Items
+* Poke Ball
+* Great Ball
+* Ultra Ball
+* Heal Ball
+* Luxury Ball
+* Dawn Stone
+* TM82: Dragon Tail
+* TM112: Dragon Rage
+* TM137: Dragon Breath
+* TM155: Roost
+* TM88: Pluck
+* TM40: Aerial Ace
 
 #### Minecraft Items
+* Wool
+* Jukebox
+* Glowstone
+* Bookshelf
+* Podzol
