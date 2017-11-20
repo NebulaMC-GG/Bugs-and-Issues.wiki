@@ -1,4 +1,6 @@
 # Lore
+Once a simple oasis used as a camping site for ore hauling caravans, this ‘Jewel of the Desert’ has grown into a sprawling town. Traditionally it is the first gym town trainers encounter on their journey, the gym leaders here tend to be the busiest of their kind. However, they are also known for their words of wisdom and helpful tips that last throughout a trainer’s career. Formerly, the Gym was based around Fire type pokemon. This has changed recently, however the old tradition of the guarding the Everlasting Flame beneath the gym is still carried out by former Fire gym leaders.
+Centered on the oasis waters, the town consists of an Inn and several stores. The Gym is located on the North edge of town near the PokeCenter. Recently there has been a discovery of ruins within the town. As of this writing they are still being excavated and studied.
 
 ### Unique Areas
 
