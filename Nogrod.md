@@ -10,7 +10,9 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ### NPCs 
 
 ### Pokémon Spawning
-
+Hitmontop - 2 SPECIAL DEFENSE EV
+Lunatone - 2 SPECIAL ATTACK EV
+Machop - 1 ATTACK EV
 ## Economy
 
 ### Shopkeepers
