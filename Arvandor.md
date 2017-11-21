@@ -11,7 +11,9 @@ While there have been disputes that crop up from time to time, they tend to be h
 ### NPCs 
 
 ### Pokémon Spawning
-
+Bellsprout - 1 ATTACK EV
+Caterpie - 1 HEALTH POINT EV
+Gloom - 2 SPECIAL ATTACK EV
 ## Economy
 
 ### Shopkeepers
