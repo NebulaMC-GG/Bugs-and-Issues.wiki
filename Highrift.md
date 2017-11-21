@@ -19,6 +19,11 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
