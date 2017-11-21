@@ -11,7 +11,12 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ### NPCs 
 
 ### Pokémon Spawning
-
+* Solrock - 2 ATTACK EV
+* Dugtrio - 2 SPEED EV
+* Graveler - 2 DEFENSE EV
+* Aipom - 1 SPEEC EV
+* Trapinch - 1 ATTACK EV
+* Numel - 1 SPECIAL ATTACK EV
 ## Economy
 
 ### Shopkeepers
