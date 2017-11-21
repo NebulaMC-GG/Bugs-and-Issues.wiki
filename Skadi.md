@@ -19,6 +19,11 @@ Then came the war of the three birds. Shadara took the brunt of this war as the 
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
