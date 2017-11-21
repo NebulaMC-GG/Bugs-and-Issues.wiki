@@ -11,9 +11,9 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ### NPCs 
 
 ### Pokémon Spawning
-Growlithe - 1 ATTACK EV
-Girafarig - 2 SPECIAL ATTACK EV
-Phanpy - 1 HEALTH POINT EV
+* Growlithe - 1 ATTACK EV
+* Girafarig - 2 SPECIAL ATTACK EV
+* Phanpy - 1 HEALTH POINT EV
 ## Economy
 
 ### Shopkeepers
