@@ -13,7 +13,7 @@ too many resurrecteed npcs
 ### NPCs 
 old dude by the bridge
 ### Pokémon Spawning
-Slowpoke - 1 HEALTH POINT EV
+* Slowpoke - 1 HEALTH POINT EV
 * Yanma - 1 SPEED EV
 * Magikarp - 1 SPEED EV
 * Ratatta - 1 SPEED EV
