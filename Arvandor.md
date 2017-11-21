@@ -19,6 +19,11 @@ While there have been disputes that crop up from time to time, they tend to be h
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
