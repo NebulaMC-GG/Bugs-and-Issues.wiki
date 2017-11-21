@@ -11,7 +11,9 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 ### NPCs 
 
 ### Pokémon Spawning
-
+* Pikachu - 2 SPEED EV
+* Togetic - 2 SPECIAL DEFENSE EV
+* Pineco - 1 DEFENSE EV
 ## Economy
 
 ### Shopkeepers
