@@ -18,6 +18,11 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
