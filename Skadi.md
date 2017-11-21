@@ -11,7 +11,9 @@ Then came the war of the three birds. Shadara took the brunt of this war as the 
 ### NPCs 
 
 ### Pokémon Spawning
-
+* Mareep - 1 SPECIAL ATTACK EV
+* Swinub - 1 ATTACK EV
+* Spheal - 1 HEALTH POINT EV
 ## Economy
 
 ### Shopkeepers
