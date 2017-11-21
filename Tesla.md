@@ -19,6 +19,11 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
