@@ -12,7 +12,10 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### NPCs 
 
 ### Pokémon Spawning
-
+* Phanpy - 1 HEALTH POINT EV
+* Machop - 1 ATTACK EV
+* Graveler - 1 DEFENSE EV
+* Golduck - 2 SPECIAL ATTACK EV
 ## Economy
 
 ### Shopkeepers
