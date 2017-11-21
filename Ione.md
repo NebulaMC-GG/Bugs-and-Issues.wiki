@@ -20,6 +20,11 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
