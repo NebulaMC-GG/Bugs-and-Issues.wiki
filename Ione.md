@@ -12,7 +12,9 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 ### NPCs 
 
 ### Pokémon Spawning
-
+* Tentcool - 1 SPECIAL DEFENSE EV
+* Marill - 2 HEALTH POINT EV
+* Poliwag - 1 SPEED EV
 ## Economy
 
 ### Shopkeepers
