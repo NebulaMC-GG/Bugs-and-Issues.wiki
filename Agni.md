@@ -22,6 +22,11 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
