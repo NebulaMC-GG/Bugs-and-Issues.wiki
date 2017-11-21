@@ -13,7 +13,14 @@ too many resurrecteed npcs
 ### NPCs 
 old dude by the bridge
 ### Pokémon Spawning
-slowpoke kingdom
+Slowpoke - 1 HEALTH POINT EV
+* Yanma - 1 SPEED EV
+* Magikarp - 1 SPEED EV
+* Ratatta - 1 SPEED EV
+* Oddish - 1 SPECIAL ATTACK EV
+* Caterpie - 1 HEALTH POINT EV
+* Weedle - 1 SPEED EV
+* Murkrow - 1 SPEED EV
 ## Economy
 pleb stuff only
 ### Shopkeepers
