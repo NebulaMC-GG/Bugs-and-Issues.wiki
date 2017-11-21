@@ -21,6 +21,11 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### Shopkeepers
 
 #### Pixelmon Items
+* Potion
+* Super Potion
+* Hyper Potion
+* Full Heal
+* Revive
 * Poke Ball
 * Great Ball
 * Ultra Ball
