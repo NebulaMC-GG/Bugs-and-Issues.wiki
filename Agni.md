@@ -22,23 +22,23 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Repeat Ball
-* Fast Ball
-* Fire Stone
-* TM37: Sandstorm
-* TM28: Dig
-* TM138: Mud-Slap
-* TM43: Flame Charge
-* TM11: Sunny Day
-* TM61: Will O Wisp
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Repeat Ball - ₽100
+* Fast Ball - ₽100
+* Fire Stone - ₽3000
+* TM37: Sandstorm - ₽7500
+* TM28: Dig - ₽2500
+* TM138: Mud-Slap - ₽
+* TM43: Flame Charge - ₽5000
+* TM11: Sunny Day - ₽7500
+* TM61: Will O Wisp - ₽7500
 
 #### Minecraft Items
 * Sandstone
