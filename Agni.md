@@ -35,7 +35,7 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 * Fire Stone - ₽3000
 * TM37: Sandstorm - ₽7500
 * TM28: Dig - ₽2500
-* TM138: Mud-Slap - ₽
+* TM138: Mud-Slap - ₽2500
 * TM43: Flame Charge - ₽5000
 * TM11: Sunny Day - ₽7500
 * TM61: Will O Wisp - ₽7500
