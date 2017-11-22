@@ -41,9 +41,9 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 * TM61: Will O Wisp - ₽7500
 
 #### Minecraft Items
-* Sandstone
-* Red Sandstone
-* Glass
-* Hard Clay
-* Cactus
-* Terracotta
+* Sandstone - ₽25
+* Red Sandstone - ₽400
+* Glass - ₽20
+* Hard Clay - ₽5
+* Cactus - ₽9
+* Terracotta - ₽25
