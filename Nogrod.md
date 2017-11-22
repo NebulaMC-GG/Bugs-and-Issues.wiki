@@ -18,22 +18,22 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Heavy Ball
-* Timer Ball
-* TM74: Gyro Ball
-* TM69: Rock Polish
-* TM23: Smack Down
-* TM129: Rollout
-* TM94: Rock Smash
-* TM39: Rock Tomb
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Heavy Ball - ₽100
+* Timer Ball - ₽100
+* TM74: Gyro Ball - ₽15000
+* TM69: Rock Polish - ₽7500
+* TM23: Smack Down - ₽5000
+* TM129: Rollout - ₽2500
+* TM94: Rock Smash - ₽2500
+* TM39: Rock Tomb - ₽5000
 
 #### Minecraft Items
 * Stone
