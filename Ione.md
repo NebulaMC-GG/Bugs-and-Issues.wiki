@@ -14,7 +14,7 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 
 * Remember To Exercise
 
-*Where the Grass is Greener Ch4
+* Where the Grass is Greener Ch4
 ## Notable Features
 
 ### NPCs 
