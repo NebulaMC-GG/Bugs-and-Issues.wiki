@@ -4,7 +4,17 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ### Unique Areas
 
 ### Quests
+*As Iron Sharpens Iron
 
+*Bump in the Night
+
+*MinerTech 5000
+
+*New in Town 
+
+*The Steel Curtain
+
+*Where the Grass is Greener Ch2
 ## Notable Features
 
 ### NPCs 
