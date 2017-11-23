@@ -36,12 +36,12 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 * TM39: Rock Tomb - ₽5000
 
 #### Minecraft Items
-* Stone
-* Granite
-* Andesite
-* Diorite
-* Iron
-* Gold
-* Coal
-* Lapis
-* Anvil
+* Stone - ₽3
+* Granite - ₽3
+* Andesite - ₽3
+* Diorite - ₽3
+* Iron - ₽25
+* Gold - ₽30
+* Coal - ₽3
+* Lapis - ₽9
+* Anvil - ₽775
