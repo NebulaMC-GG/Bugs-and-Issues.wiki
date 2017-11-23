@@ -6,7 +6,15 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### Unique Areas
 
 ### Quests
+*Cherry Blossoms
 
+*_Enter the Dojo_
+
+*Lost at Sea 
+
+*Man and Mankey
+
+*Mindless Traveler Ch2
 ## Notable Features
 
 ### NPCs 
