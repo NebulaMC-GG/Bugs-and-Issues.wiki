@@ -5,15 +5,15 @@ While there have been disputes that crop up from time to time, they tend to be h
 ### Unique Areas
 
 ### Quests
-*_Flute of the Pure Note_
+* _Flute of the Pure Note_
 
-*Mindless Traveler Ch4
+* Mindless Traveler Ch4
 
-*Much Needed Supplies
+* Much Needed Supplies
 
-*_Passion is Key_
+* _Passion is Key_
 
-*_The Water Beast_
+* _The Water Beast_
 
 *Where the Grass Is Greener Ch4
 ## Notable Features
