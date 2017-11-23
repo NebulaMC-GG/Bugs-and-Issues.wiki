@@ -6,7 +6,7 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 
 ### Unique Areas
 big tree
-### Quests
+### Quests 
 too many resurrecteed npcs
 ## Notable Features
 ... big tree
