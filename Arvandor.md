@@ -15,7 +15,7 @@ While there have been disputes that crop up from time to time, they tend to be h
 
 * _The Water Beast_
 
-*Where the Grass Is Greener Ch4
+* Where the Grass Is Greener Ch4
 ## Notable Features
 
 ### NPCs 
