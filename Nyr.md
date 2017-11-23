@@ -7,15 +7,15 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 ### Unique Areas
 big tree
 ### Quests 
-*Bright New Day
+* Bright New Day
 
-*Murkrow Invasion
+* Murkrow Invasion
 
-*The Pirate's Treasure
+* The Pirate's Treasure
 
-*The Trainer's Way of Life
+* The Trainer's Way of Life
 
-*The Woodworker
+* The Woodworker
 ## Notable Features
 ... big tree
 ### NPCs 
