@@ -9,15 +9,15 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ## Notable Features
 
 ### NPCs 
-*A Madman's Magnum Opus
+* A Madman's Magnum Opus
 
-*_Bits and Bobs_
+* _Bits and Bobs_
 
-*_Crime Doesn't Pay_
+* _Crime Doesn't Pay_
+ 
+* Electric Mouse
 
-*Electric Mouse
-
-*Porygon's Conundrum
+* Porygon's Conundrum
 
 *Teleportal
 ### Pokémon Spawning
