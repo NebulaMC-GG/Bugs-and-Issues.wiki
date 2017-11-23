@@ -45,8 +45,8 @@ While there have been disputes that crop up from time to time, they tend to be h
 * TM159: Silver Wind
 
 #### Minecraft Items
-* Birch Wood
-* Oak Wood
-* Jungle Wood
-* Slime Ball
-* Flower Pot
+* Birch Wood - ₽10
+* Oak Wood - ₽10
+* Jungle Wood - ₽10
+* Slime Ball - ₽100
+* Flower Pot - ₽10
