@@ -36,5 +36,5 @@ they bought their own island
 * Ultra Ball
 * Nest Ball
 #### Minecraft Items
-* Dark Oak Wood
+* Dark Oak Wood- ₽10
 * >>food
