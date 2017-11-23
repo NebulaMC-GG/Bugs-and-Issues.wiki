@@ -5,13 +5,13 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 ### Unique Areas
 
 ### Quests
-*Floral Attraction
+* Floral Attraction
 
-*Mailman
+* Mailman
 
-*The Road to Victory
+* The Road to Victory
 
-*Where the Grass is Greener Ch4
+* Where the Grass is Greener Ch4
 ## Notable Features
 
 ### NPCs 
