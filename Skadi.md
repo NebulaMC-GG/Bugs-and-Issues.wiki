@@ -38,8 +38,8 @@ Then came the war of the three birds. Shadara took the brunt of this war as the 
 * TM128: Curse
 
 #### Minecraft Items
-* Ice
-* Packed Ice
-* Snow
-* Spruce Wood
+* Ice - ₽20
+* Packed Ice - ₽100
+* Snow - ₽50
+* Spruce Wood - ₽10
 
