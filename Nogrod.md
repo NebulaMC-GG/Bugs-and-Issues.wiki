@@ -14,7 +14,7 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 
 *The Steel Curtain
 
-*Where the Grass is Greener Ch2
+*Where the Grass is Greener Ch1
 ## Notable Features
 
 ### NPCs 
