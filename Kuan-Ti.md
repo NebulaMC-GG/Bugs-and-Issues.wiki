@@ -40,9 +40,9 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 * TM108: Counter
 
 #### Minecraft Items
-* Acacia
-* Stone Brick
-* Chisel Stone Brick
-* Mossy Stone Brick
-* Cracked Stone Brick
-* Brick
+* Acacia - ₽10
+* Stone Brick - ₽3
+* Chisel Stone Brick - ₽3
+* Mossy Stone Brick - ₽3
+* Cracked Stone Brick - ₽3
+* Brick - ₽15
