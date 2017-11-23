@@ -5,15 +5,15 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ### Unique Areas
 
 ### Quests
-*_Avenging Flames_
+* _Avenging Flames_
 
-*Cheery Trainer
+* Cheery Trainer
 
-*The Mindless Trainer Ch1
+* The Mindless Trainer Ch1
 
-*Sand Must Flow
+* Sand Must Flow
 
-*The Way of the Gym
+* The Way of the Gym
 
 ## Notable Features
 
