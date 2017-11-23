@@ -38,11 +38,11 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 * TM151: Shock Wave
 
 #### Minecraft Items
-* Redstone
-* Daylight Sensor
-* Rail
-* Concrete
-* Minecart
-* Redstone Repeater
-* Trapped Chest
-* Redstone Lamp
+* Redstone - ₽6
+* Daylight Sensor - ₽50
+* Rail - ₽9
+* Concrete - ₽25
+* Minecart - ₽125
+* Redstone Repeater - ₽30
+* Trapped Chest - ₽50
+* Redstone Lamp - ₽60
