@@ -5,7 +5,15 @@ Then came the war of the three birds. Shadara took the brunt of this war as the 
 ### Unique Areas
 
 ### Quests
+*Heartfelt Gift
 
+*_The Monarch's Gift_
+
+*Pickaxe for a Miner
+
+*Where the Grass is Greener Ch2
+
+*Winged Nightmare
 ## Notable Features
 
 ### NPCs 
