@@ -39,8 +39,8 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 * TM156: Brine
 
 #### Minecraft Items
-* Prismarine
-* Sponge
-* Sea Lantern
-* Ink Sac
-* Quartz
+* Prismarine - ₽3
+* Sponge - ₽0
+* Sea Lantern - ₽250
+* Ink Sac - ₽9
+* Quartz - ₽50
