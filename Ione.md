@@ -6,7 +6,15 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 ### Unique Areas
 
 ### Quests
+*Chatot Chatter
 
+*Icy Reception
+
+*Mindless Traveler Ch3
+
+*Remember To Exercise
+
+*Where the Grass is Greener Ch4
 ## Notable Features
 
 ### NPCs 
