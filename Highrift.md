@@ -44,7 +44,7 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 * TM40: Aerial Ace
 
 #### Minecraft Items
-* Wool -₽9
+* Wool - ₽9
 * Jukebox - ₽150
 * Glowstone - ₽30
 * Bookshelf - ₽75
