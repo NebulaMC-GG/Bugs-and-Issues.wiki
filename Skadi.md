@@ -27,23 +27,23 @@ Then came the war of the three birds. Shadara took the brunt of this war as the 
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Dusk Ball
-* Quick Ball
-* Dusk Stone
-* TM07: Hail
-* TM79: Frost Breath
-* TM161: Avalanche
-* TM01: Hone Claws
-* TM12: Taunt
-* TM128: Curse
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Dusk Ball - ₽150
+* Quick Ball - ₽150
+* Dusk Stone - ₽3000
+* TM07: Hail - ₽7500
+* TM79: Frost Breath - ₽7500
+* TM161: Avalanche - ₽7500
+* TM01: Hone Claws - ₽5000
+* TM12: Taunt - ₽7500
+* TM128: Curse - ₽7500
 
 #### Minecraft Items
 * Ice - ₽20
