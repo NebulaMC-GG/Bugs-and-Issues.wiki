@@ -29,23 +29,23 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Premier Ball
-* Safari Ball
-* Shiny Stone
-* TM08: Bulk Up
-* TM107: Submission
-* TM31: Brick Break
-* TM52: Focus Punch
-* TM143: Detect
-* TM108: Counter
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Premier Ball - ₽100
+* Safari Ball - ₽100
+* Shiny Stone - ₽3000
+* TM08: Bulk Up - ₽7500
+* TM107: Submission - ₽2500
+* TM31: Brick Break - ₽15000
+* TM52: Focus Punch - ₽7500
+* TM143: Detect - ₽15000
+* TM108: Counter - ₽5000
 
 #### Minecraft Items
 * Acacia - ₽10
