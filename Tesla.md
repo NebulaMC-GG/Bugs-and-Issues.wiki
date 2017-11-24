@@ -29,23 +29,23 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Lure Ball
-* Friend Ball
-* Thunder Stone
-* TM16: Light Screen
-* TM33: Reflect
-* TM124: Psywave
-* TM73: Thunder Wave
-* TM57: Charge Beam
-* TM151: Shock Wave
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Lure Ball - ₽100
+* Friend Ball - ₽100
+* Thunder Stone - ₽3000
+* TM16: Light Screen - ₽7500
+* TM33: Reflect - ₽7500
+* TM124: Psywave - ₽5000
+* TM73: Thunder Wave - ₽15000
+* TM57: Charge Beam - ₽7500
+* TM151: Shock Wave - ₽
 
 #### Minecraft Items
 * Redstone - ₽6
