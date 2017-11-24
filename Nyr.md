@@ -17,7 +17,17 @@ big tree
 
 * The Woodworker
 ## Notable Features
-... big tree
+A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as…
+
+* A large tree overshadowing the main island,
+
+* Two large crystal caves,
+
+* Large mushrooms around the base of the tree,
+
+* Multicolored wisps circling the island
+
+
 ### NPCs 
 old dude by the bridge
 ### Pokémon Spawning
