@@ -29,30 +29,30 @@ While there have been disputes that crop up from time to time, they tend to be h
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Moon Ball
-* Love Ball
-* Leaf Stone
-* Sun Stone
-* Pomeg Berry
-* Kelpsy Berry
-* Qualot Berry
-* Hondew Berry
-* Grepa Berry
-* Tamato Berry
-* TM86: Grass Knot
-* TM76: Struggle Bug
-* TM111: Mega Drain
-* TM150: Bullet Seed
-* TM146: Fury Cutter
-* TM159: Silver Wind
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Moon Ball - ₽150
+* Love Ball - ₽100
+* Leaf Stone - ₽3000
+* Sun Stone - ₽3000
+* Pomeg Berry - ₽500
+* Kelpsy Berry - ₽500
+* Qualot Berry - ₽500
+* Hondew Berry - ₽500
+* Grepa Berry - ₽500
+* Tamato Berry - ₽500
+* TM86: Grass Knot - ₽7500
+* TM76: Struggle Bug - ₽5000
+* TM111: Mega Drain - ₽5000
+* TM150: Bullet Seed - ₽7500
+* TM146: Fury Cutter - ₽2500
+* TM159: Silver Wind - ₽7500
 
 #### Minecraft Items
 * Birch Wood - ₽10
