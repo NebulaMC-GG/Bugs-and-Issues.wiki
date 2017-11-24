@@ -34,15 +34,15 @@ pleb stuff only
 ### Shopkeepers
 they bought their own island
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Nest Ball
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Nest Ball - ₽100
 #### Minecraft Items
 * Dark Oak Wood- ₽10
 * >>food
