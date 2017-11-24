@@ -28,23 +28,23 @@ Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. T
 ### Shopkeepers
 
 #### Pixelmon Items
-* Potion
-* Super Potion
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball
-* Ultra Ball
-* Dive Ball
-* Net Ball
-* Water Stone
-* TM45: Attract
-* TM42: Facade
-* TM54: False Swipe
-* TM18: Rain Dance
-* TM149: Water Pulse
-* TM156: Brine
+* Potion - ₽50
+* Super Potion - ₽100
+* Hyper Potion - ₽200
+* Full Heal - ₽100
+* Revive - ₽500
+* Poke Ball - ₽75
+* Great Ball - ₽150
+* Ultra Ball - ₽300
+* Dive Ball - ₽100
+* Net Ball - ₽100
+* Water Stone - ₽3000
+* TM45: Attract - ₽5000
+* TM42: Facade - ₽7500
+* TM54: False Swipe - ₽15000
+* TM18: Rain Dance - ₽7500
+* TM149: Water Pulse - ₽7500
+* TM156: Brine - ₽7500
 
 #### Minecraft Items
 * Prismarine - ₽3
