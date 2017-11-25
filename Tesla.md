@@ -3,7 +3,8 @@ The ‘City of the Future’ is here today! Grown on the back of scientists and 
 A new trend has hit the city, that for forecasting the future. It has taken such a hold of the city that the gym has moved from its former Electricity plant to the Observatory. Even the typing was changed, due to back alley deals and a few other underhanded methods, to Psychic.
 
 ### Unique Areas
- 
+ Tesla’s colorful scheme accompanied by the clay mountains it sits on, creates a city of radiant skyscrapers, among other features it incorporate a large observatory housing the town gym, sky tubes linking up the skyscrapers, a spring of water found in a neighboring mountain as well as a budding space center
+
 ### Quests
 
 ## Notable Features
