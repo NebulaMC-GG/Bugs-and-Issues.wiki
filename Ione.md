@@ -4,6 +4,7 @@ On the outside Ione is perfection, however that ‘perfection’ covers up a rot
 Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. This is silly as we could crush those low born muck dwellers in mere seconds. That being said I hate those guys… -Head of the Nikolaeyna family
 
 ### Unique Areas
+The breathtaking blue and white structures of Ione sit upon a deep blue ocean lapping at its shores, the things you can spot from its shoreline include but are not limited to lush islands of giant trees surrounding it, sandy beaches on the shores of the ocean, a large quartz structure dominating the town, and water that pours into the town’s gym.
 
 ### Quests
 * Chatot Chatter
