@@ -3,6 +3,7 @@ This small town is all that’s left of the once proud Kingdom of Skadara. The S
 Then came the war of the three birds. Shadara took the brunt of this war as the majority of it’s destructive fighting was fought on their land. Nearly all vegetation was burnt to cinders and ground became crusted with ice. The war had an awful impact on the land and people, it changed the climate of the region forever. In their most desperate hour their current King, King Menius the Noble, sacrificed himself and a legion of loyal knights to trap Articuno. Thus scaring off the other two bird and ending the war. However the cost was great. Without their king, land, or knights, the city state fell into ruin. Today it is a former shell of itself.
 
 ### Unique Areas
+The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest they include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
 
 ### Quests
 * Heartfelt Gift
