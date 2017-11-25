@@ -17,7 +17,7 @@ big tree
 
 * The Woodworker
 ## Notable Features
-A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such a a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
+A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
 
 ### NPCs 
 old dude by the bridge
