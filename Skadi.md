@@ -26,7 +26,7 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ## Economy
 
 ### Shopkeepers
-
+Butcher, Alchemist
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -51,4 +51,13 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 * Packed Ice - ₽100
 * Snow - ₽50
 * Spruce Wood - ₽10
-
+##### Butcher
+* Steak - ₽120
+* Mutton - ₽90
+##### Alchemist
+* Nether Wart - ₽20
+* Nether Wart Block - ₽100
+* Brewing Stand - ₽200
+* Glass Bottle - ₽25
+* Blaze Powder - ₽50
+* Slime Ball - ₽100
