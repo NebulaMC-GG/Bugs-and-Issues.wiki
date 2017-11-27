@@ -27,7 +27,7 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 ## Economy
 
 ### Shopkeepers
-
+Fisherman, Farmer
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -46,10 +46,21 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 * TM18: Rain Dance - ₽7500
 * TM149: Water Pulse - ₽7500
 * TM156: Brine - ₽7500
-
+##### Fisherman
+* Old Rod - ₽100
 #### Minecraft Items
 * Prismarine - ₽3
 * Sponge - ₽0
 * Sea Lantern - ₽250
 * Ink Sac - ₽9
 * Quartz - ₽50
+##### Fisherman
+* Fishing Rod - ₽100
+* Cooked Fish - ₽75
+* Boat - ₽25
+##### Farmer
+* Hay Bale - ₽200
+* Carrot - ₽45
+* Potato - ₽15
+* Pumpkin - ₽45
+* Apple - ₽60
