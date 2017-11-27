@@ -30,9 +30,9 @@ old dude by the bridge
 * Weedle - 1 SPEED EV
 * Murkrow - 1 SPEED EV
 ## Economy
-pleb stuff only
+
 ### Shopkeepers
-they bought their own island
+
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
