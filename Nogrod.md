@@ -27,7 +27,7 @@ A mountainous town dictated by a large series of underground caves the cavernous
 ## Economy
 
 ### Shopkeepers
-
+Butcher, Alchemist
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -56,3 +56,11 @@ A mountainous town dictated by a large series of underground caves the cavernous
 * Coal - ₽3
 * Lapis - ₽9
 * Anvil - ₽775
+* Steak - ₽120
+* Mutton - ₽90
+* Nether Wart - ₽20
+* Nether Wart Block - ₽100
+* Brewing Stand - ₽200
+* Glass Bottle - ₽25
+* Blaze Powder - ₽50
+* Slime Ball - ₽100
