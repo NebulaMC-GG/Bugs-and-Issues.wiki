@@ -28,7 +28,7 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 ## Economy
 
 ### Shopkeepers
-
+Fisherman
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -47,7 +47,8 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 * TM52: Focus Punch - ₽7500
 * TM143: Detect - ₽15000
 * TM108: Counter - ₽5000
-
+#### Fisherman
+* Old Rod - ₽100
 #### Minecraft Items
 * Acacia - ₽10
 * Stone Brick - ₽3
@@ -55,3 +56,7 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 * Mossy Stone Brick - ₽3
 * Cracked Stone Brick - ₽3
 * Brick - ₽15
+##### Fisherman
+* Fishing Rod - ₽100
+* Cooked Fish - ₽75
+* Boat - ₽25
