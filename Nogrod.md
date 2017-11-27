@@ -56,8 +56,10 @@ Butcher, Alchemist
 * Coal - ₽3
 * Lapis - ₽9
 * Anvil - ₽775
+Butcher:
 * Steak - ₽120
 * Mutton - ₽90
+Alchemist:
 * Nether Wart - ₽20
 * Nether Wart Block - ₽100
 * Brewing Stand - ₽200
