@@ -57,8 +57,10 @@ Butcher, Baker
 * Hard Clay - ₽5
 * Cactus - ₽9
 * Terracotta - ₽25
+##### Butcher
 * Steak - ₽120
 * Mutton - ₽90
+##### Baker
 * Cake - ₽210
 * Bread - ₽75
 * Cookie - ₽30
