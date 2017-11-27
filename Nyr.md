@@ -32,7 +32,7 @@ old dude by the bridge
 ## Economy
 
 ### Shopkeepers
-
+Baker, Fisherman, Farmer
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -43,8 +43,25 @@ old dude by the bridge
 * Great Ball - ₽150
 * Ultra Ball - ₽300
 * Nest Ball - ₽100
+##### Fisherman
+* Old Rod - ₽100
 #### Minecraft Items
 * Dark Oak Wood- ₽10
 * Apple ₽60
 * Bread ₽75
 * Steak ₽120
+##### Baker
+* Cake - ₽210
+* Bread - ₽75
+* Cookie - ₽30
+* Pumpkin Pie - ₽120
+##### Fisherman
+* Fishing Rod - ₽100
+* Cooked Fish - ₽75
+* Boat - ₽25
+##### Farmer
+* Hay Bale - ₽200
+* Carrot - ₽45
+* Potato - ₽15
+* Pumpkin - ₽45
+* Apple - ₽60
