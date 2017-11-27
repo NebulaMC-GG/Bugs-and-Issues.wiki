@@ -46,4 +46,6 @@ they bought their own island
 * Nest Ball - ₽100
 #### Minecraft Items
 * Dark Oak Wood- ₽10
-* >>food
+* Apple ₽60
+* Bread ₽75
+* Steak ₽120
