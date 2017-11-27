@@ -28,7 +28,7 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ## Economy
 
 ### Shopkeepers
-
+Alchemist
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -57,3 +57,10 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 * Redstone Repeater - ₽30
 * Trapped Chest - ₽50
 * Redstone Lamp - ₽60
+##### Alchemist
+* Nether Wart - ₽20
+* Nether Wart Block - ₽100
+* Brewing Stand - ₽200
+* Glass Bottle - ₽25
+* Blaze Powder - ₽50
+* Slime Ball - ₽100
