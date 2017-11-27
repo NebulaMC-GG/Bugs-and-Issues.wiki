@@ -30,7 +30,7 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ## Economy
 
 ### Shopkeepers
-
+Butcher, Baker
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -57,3 +57,9 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 * Hard Clay - ₽5
 * Cactus - ₽9
 * Terracotta - ₽25
+* Steak - ₽120
+* Mutton - ₽90
+* Cake - ₽210
+* Bread - ₽75
+* Cookie - ₽30
+* Pumpkin Pie - ₽120
