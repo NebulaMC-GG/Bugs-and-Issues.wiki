@@ -23,7 +23,7 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 ## Economy
 
 ### Shopkeepers
-
+Florist, Farmer, Baker
 #### Pixelmon Items
 * Potion - ₽50
 * Super Potion - ₽100
@@ -49,3 +49,39 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 * Glowstone - ₽30
 * Bookshelf - ₽75
 * Podzol - ₽50
+##### Florist
+* Allium - ₽9
+*Poppy - ₽9 
+* Dandelion - ₽9 
+* Blue Orchid - ₽9
+* Azure Bluet - ₽9
+* Red Tulip - ₽9
+* White Tulip - ₽9 
+* Orange Tulip - ₽9 
+* Pink Tulip - ₽9 
+* Oxeye Daisy - ₽9
+* Oak Leaves - ₽25 
+* Spruce Leaves - ₽25
+* Birch Leaves - ₽25
+* Jungle Leaves - ₽25 
+* Acacia Leaves - ₽25
+* Dark Oak Leaves - ₽25
+* Lily Pad - ₽100
+* Sunflower - ₽18 
+* Lilac - ₽18
+* Rose Bush - ₽18
+* Peony - ₽18
+* Mycelium - ₽50
+* Grass Block - ₽25
+* Cocoa Bean - ₽9
+##### Farmer
+* Hay Bale - ₽200
+* Carrot - ₽45
+* Potato - ₽15
+* Pumpkin - ₽45
+* Apple - ₽60
+##### Baker
+* Cake - ₽210
+* Bread - ₽75
+* Cookie - ₽30
+* Pumpkin Pie - ₽120
