@@ -1,3 +1,4 @@
+Coordinates: -133.500, 96, -297.500
 # Lore
 Nyr is the home where battle weary humans first crossed over into this realm. Because of this, it is the traditional starting point in most trainer’s careers. Discovered over a century ago by a young woman, the town is named in her honor and name.
 Nyr has grown to encompass all the nearby islands within its grasp. The main island has a large tree in its center. This is known to be where most trainers start on their path. Nearby islands have also been converted to help these new trainers, as they provide the inhabitants with many adventurous tales. With bustling PokeCenter and Marts dotting the islands, it greets the trainers with open arms.
