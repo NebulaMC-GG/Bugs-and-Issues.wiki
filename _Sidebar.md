@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/153305206140960768/389151069428645910/server-icon.png)
+![](https://cdn.discordapp.com/attachments/153305206140960768/389151976480309248/Oblique_TerraRemastered.png)
 # Oblique Terra
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
