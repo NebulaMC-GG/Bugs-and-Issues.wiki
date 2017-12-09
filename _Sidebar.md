@@ -1,4 +1,20 @@
-# Coordinates
+![](https://cdn.discordapp.com/attachments/153305206140960768/389151069428645910/server-icon.png)
+# Oblique Terra
+* [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
+* [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
+
+##Towns
+* [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
+* [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
+* [**Nogrod**](https://github.com/ObliqueNetwork/Terra/wiki/Nogrod)
+* [**Kuan-Ti**](https://github.com/ObliqueNetwork/Terra/wiki/Kuan-Ti)
+* [**Skadi**](https://github.com/ObliqueNetwork/Terra/wiki/Skadi)
+* [**Ione**](https://github.com/ObliqueNetwork/Terra/wiki/Ione)
+* [**Arvandor**](https://github.com/ObliqueNetwork/Terra/wiki/Arvandor)
+* [**Tesla**](https://github.com/ObliqueNetwork/Terra/wiki/Tesla)
+* [**Highrift**](https://github.com/ObliqueNetwork/Terra/wiki/Highrift)
+
+## Coordinates
 - Nyr: -133.500, 96, -297.500
 - Agni: -622.984, 40, -50.091
 - Nogrod: -667.606, 107, -707.345
@@ -9,7 +25,7 @@
 - Tesla: -17.375, 102, 483.215
 - Highrift: 145.669, 99, 1030.524
 
-# Gym Info
+## Gym Info
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Steel - Challenger's max level: 35
 - Kuan-Ti: Fighting - Challenger's max level: 45
