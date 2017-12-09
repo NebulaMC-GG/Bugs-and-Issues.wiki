@@ -3,7 +3,7 @@
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 
-##Towns
+## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
 * [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
 * [**Nogrod**](https://github.com/ObliqueNetwork/Terra/wiki/Nogrod)
