@@ -1,4 +1,4 @@
-# Oblique Terra
+# Oblique Terra ![](https://cdn.discordapp.com/attachments/153305206140960768/389197599439192065/server-icon16.png)
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 
@@ -33,5 +33,3 @@
 - Arvandor: Fairy - Challenger's max level: 75
 - Tesla: Psychic - Challenger's max level: 85
 - Highrift: Dragon - Challenger's max level: 95
-
-![](https://cdn.discordapp.com/attachments/153305206140960768/389153822989090816/oblique_terraremastered307.png)
