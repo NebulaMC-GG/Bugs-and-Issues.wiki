@@ -1,6 +1,7 @@
 # Lore
 The ‘City of Growth’ has sprawling gardens, huge trees that rival that of Nyr, and grass so lush and thick you could lay down on it and not even graze the ground beneath. The studious scientists and biologists take home in Arvandor, along with the nature loving people of the town.
 While there have been disputes that crop up from time to time, they tend to be handled by the town’s elders swiftly and effectively. Normally, this leaves all parties happy with the outcome. The town itself exudes peace, or that could be some of the plants that are grown there. I’m sure someone is ‘studying’ their effects.
+### Coordinates: 965, 70, 500
 
 ### Unique Areas
 
