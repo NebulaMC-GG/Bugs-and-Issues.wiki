@@ -2,7 +2,7 @@
 Nyr is the home where battle weary humans first crossed over into this realm. Because of this, it is the traditional starting point in most trainer’s careers. Discovered over a century ago by a young woman, the town is named in her honor and name.
 Nyr has grown to encompass all the nearby islands within its grasp. The main island has a large tree in its center. This is known to be where most trainers start on their path. Nearby islands have also been converted to help these new trainers, as they provide the inhabitants with many adventurous tales. With bustling PokeCenter and Marts dotting the islands, it greets the trainers with open arms.
 Here you will find a wide variety Pokemon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokemon to roam freely, just another reason it is the perfect place for new trainers.
-##### Coordinates: -133.500, 96, -297.500
+##### Coordinates: -130, 95, -300
 
 ### Unique Areas
 A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
