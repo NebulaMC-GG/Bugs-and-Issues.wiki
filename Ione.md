@@ -1,7 +1,8 @@
 # Lore
 Home of the rich and prosperous, Ione houses the most costly design throughout Vanha. Made from the finest quartz, ivory, and stained glass it seems more a work of art than a town. The town is governed by a council of family heads.
 On the outside Ione is perfection, however that ‘perfection’ covers up a rotten core. The main families are always at war with one another. Making and breaking deals at the drop of a hat,  doing anything they can to get over on their rivals. The true power of Ione is cloaked in shadows and drenched in blood.
-Fun fact: Kuan-Ti is under the impression we have a rivalry between our towns. This is silly as we could crush those low born muck dwellers in mere seconds. That being said I hate those guys… -Head of the Nikolaeyna family
+Fun fact: "Kuan-Ti is under the impression we have a rivalry between our towns. This is silly as we could crush those low born muck dwellers in mere seconds. That being said I hate those guys…" -Head of the Nikolaeyna family
+##### Coordinates: 820, 70, -110
 
 ### Unique Areas
 The breathtaking blue and white structures of Ione sit upon a deep blue ocean lapping at its shores, the things you can spot from its shoreline include but are not limited to lush islands of giant trees surrounding it, sandy beaches on the shores of the ocean, a large quartz structure dominating the town, and water that pours into the town’s gym.
