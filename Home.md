@@ -1,6 +1,6 @@
 
 # The Oblique Network
-##### Making Pixelmon Great Again since a year ago, give or take
+_Making Pixelmon Great Again since a year ago, give or take_
 
 ## Mission Statement
 Our team has built Oblique around three important values for a single purpose: being the server you call home. The very core of any server is the people that play it. By encouraging stronger friendships in our playerbase, Oblique helps create a happy environment that will keep you coming back. Our servers promise to re-invent how Minecraft is played. Oblique's staff is dedicated to bringing the players balanced and challenging servers that will make you wonder how long it took to code them. At Oblique, we know that Pay 2 Win is unbalanced and unenjoyable. We will always be committed to fair store items, where your purchases are made to support, not cripple, our playerbase.
