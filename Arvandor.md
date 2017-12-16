@@ -18,6 +18,11 @@ While there have been disputes that crop up from time to time, they tend to be h
 
 * Where the Grass Is Greener Ch4
 ## Notable Features
+Among rolling, grassy hills, one might find the serene village of Arvandor. As you venture through it’s lush plains and flower-filled forests you may lay eyes upon…
+* A massive tree supporting the town gym
+* A cavern opening up to the town center
+* A lake near the plain
+* A music shop
 
 ### NPCs 
 
