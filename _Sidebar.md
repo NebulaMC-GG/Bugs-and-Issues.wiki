@@ -1,6 +1,7 @@
 ## Oblique Terra
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
+* [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 
 ## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
