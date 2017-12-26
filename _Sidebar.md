@@ -3,7 +3,7 @@
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 * [**Economy**](https://github.com/ObliqueNET/Terra/wiki/Economy)
-* [**Forge Installation**](https://github.com/ObliqueNET/Terra/wiki/Forge-Pixelmon-Installation)
+* [**Installation Guide**](https://github.com/ObliqueNET/Terra/wiki/Pixelmon-Installation)
 
 ## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
