@@ -20,7 +20,13 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+747, 97, -145 - Wool
+* Water Pledge
+* Aqua Tail
+* Super Fange
+* Uproar
+* After You
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
 * Marill - 2 HEALTH POINT EV
