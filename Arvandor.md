@@ -25,7 +25,17 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 * A music shop
 
 ### NPCs 
-
+#### Move Tutor
+847, 91, 583 - Emerald
+* Grass Pledge
+* Seed Bomb
+* Synthesis
+* Worry Seed
+* Gastro Acid
+* Gunk Shot
+* Bug Bite
+* Signal Beam
+* String Shot
 ### Pokémon Spawning
 * Bellsprout - 1 ATTACK EV
 * Caterpie - 1 HEALTH POINT EV
