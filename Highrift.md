@@ -17,7 +17,15 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+212, 87, 1009 - Diamond
+* Bounce
+* Tailwind
+* Air Cutter
+* Draco Meteor
+* Dual Chop
+* Outrage
+* Twister
 ### Pokémon Spawning
 * Pikachu - 2 SPEED EV
 * Togetic - 2 SPECIAL DEFENSE EV
