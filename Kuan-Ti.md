@@ -20,7 +20,14 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+-426, 152, -1151 - Crystal
+* Low Kick
+* Superpower
+* Vacuum Wave
+* Helping Hand
+* Hyper Voice
+* Last Resort
 ### Pokémon Spawning
 * Phanpy - 1 HEALTH POINT EV
 * Machop - 1 ATTACK EV
