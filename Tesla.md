@@ -17,7 +17,7 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 
 * Porygon's Conundrum
 
-* Teleportal
+* Teleaportal
 ## Notable Features
 
 ### NPCs
