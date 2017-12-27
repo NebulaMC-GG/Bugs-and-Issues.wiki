@@ -7,10 +7,6 @@ A new trend has hit the city, that for forecasting the future. It has taken such
  Tesla’s colorful scheme accompanied by the clay mountains it sits on, creates a city of radiant skyscrapers, among other features it incorporate a large observatory housing the town gym, sky tubes linking up the skyscrapers, a spring of water found in a neighboring mountain as well as a budding space center
 
 ### Quests
-
-## Notable Features
-
-### NPCs 
 * A Madman's Magnum Opus
 
 * _Bits and Bobs_
@@ -20,6 +16,18 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 * Electric Mouse
 
 * Porygon's Conundrum
+## Notable Features
+
+### NPCs
+#### Move Tutor
+-44, 132, 441 - Silicon
+* Magnet rise
+* Trick Room
+* Electroweb
+* Skill Swap
+* Shock Wave
+* Zen Headbutt
+* Thunder Punch 
 
 *Teleportal
 ### Pokémon Spawning
