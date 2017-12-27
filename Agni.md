@@ -19,7 +19,14 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+-688, 56, -110 - Ruby
+* Fire Pledge
+* Heat Wave
+* Block
+* Covet
+* Endeavor
+* Heal Bell
 ### Pokémon Spawning
 * Solrock - 2 ATTACK EV
 * Dugtrio - 2 SPEED EV
