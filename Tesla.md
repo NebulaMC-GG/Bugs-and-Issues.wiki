@@ -16,6 +16,8 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 * Electric Mouse
 
 * Porygon's Conundrum
+
+* Teleportal
 ## Notable Features
 
 ### NPCs
@@ -28,8 +30,6 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 * Shock Wave
 * Zen Headbutt
 * Thunder Punch 
-
-*Teleportal
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
 * Girafarig - 2 SPECIAL ATTACK EV
