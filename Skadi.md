@@ -19,7 +19,14 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+423, 79, -984 - Pixelmon Snowball
+* Foul Play
+* Knock off
+* Sucker Punch
+* Ominous Wind
+* Spite
+* Pain Split
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
 * Swinub - 1 ATTACK EV
