@@ -20,7 +20,13 @@ A mountainous town dictated by a large series of underground caves the cavernous
 ## Notable Features
 
 ### NPCs 
-
+#### Move Tutor
+-710, 76, -690 - Iron
+* Drill Run
+* Earth Power
+* Ancient Power
+* Iron Defense
+* Iron Head
 ### Pokémon Spawning
 * Hitmontop - 2 SPECIAL DEFENSE EV
 * Lunatone - 2 SPECIAL ATTACK EV
