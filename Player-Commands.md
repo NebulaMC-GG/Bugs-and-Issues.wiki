@@ -112,6 +112,9 @@ Shows all kits you have available to you.
 * /kit 
 
 Redeems a kit you have access to.
+* /trash
+
+Allows you to throw away items that you do not want in your inventory.
 
 ## **Gyms**
 * /gyms
