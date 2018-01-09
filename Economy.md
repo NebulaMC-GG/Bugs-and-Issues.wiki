@@ -69,7 +69,7 @@ Here is a table of every item that can be exchanged for currency, this is done f
 | Anvil                 | ₽775     | ₽250    |
 | Jukebox               | ₽150     | ₽55     |
 | Bookshelf             | ₽75      | ₽25     |
-| Enchantment Table     | ₽350     | ₽140    |
+| Enchantment Table     | ₽350     | ₽75     |
 | Hay Bale              | ₽200     | NA      |
 | Grass                 | ₽25      | NA      |
 | Mycelium              | ₽50      | NA      |
@@ -146,8 +146,8 @@ Here is a table of every item that can be exchanged for currency, this is done f
 | Coal                  | ₽3       | NA      |
 | Iron Ingot            | ₽25      | NA      |
 | Gold Ingot            | ₽30      | ₽10     |
-| Diamond               | NA       | ₽50     |
-| Emerald               | NA       | ₽50     |
+| Diamond               | NA       | ₽15     |
+| Emerald               | NA       | ₽15     |
 | Lapis Lazuli          | ₽9       | ₽3      |
 
 ### Tools
@@ -202,27 +202,27 @@ Here is a table of every item that can be exchanged for currency, this is done f
 ### Poké Balls
 | **Item**              | **Buy**  | **Sell**|
 | :-------------------- |:--------:|:-------:|
-| Poké Ball             | ₽75      | ₽25     |
-| Great Ball            | ₽150     | ₽50     |
-| Ultra Ball            | ₽300     | ₽100    |
-| Dive Ball             | ₽100     | ₽35     |
-| Dusk Ball             | ₽150     | ₽35     |
-| Fast Ball             | ₽100     | ₽35     |
-| Friend Ball           | ₽100     | ₽35     |
-| Heal Ball             | ₽100     | ₽35     |
-| Level Ball            | ₽150     | ₽50     |
-| Love Ball             | ₽100     | ₽35     |
-| Lure Ball             | ₽100     | ₽35     |
-| Luxury Ball           | ₽100     | ₽35     |
-| Moon Ball             | ₽150     | ₽50     |
-| Nest Ball             | ₽100     | ₽35     |
-| Net Ball              | ₽100     | ₽35     |
-| Premier Ball          | ₽100     | ₽35     |
-| Quick Ball            | ₽150     | ₽35     |
-| Repeat Ball           | ₽100     | ₽35     |
-| Safari Ball           | ₽100     | ₽35     |
-| Sport Ball            | ₽100     | ₽35     |
-| Timer Ball            | ₽100     | ₽35     |
+| Poké Ball             | ₽38      | ₽6      |
+| Great Ball            | ₽75     | ₽13     |
+| Ultra Ball            | ₽150     | ₽25     |
+| Dive Ball             | ₽50     | ₽9      |
+| Dusk Ball             | ₽75     | ₽9      |
+| Fast Ball             | ₽50     | ₽9      |
+| Friend Ball           | ₽50     | ₽9      |
+| Heal Ball             | ₽50     | ₽9      |
+| Level Ball            | ₽75     | ₽13     |
+| Love Ball             | ₽50     | ₽9      |
+| Lure Ball             | ₽50     | ₽9      |
+| Luxury Ball           | ₽50     | ₽9      |
+| Moon Ball             | ₽75     | ₽13     |
+| Nest Ball             | ₽50     | ₽9      |
+| Net Ball              | ₽50     | ₽9      |
+| Premier Ball          | ₽50     | ₽9      |
+| Quick Ball            | ₽75     | ₽13     |
+| Repeat Ball           | ₽50     | ₽9      |
+| Safari Ball           | ₽50     | ₽9      |
+| Sport Ball            | ₽50     | ₽9      |
+| Timer Ball            | ₽50     | ₽9      |
 
 ### Mining
 | **Item**              | **Buy**  | **Sell**|
@@ -357,7 +357,7 @@ Here is a table of every item that can be exchanged for currency, this is done f
 | Power Anklet               | ₽1000    | NA      |
 | Mail (All Variations)      | NA       | ₽10     |
 | Mega Evolution Stones (All)| NA       | ₽250    |
-| Gems (All Variations)      | NA       | ₽50     |
+| Gems (All Variations)      | NA       | ₽15     |
 | Pomeg Berry                | ₽500     | NA      |
 | Kelpsy Berry               | ₽500     | NA      |
 | Qualot Berry               | ₽500     | NA      |
