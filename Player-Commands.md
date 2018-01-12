@@ -115,6 +115,9 @@ Redeems a kit you have access to.
 * /trash
 
 Allows you to throw away items that you do not want in your inventory. (Anything you throw away will be gone forever.)
+* /ctb <on|off>
+
+Sets whether you can right click on wild pokemon to start a battle with it. Default is off. Does not work on other players' pokemon.
 
 ## **Gyms**
 * /gyms
