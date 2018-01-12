@@ -31,7 +31,7 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 * Solrock - 2 ATTACK EV
 * Dugtrio - 2 SPEED EV
 * Graveler - 2 DEFENSE EV
-* Aipom - 1 SPEEC EV
+* Aipom - 1 SPEED EV
 * Trapinch - 1 ATTACK EV
 * Numel - 1 SPECIAL ATTACK EV
 ## Economy
