@@ -38,33 +38,33 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 ### Shopkeepers
 Fisherman
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Premier Ball - ₽100
-* Safari Ball - ₽100
-* Shiny Stone - ₽3000
-* TM08: Bulk Up - ₽7500
-* TM107: Submission - ₽2500
-* TM31: Brick Break - ₽15000
-* TM52: Focus Punch - ₽7500
-* TM143: Detect - ₽15000
-* TM108: Counter - ₽5000
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball 
+* Great Ball 
+* Ultra Ball 
+* Premier Ball 
+* Safari Ball 
+* Shiny Stone 
+* TM08: Bulk Up 
+* TM107: Submission
+* TM31: Brick Break 
+* TM52: Focus Punch 
+* TM143: Detect 
+* TM108: Counter 
 ##### Fisherman
-* Old Rod - ₽100
+* Old Rod
 #### Minecraft Items
-* Acacia - ₽10
-* Stone Brick - ₽3
-* Chisel Stone Brick - ₽3
-* Mossy Stone Brick - ₽3
-* Cracked Stone Brick - ₽3
-* Brick - ₽15
+* Acacia 
+* Stone Brick 
+* Chisel Stone Brick 
+* Mossy Stone Brick 
+* Cracked Stone Brick 
+* Brick 
 ##### Fisherman
-* Fishing Rod - ₽100
-* Cooked Fish - ₽75
-* Boat - ₽25
+* Fishing Rod 
+* Cooked Fish 
+* Boat
