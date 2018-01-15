@@ -4,7 +4,7 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ##### Coordinates: -625, 40, -50
 
 ### Unique Areas
-A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay mountains and some sparse vegetation it also houses archaeological gig sites, a collection of corridors under the Agni Gym, many open fires designed for the alleviation of trash as well as an oasis in the center of the town.
+A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay mountains and some sparse vegetation it also houses archaeological dig sites, a collection of corridors under the Agni Gym, many open fires designed for the alleviation of trash as well as an oasis in the center of the town.
 ### Quests
 * _Avenging Flames_
 
