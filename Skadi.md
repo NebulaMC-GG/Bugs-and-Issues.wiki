@@ -36,36 +36,36 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ### Shopkeepers
 Butcher, Alchemist
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Dusk Ball - ₽150
-* Quick Ball - ₽150
-* Dusk Stone - ₽3000
-* TM07: Hail - ₽7500
-* TM79: Frost Breath - ₽7500
-* TM161: Avalanche - ₽7500
-* TM01: Hone Claws - ₽5000
-* TM12: Taunt - ₽7500
-* TM128: Curse - ₽7500
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball 
+* Great Ball
+* Ultra Ball 
+* Dusk Ball
+* Quick Ball 
+* Dusk Stone 
+* TM07: Hail 
+* TM79: Frost Breath 
+* TM161: Avalanche 
+* TM01: Hone Claws 
+* TM12: Taunt 
+* TM128: Curse 
 
 #### Minecraft Items
-* Ice - ₽20
-* Packed Ice - ₽100
-* Snow - ₽50
-* Spruce Wood - ₽10
+* Ice 
+* Packed Ice 
+* Snow 
+* Spruce Wood 
 ##### Butcher
-* Steak - ₽120
-* Mutton - ₽90
+* Steak 
+* Mutton 
 ##### Alchemist
-* Nether Wart - ₽20
-* Nether Wart Block - ₽100
-* Brewing Stand - ₽200
-* Glass Bottle - ₽25
-* Blaze Powder - ₽50
-* Slime Ball - ₽100
+* Nether Wart 
+* Nether Wart Block 
+* Brewing Stand 
+* Glass Bottle 
+* Blaze Powder 
+* Slime Ball 
