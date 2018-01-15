@@ -36,40 +36,40 @@ A mountainous town dictated by a large series of underground caves the cavernous
 ### Shopkeepers
 Butcher, Alchemist
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Heavy Ball - ₽100
-* Timer Ball - ₽100
-* TM74: Gyro Ball - ₽15000
-* TM69: Rock Polish - ₽7500
-* TM23: Smack Down - ₽5000
-* TM129: Rollout - ₽2500
-* TM94: Rock Smash - ₽2500
-* TM39: Rock Tomb - ₽5000
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball 
+* Great Ball
+* Ultra Ball 
+* Heavy Ball
+* Timer Ball 
+* TM74: Gyro Ball 
+* TM69: Rock Polish 
+* TM23: Smack Down 
+* TM129: Rollout 
+* TM94: Rock Smash 
+* TM39: Rock Tomb 
 
 #### Minecraft Items
-* Stone - ₽3
-* Granite - ₽3
-* Andesite - ₽3
-* Diorite - ₽3
-* Iron - ₽25
-* Gold - ₽30
-* Coal - ₽3
-* Lapis - ₽9
-* Anvil - ₽775
+* Stone 
+* Granite
+* Andesite 
+* Diorite 
+* Iron 
+* Gold 
+* Coal
+* Lapis
+* Anvil 
 ##### Butcher:
-* Steak - ₽120
-* Mutton - ₽90
+* Steak 
+* Mutton 
 ##### Alchemist:
-* Nether Wart - ₽20
-* Nether Wart Block - ₽100
-* Brewing Stand - ₽200
-* Glass Bottle - ₽25
-* Blaze Powder - ₽50
-* Slime Ball - ₽100
+* Nether Wart 
+* Nether Wart Block 
+* Brewing Stand 
+* Glass Bottle 
+* Blaze Powder 
+* Slime Ball 
