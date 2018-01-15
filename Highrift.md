@@ -35,63 +35,63 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 ### Shopkeepers
 Florist, Farmer, Baker
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Heal Ball - ₽100 
-* Luxury Ball - ₽100
-* Dawn Stone - ₽3000
-* TM82: Dragon Tail - ₽7500
-* TM112: Dragon Rage - ₽5000
-* TM137: Dragon Breath - ₽7500
-* TM155: Roost - ₽15000
-* TM88: Pluck - ₽7500
-* TM40: Aerial Ace - ₽7500
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball 
+* Great Ball 
+* Ultra Ball 
+* Heal Ball 
+* Luxury Ball 
+* Dawn Stone 
+* TM82: Dragon Tail 
+* TM112: Dragon Rage 
+* TM137: Dragon Breath 
+* TM155: Roost
+* TM88: Pluck 
+* TM40: Aerial Ace 
 
 #### Minecraft Items
-* Wool - ₽9
-* Jukebox - ₽150
-* Glowstone - ₽30
-* Bookshelf - ₽75
-* Podzol - ₽50
+* Wool 
+* Jukebox 
+* Glowstone 
+* Bookshelf 
+* Podzol 
 ##### Florist
-* Allium - ₽9
-*Poppy - ₽9 
-* Dandelion - ₽9 
-* Blue Orchid - ₽9
-* Azure Bluet - ₽9
-* Red Tulip - ₽9
-* White Tulip - ₽9 
-* Orange Tulip - ₽9 
-* Pink Tulip - ₽9 
-* Oxeye Daisy - ₽9
-* Oak Leaves - ₽25 
-* Spruce Leaves - ₽25
-* Birch Leaves - ₽25
-* Jungle Leaves - ₽25 
-* Acacia Leaves - ₽25
-* Dark Oak Leaves - ₽25
-* Lily Pad - ₽100
-* Sunflower - ₽18 
-* Lilac - ₽18
-* Rose Bush - ₽18
-* Peony - ₽18
-* Mycelium - ₽50
-* Grass Block - ₽25
-* Cocoa Bean - ₽9
+* Allium 
+*Poppy 
+* Dandelion 
+* Blue Orchid 
+* Azure Bluet 
+* Red Tulip 
+* White Tulip
+* Orange Tulip
+* Pink Tulip  
+* Oxeye Daisy 
+* Oak Leaves
+* Spruce Leaves 
+* Birch Leaves 
+* Jungle Leaves
+* Acacia Leaves 
+* Dark Oak Leaves
+* Lily Pad 
+* Sunflower
+* Lilac
+* Rose Bush 
+* Peony 
+* Mycelium 
+* Grass Block 
+* Cocoa Bean 
 ##### Farmer
-* Hay Bale - ₽200
-* Carrot - ₽45
-* Potato - ₽15
-* Pumpkin - ₽45
-* Apple - ₽60
+* Hay Bale
+* Carrot 
+* Potato 
+* Pumpkin 
+* Apple 
 ##### Baker
-* Cake - ₽210
-* Bread - ₽75
-* Cookie - ₽30
-* Pumpkin Pie - ₽120
+* Cake 
+* Bread 
+* Cookie 
+* Pumpkin Pie 
