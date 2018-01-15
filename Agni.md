@@ -39,36 +39,36 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ### Shopkeepers
 Butcher, Baker
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Repeat Ball - ₽100
-* Fast Ball - ₽100
-* Fire Stone - ₽3000
-* TM37: Sandstorm - ₽7500
-* TM28: Dig - ₽2500
-* TM138: Mud-Slap - ₽2500
-* TM43: Flame Charge - ₽5000
-* TM11: Sunny Day - ₽7500
-* TM61: Will O Wisp - ₽7500
+* Potion
+* Super Potion 
+* Hyper Potion
+* Full Heal
+* Revive
+* Poke Ball
+* Great Ball 
+* Ultra Ball
+* Repeat Ball
+* Fast Ball 
+* Fire Stone 
+* TM37: Sandstorm 
+* TM28: Dig 
+* TM138: Mud-Slap
+* TM43: Flame Charge 
+* TM11: Sunny Day 
+* TM61: Will O Wisp 
 
 #### Minecraft Items
-* Sandstone - ₽25
-* Red Sandstone - ₽400
-* Glass - ₽20
-* Hard Clay - ₽5
-* Cactus - ₽9
-* Terracotta - ₽25
+* Sandstone 
+* Red Sandstone 
+* Glass 
+* Hard Clay 
+* Cactus 
+* Terracotta 
 ##### Butcher
-* Steak - ₽120
-* Mutton - ₽90
+* Steak 
+* Mutton 
 ##### Baker
-* Cake - ₽210
-* Bread - ₽75
-* Cookie - ₽30
-* Pumpkin Pie - ₽120
+* Cake 
+* Bread 
+* Cookie 
+* Pumpkin Pie 
