@@ -39,37 +39,37 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ### Shopkeepers
 Alchemist
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Lure Ball - ₽100
-* Friend Ball - ₽100
-* Thunder Stone - ₽3000
-* TM16: Light Screen - ₽7500
-* TM33: Reflect - ₽7500
-* TM124: Psywave - ₽5000
-* TM73: Thunder Wave - ₽15000
-* TM57: Charge Beam - ₽7500
-* TM151: Shock Wave - ₽
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball
+* Great Ball 
+* Ultra Ball 
+* Lure Ball 
+* Friend Ball 
+* Thunder Stone 
+* TM16: Light Screen 
+* TM33: Reflect 
+* TM124: Psywave 
+* TM73: Thunder Wave 
+* TM57: Charge Beam 
+* TM151: Shock Wave - 
 
 #### Minecraft Items
-* Redstone - ₽6
-* Daylight Sensor - ₽50
-* Rail - ₽9
-* Concrete - ₽25
-* Minecart - ₽125
-* Redstone Repeater - ₽30
-* Trapped Chest - ₽50
-* Redstone Lamp - ₽60
+* Redstone 
+* Daylight Sensor 
+* Rail 
+* Concrete 
+* Minecart 
+* Redstone Repeater 
+* Trapped Chest 
+* Redstone Lamp 
 ##### Alchemist
-* Nether Wart - ₽20
-* Nether Wart Block - ₽100
-* Brewing Stand - ₽200
-* Glass Bottle - ₽25
-* Blaze Powder - ₽50
-* Slime Ball - ₽100
+* Nether Wart 
+* Nether Wart Block 
+* Brewing Stand 
+* Glass Bottle 
+* Blaze Powder 
+* Slime Ball 
