@@ -36,38 +36,38 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 ### Shopkeepers
 Fisherman, Farmer
 #### Pixelmon Items
-* Potion - ₽50
-* Super Potion - ₽100
-* Hyper Potion - ₽200
-* Full Heal - ₽100
-* Revive - ₽500
-* Poke Ball - ₽75
-* Great Ball - ₽150
-* Ultra Ball - ₽300
-* Dive Ball - ₽100
-* Net Ball - ₽100
-* Water Stone - ₽3000
-* TM45: Attract - ₽5000
-* TM42: Facade - ₽7500
-* TM54: False Swipe - ₽15000
-* TM18: Rain Dance - ₽7500
-* TM149: Water Pulse - ₽7500
-* TM156: Brine - ₽7500
+* Potion 
+* Super Potion 
+* Hyper Potion 
+* Full Heal 
+* Revive 
+* Poke Ball 
+* Great Ball 
+* Ultra Ball 
+* Dive Ball 
+* Net Ball 
+* Water Stone
+* TM45: Attract 
+* TM42: Facade 
+* TM54: False Swipe 
+* TM18: Rain Dance 
+* TM149: Water Pulse 
+* TM156: Brine 
 ##### Fisherman
-* Old Rod - ₽100
+* Old Rod
 #### Minecraft Items
-* Prismarine - ₽3
-* Sponge - ₽0
-* Sea Lantern - ₽250
-* Ink Sac - ₽9
-* Quartz - ₽50
+* Prismarine 
+* Sponge 
+* Sea Lantern 
+* Ink Sac 
+* Quartz 
 ##### Fisherman
-* Fishing Rod - ₽100
-* Cooked Fish - ₽75
-* Boat - ₽25
+* Fishing Rod 
+* Cooked Fish 
+* Boat 
 ##### Farmer
-* Hay Bale - ₽200
-* Carrot - ₽45
-* Potato - ₽15
-* Pumpkin - ₽45
-* Apple - ₽60
+* Hay Bale 
+* Carrot 
+* Potato 
+* Pumpkin 
+* Apple
