@@ -35,7 +35,7 @@ old dude by the bridge
 Baker, Fisherman, Farmer
 #### Nyr Pokemart
 Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop
-| **sprite**              | **Item**  | **Price**|
+| **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 | ![Pokeball](http://pixelmonmod.com/wiki/images/4/40/Grid_Pok%C3%A9_Ball.png)|   Poke ball|₽38|
 ||   Great ball|₽75|
