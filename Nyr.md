@@ -38,18 +38,20 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 | ![Pokeball](http://pixelmonmod.com/wiki/images/4/40/Grid_Pok%C3%A9_Ball.png)|   Poke ball|₽38|
-||   Great ball|₽75|
-||   Ultra ball|₽150|
-||   Nest ball|₽50|
-||   Potion |₽50|
-||   Super Potion|₽100|
-||   Hyper Potion|₽200|
-||   Full Heal|₽100|
-||   Revive|₽500|
-||   Dark Oak Wood|₽10|
-||   Apple|₽60|
-||   Bread|₽75|
-||   Steak|₽120|
+|.|   Great ball|₽75|
+|.|   Ultra ball|₽150|
+|.|   Nest ball|₽50|
+|.|   Potion |₽50|
+|.|   Super Potion|₽100|
+|.|   Hyper Potion|₽200|
+|.|   Full Heal|₽100|
+|.|   Revive|₽500|
+|.|   Dark Oak Wood|₽10|
+|.|   Apple|₽60|
+|.|   Bread|₽75|
+|.|   Steak|₽120|
+
+
 ##### Fisherman
 * Old Rod - ₽100
 #### Minecraft Items
