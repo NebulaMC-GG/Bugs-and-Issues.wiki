@@ -18,8 +18,15 @@ A lush series of connected islands dotted with trees and sandy beaches, Nyr is h
 * The Woodworker
 ## Notable Features
 
-### NPCs 
-old dude by the bridge
+### Unique NPCs 
+
+#### Move Relearner
+There is a Move Relearner at the very top of Nyr's Pokecenter, located on an island the the south-east of the main spawn island. This NPC will allow you to teach a pokemon any move from its lean set that it is at or above the appropriate level for, regardless of rather or not that particular pokemon ever had the move.
+
+Using the command '/warp pokecenter' will put you inside the building, on the ground floor, the NPC is located at the top of the spiral staircase.
+
+The Move Relearner will also charge one (1) Emerald per move taught.  
+
 ### Pokémon Spawning
 * Slowpoke - 1 HEALTH POINT EV
 * Yanma - 1 SPEED EV
@@ -31,13 +38,12 @@ old dude by the bridge
 * Murkrow - 1 SPEED EV
 ## Economy
 
-### Shopkeepers
-Baker, Fisherman, Farmer
 
-#### Nyr Pokemart
+
+### Nyr Pokemart
 Like all towns Nyr features a Pokemart. A shopkeeper named Mr.Benson runs this shop. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop.
 
-### Nyr Pokemart Stock
+#### Nyr Pokemart Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Poke ball| ₽38     |
@@ -54,20 +60,20 @@ Like all towns Nyr features a Pokemart. A shopkeeper named Mr.Benson runs this s
 |.                      |   Bread|₽75|
 |.                      |   Steak|₽120|
 
-#### Black Market?
+### Black Market?
 A suspicious looking stranger has been reported hiding somewhere around Nyr's Pokemart...
 
-### Shady guy's stock
+#### Shady guy's stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Sachet| ₽10000|
 |.                      | Whipped Dream| ₽10000|
 |.                      | Any Megastone| ₽20000|
 
-#### Baker
+### Baker
 A baker named Mr.Wong is located on the south-west dock of the main spawn island.
 
-### Nyr Bakery Stock
+#### Nyr Bakery Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Cake| ₽210     |
@@ -75,10 +81,10 @@ A baker named Mr.Wong is located on the south-west dock of the main spawn island
 |.                      | Pumpkin Pie| ₽120     |
 |.                      | Bread| ₽75     |
 
-#### Flower Shop
+### Flower Shop
 A florist named Eito sells flowers and other plants on the south-west dock of the main spawn island.
 
-### Nyr Flower Shop Stock
+#### Nyr Flower Shop Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Allium| ₽9     |
@@ -105,10 +111,3 @@ A florist named Eito sells flowers and other plants on the south-west dock of th
 |.                      | Mycelium| ₽50     |
 |.                      | Grass Block| ₽25     |
 |.                      | Cocoa Beans| ₽9     |
-
-##### Farmer
-* Hay Bale - ₽200
-* Carrot - ₽45
-* Potato - ₽15
-* Pumpkin - ₽45
-* Apple - ₽60
