@@ -35,7 +35,7 @@ old dude by the bridge
 Baker, Fisherman, Farmer
 #### Nyr Pokemart
 Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop
-### Nyr Pokemart
+### Nyr Pokemart Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Poke ball| ₽38     |
@@ -57,16 +57,18 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 
 ##### Fisherman
 * Old Rod - ₽100
-#### Minecraft Items
-* Dark Oak Wood- ₽10
-* Apple ₽60
-* Bread ₽75
-* Steak ₽120
-##### Baker
-* Cake - ₽210
-* Bread - ₽75
-* Cookie - ₽30
-* Pumpkin Pie - ₽120
+
+
+#### Baker
+A baker named Mr.Wong is located on the south-west dock of the main spawn island.
+
+### Nry Bakery Stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Cake| ₽210     |
+|.                      | Cookie| ₽10     |
+|.                      | Pumpkin Pie| ₽120     |
+|.                      | Bread| ₽75     |
 ##### Fisherman
 * Fishing Rod - ₽100
 * Cooked Fish - ₽75
