@@ -54,6 +54,16 @@ Like all towns Nyr features a Pokemart. A shopkeeper named Mr.Benson runs this s
 |.                      |   Bread|₽75|
 |.                      |   Steak|₽120|
 
+#### Black Market?
+A suspicious looking stranger has been reported hiding somewhere around Nyr's Pokemart...
+
+### Shady guy's stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Sachet| ₽10000|
+|.                      | Whipped Dream| ₽10000|
+|.                      | Any Megastone| ₽20000|
+
 #### Baker
 A baker named Mr.Wong is located on the south-west dock of the main spawn island.
 
