@@ -69,21 +69,7 @@ A baker named Mr.Wong is located on the south-west dock of the main spawn island
 A florist named Eito sells flowers and other plants on the south-west dock of the main spawn island.
 
 ###Nyr Flower Shop Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
-|.                      | Cake| ₽210     |
+
 
 ##### Farmer
 * Hay Bale - ₽200
