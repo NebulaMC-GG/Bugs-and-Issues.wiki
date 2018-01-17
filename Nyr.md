@@ -37,12 +37,13 @@ Baker, Fisherman, Farmer
 Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
-|.                      | Poke ball | ₽38      |
-|.                      |Great ball|₽75|
-|.                      |Ultra ball|₽150|
-|.                      | Nest ball|₽50|
-|.                      |   Potion |₽50|
-|.                      |Super Potion|₽100|
+|.                      | Poke ball| ₽38     |
+|.                      |Great ball| ₽75     |
+|.                      |Ultra ball| ₽150    |
+|.                      | Nest ball| ₽50     |
+|.                      |   Potion | ₽50     |
+
+|.                      |Super Potion| ₽100|
 |.                      |   Hyper Potion|₽200|
 |.                      |   Full Heal|₽100|
 |.                      |   Revive|₽500|
