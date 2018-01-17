@@ -68,8 +68,33 @@ A baker named Mr.Wong is located on the south-west dock of the main spawn island
 #### Flower Shop
 A florist named Eito sells flowers and other plants on the south-west dock of the main spawn island.
 
-###Nyr Flower Shop Stock
-
+### Nyr Flower Shop Stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Allium| ₽9     |
+|.                      | Poppy| ₽9     |
+|.                      | Dandelion| ₽9     |
+|.                      | Blue Orchid| ₽9     |
+|.                      | Azure Bluet| ₽9     |
+|.                      | Red Tulip| ₽9     |
+|.                      | White Tulip| ₽9     |
+|.                      | Orange Tulip| ₽9     |
+|.                      | Pink Tulip| ₽9     |
+|.                      | Oxeye Daisy| ₽9     |
+|.                      | Oak Leaves| ₽25     |
+|.                      | Spruce Leaves| ₽25     |
+|.                      | Birch Leaves| ₽25     |
+|.                      | Jungle Leaves| ₽25     |
+|.                      | Acacia Leaves| ₽25     |
+|.                      | Dark Oak Leaves| ₽25     |
+|.                      | Lily Pad| ₽100     |
+|.                      | Sunflower| ₽18    |
+|.                      | Lilac| ₽18     |
+|.                      | Rose Bush| ₽18     |
+|.                      | Peony| ₽18     |
+|.                      | Mycelium| ₽50     |
+|.                      | Grass Block| ₽25     |
+|.                      | Cocoa Beans| ₽9     |
 
 ##### Farmer
 * Hay Bale - ₽200
