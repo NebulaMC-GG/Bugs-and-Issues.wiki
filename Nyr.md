@@ -7,6 +7,7 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 ### Unique Areas
 A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
 ### Quests 
+The following quests start in or around Nyr.
 * Bright New Day
 
 * Murkrow Invasion
@@ -17,6 +18,7 @@ A lush series of connected islands dotted with trees and sandy beaches, Nyr is h
 
 * The Woodworker
 ## Notable Features
+Nry offers fair mix of low level pokemon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
 
 ### Unique NPCs 
 
