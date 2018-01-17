@@ -33,8 +33,10 @@ old dude by the bridge
 
 ### Shopkeepers
 Baker, Fisherman, Farmer
+
 #### Nyr Pokemart
-Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop
+Like all towns Nyr features a Pokemart. A shopkeeper named Mr.Benson runs this shop. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop.
+
 ### Nyr Pokemart Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
@@ -52,27 +54,37 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 |.                      |   Bread|₽75|
 |.                      |   Steak|₽120|
 
-
-
-
-##### Fisherman
-* Old Rod - ₽100
-
-
 #### Baker
 A baker named Mr.Wong is located on the south-west dock of the main spawn island.
 
-### Nry Bakery Stock
+### Nyr Bakery Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Cake| ₽210     |
 |.                      | Cookie| ₽10     |
 |.                      | Pumpkin Pie| ₽120     |
 |.                      | Bread| ₽75     |
-##### Fisherman
-* Fishing Rod - ₽100
-* Cooked Fish - ₽75
-* Boat - ₽25
+
+#### Flower Shop
+A florist named Eito sells flowers and other plants on the south-west dock of the main spawn island.
+
+###Nyr Flower Shop Stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+|.                      | Cake| ₽210     |
+
 ##### Farmer
 * Hay Bale - ₽200
 * Carrot - ₽45
