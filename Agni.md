@@ -36,34 +36,40 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 * Numel - 1 SPECIAL ATTACK EV
 ## Economy
 
-### Shopkeepers
-Butcher, Baker
-#### Pixelmon Items
-* Potion
-* Super Potion 
-* Hyper Potion
-* Full Heal
-* Revive
-* Poke Ball
-* Great Ball 
-* Ultra Ball
-* Repeat Ball
-* Fast Ball 
-* Fire Stone 
-* TM37: Sandstorm 
-* TM28: Dig 
-* TM138: Mud-Slap
-* TM43: Flame Charge 
-* TM11: Sunny Day 
-* TM61: Will O Wisp 
+### Agni Pokemart
+Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. An NPC named James keeps the Pokemart while Eito and Digby keep the Inn. These shops are particularly notable for selling the Fire Stone.
 
-#### Minecraft Items
-* Sandstone 
-* Red Sandstone 
-* Glass 
-* Hard Clay 
-* Cactus 
-* Terracotta 
+#### Agni's Pokemart stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Poke ball| ₽38     |
+|.                      |Great ball| ₽75     |
+|.                      |Ultra ball| ₽150    |
+|.                      | Repeat ball| ₽50   |
+|.                      | Fast ball| ₽50     |
+|.                      |   Potion | ₽50     |
+|.                      |Super Potion| ₽100|
+|.                      |   Hyper Potion|₽200|
+|.                      |   Full Heal|₽100|
+|.                      |   Revive|₽500|
+|.                      |   Sandstone|₽25|
+|.                      |   Chiseled Sandstone|₽25|
+|.                      |   Smooth Sandstone|₽25|
+|.                      |   Red Sand|₽100|
+|.                      |   Red Sandstone|₽400|
+|.                      |   Chiseled Red Sandstone|₽400|
+|.                      |   Smooth Red Sandstone|₽400|
+|.                      |   Terracotta|₽5|
+|.                      |   Cactus|₽9|
+|.                      |   Fire Stone|₽3000|
+|.                      |   TM:37 Sandstorm|₽7500|
+|.                      |   TM:28 Dig|₽2500|
+|.                      |   TM:43 Flame Charge|₽5000|
+|.                      |   TM:11 Sunny Day|₽7500|
+|.                      |   TM:138 Mud Slap|₽2500|
+|.                      |   TM:61 Will-O-Wisp|₽7500|
+|.                      | Glazed Terracotta |₽25|
+
 ##### Butcher
 * Steak 
 * Mutton 
