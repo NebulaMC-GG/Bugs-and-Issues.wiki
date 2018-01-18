@@ -26,13 +26,14 @@ Ground Pokemon are weak against Ice, Water, and  Grass attacks. Keep that in min
 ### NPCs 
 #### Move Tutor
 Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NCP will charge the player rubies as currency for his services.
-##### Moves
+#### Moves
 |**Move**||**Cost**|
 |Fire Pledge|10 Rubies|
 |Heat Wave|15 Rubies|
 |Block|10 Rubies|
 |Covet|5 Rubies|
 |Heal Bell|10 Rubies|
+
 ### Pokémon Spawning
 * Solrock - 2 ATTACK EV
 * Dugtrio - 2 SPEED EV
