@@ -43,7 +43,7 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 
 
 ### Nyr Pokemart
-Like all towns Nyr features a Pokemart. A shopkeeper named Mr.Benson runs this shop. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop.
+Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop.
 
 #### Nyr Pokemart Stock
 | **sprite**            | **Item** |**Price**|
@@ -73,7 +73,7 @@ A suspicious looking stranger has been reported hiding somewhere around Nyr's Po
 |.                      | Any Megastone| ₽20000|
 
 ### Baker
-A baker named Mr.Wong is located on the south-west dock of the main spawn island.
+A baked goods vender is located on the south-west dock of the main spawn island.
 
 #### Nyr Bakery Stock
 | **sprite**            | **Item** |**Price**|
@@ -84,7 +84,7 @@ A baker named Mr.Wong is located on the south-west dock of the main spawn island
 |.                      | Bread| ₽75     |
 
 ### Flower Shop
-A florist named Eito sells flowers and other plants on the south-west dock of the main spawn island.
+A florist sells flowers and other plants on the south-west dock of the main spawn island.
 
 #### Nyr Flower Shop Stock
 | **sprite**            | **Item** |**Price**|
