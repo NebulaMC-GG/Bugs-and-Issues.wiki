@@ -78,11 +78,18 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |.                      |   TM:61 Will-O-Wisp|₽7500|
 |.                      | Glazed Terracotta |₽25|
 
-##### Butcher
-* Steak 
-* Mutton 
-##### Baker
-* Cake 
-* Bread 
-* Cookie 
-* Pumpkin Pie 
+### Fishing shop
+
+#### Fishing shop stock
+
+
+### Bakery
+A bakery is located on the southern edge of the town.
+
+#### Bakery Stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Cake| ₽210     |
+|.                      | Cookie| ₽10     |
+|.                      | Pumpkin Pie| ₽120     |
+|.                      | Bread| ₽75     |
