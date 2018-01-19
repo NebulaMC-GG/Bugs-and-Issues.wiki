@@ -45,7 +45,7 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 ## Economy
 
 ### Agni Pokemart
-Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. An NPC named James keeps the Pokemart while Eito and Digby keep the Inn. These shops are particularly notable for selling the Fire Stone.
+Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone.
 
 #### Agni's Pokemart stock
 | **sprite**            | **Item** |**Price**|
