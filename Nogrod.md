@@ -6,7 +6,7 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 A mountainous town dictated by a large series of underground caves the cavernous aesthetic of the town drags many curious eyes to the features, such as a pool of water trickling down the mountain the town sits on, a large bridge over the main cavern, small spots of vegetation in the cave, and long corridors of mines.
 
 ### Quests
-* As Iron Sharpens Iron
+The following quests start in Nogrod. Quests in _italics_ have some prerequisite that must be met before the player is able to start the quest. 
 
 * Bump in the Night
 
@@ -17,52 +17,66 @@ A mountainous town dictated by a large series of underground caves the cavernous
 * The Steel Curtain
 
 * Where the Grass is Greener Ch1
+
+* _As Iron Sharpens Iron_
 ## Notable Features
 
+### Steel Gym
+Nogrod is home to the Steel type Gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 30. Challenger's Pokemon may be up to level 35. Players who managed to defeat one of the gym leaders here will receive the Mine Badge, which is needed to challenge the Fighting Gym in Kuan-Ti.
+
+Steel Type Pokemon are weak against Fire, Ground and Fighting attacks. Keep this in mind when building a team to take on the gym.
+
 ### NPCs 
+
 #### Move Tutor
--710, 76, -690 - Iron
-* Drill Run
-* Earth Power
-* Ancient Power
-* Iron Defense
-* Iron Head
+Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player iron ingots as currency for his services.
+|| **Move** | **Cost** |
+| ------------- | ------------- |
+|Drill Run|15 Ingots|
+|Earth Power|15 Ingots|
+|Ancient Power|15 Ingots|
+|Iron Defense|5 Ingots|
+|Iron Head|10 Ingots|
 ### Pokémon Spawning
 * Hitmontop - 2 SPECIAL DEFENSE EV
 * Lunatone - 2 SPECIAL ATTACK EV
 * Machop - 1 ATTACK EV
+
 ## Economy
 
-### Shopkeepers
-Butcher, Alchemist
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball
-* Ultra Ball 
-* Heavy Ball
-* Timer Ball 
-* TM74: Gyro Ball 
-* TM69: Rock Polish 
-* TM23: Smack Down 
-* TM129: Rollout 
-* TM94: Rock Smash 
-* TM39: Rock Tomb 
 
-#### Minecraft Items
-* Stone 
-* Granite
-* Andesite 
-* Diorite 
-* Iron 
-* Gold 
-* Coal
-* Lapis
-* Anvil 
+### Nogrod Pokemart
+Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart in Nogrod, however, ahs an identical selection of items. The Pokemart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
+#### Nogrod Pokemart Stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+||Poke Ball |₽38|
+||Great Ball|₽75 |
+||Ultra Ball |₽150|
+||Heavy Ball|₽50|
+||Timer Ball |₽50|
+||Potion |₽50|
+|| Super Potion |₽100|
+||Hyper Potion |₽200|
+||Full Heal |₽100|
+||Revive |₽500|
+||Stone |₽3|
+||Granite|₽3|
+||Andesite |₽3|
+||Diorite |₽3|
+||Aluminum Ingot|₽21|
+||Iron Ingot|₽25|
+||Gold Ingot|₽30|
+||Coal|₽3|
+||Ink Sack|₽9|
+||Anvil |₽775|
+||TM74: Gyro Ball |₽15000|
+||TM69: Rock Polish |₽7500|
+||TM23: Smack Down |₽5000|
+||TM129: Rollout |₽2500|
+||TM94: Rock Smash |₽2500|
+||TM39: Rock Tomb |₽5000|
+
 ##### Butcher:
 * Steak 
 * Mutton 
