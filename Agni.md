@@ -52,17 +52,18 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 
 ## Economy
 
+
 ### Agni Pokemart
-Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone.
+Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone. This shop's specialty Poke'balls are the Repeat Ball and the Fast Ball.
 
 #### Agni's Pokemart stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
-|.                      | Poke ball| ₽38     |
-|.                      |Great ball| ₽75     |
-|.                      |Ultra ball| ₽150    |
-|.                      | Repeat ball| ₽50   |
-|.                      | Fast ball| ₽50     |
+|.                      | Poke Ball| ₽38     |
+|.                      |Great Ball| ₽75     |
+|.                      |Ultra Ball| ₽150    |
+|.                      | Repeat Ball| ₽50   |
+|.                      | Fast Ball| ₽50     |
 |.                      |   Potion | ₽50     |
 |.                      |Super Potion| ₽100|
 |.                      |   Hyper Potion|₽200|
