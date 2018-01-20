@@ -22,7 +22,7 @@ The following quests start Agni. Quests in _italics_ have some prerequisite that
 ## Notable Features
 
 ### Ground Gym
-Agni is home to the ground type Gym, located in the north of the town. The gym's Pokemon will all be level 20. Challenger's pokemon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Steel Gym.
+Agni is home to the ground type Gym, located in the north of the town. The gym's Pokemon will all be level 20. Challenger's pokemon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Steel Gym in Nogrod.
 
 Ground Pokemon are weak against Ice, Water, and  Grass attacks. Keep that in mind when building a team to take on the gym.
 
