@@ -79,9 +79,15 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |.                      | Glazed Terracotta |₽25|
 
 ### Fishing shop
+Agni is home to a fishing shop, located in the south-west corner of the town.
 
 #### Fishing shop stock
-
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+||Cooked Fish|₽75|
+||Fishing Rod|₽100|
+||Old Rod|₽100|
+||Any Boat|₽25|
 
 ### Bakery
 A bakery is located on the southern edge of the town.
