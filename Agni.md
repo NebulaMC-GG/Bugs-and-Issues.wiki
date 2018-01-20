@@ -5,27 +5,44 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 
 ### Unique Areas
 A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay mountains and some sparse vegetation it also houses archaeological dig sites, a collection of corridors under the Agni Gym, many open fires designed for the alleviation of trash as well as an oasis in the center of the town.
+
+## Notable Features
+
 ### Quests
-* _Avenging Flames_
+The following quests start Agni. Quests in _italics_ have some prerequisite that must be met before starting the quest.
 
 * Cheery Trainer
 
-* The Mindless Trainer Ch1
+* The Mindless Traveler Ch1
 
 * Sand Must Flow
 
 * The Way of the Gym
 
+* _Avenging Flames_
+
 ## Notable Features
 
 ### Ground Gym
-Agni is home to the ground type Gym, located in the north of the town. The gym's pokemon will all be level 20. Challenger's pokemon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Steel Gym.
+Agni is home to the ground type Gym, located in the north of the town. The gym's Pokemon will all be level 20. Challenger's pokemon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Steel Gym.
 
 Ground Pokemon are weak against Ice, Water, and  Grass attacks. Keep that in mind when building a team to take on the gym.
 
+### Pokémon Spawning
+These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
+
+* Solrock - 2 ATTACK EV
+* Dugtrio - 2 SPEED EV
+* Graveler - 2 DEFENSE EV
+* Aipom - 1 SPEED EV
+* Trapinch - 1 ATTACK EV
+* Numel - 1 SPECIAL ATTACK EV
+
 ### NPCs 
+
 #### Move Tutor
-Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NCP will charge the player rubies as currency for his services.
+Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player rubies as currency for his services.
+
 #### Moves
 | **Move** | **Cost** |
 | ------------- | ------------- |
@@ -35,13 +52,6 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 | Covet | 5 Rubies |
 | Heal Bell | 10 Rubies |
 
-### Pokémon Spawning
-* Solrock - 2 ATTACK EV
-* Dugtrio - 2 SPEED EV
-* Graveler - 2 DEFENSE EV
-* Aipom - 1 SPEED EV
-* Trapinch - 1 ATTACK EV
-* Numel - 1 SPECIAL ATTACK EV
 ## Economy
 
 ### Agni Pokemart
