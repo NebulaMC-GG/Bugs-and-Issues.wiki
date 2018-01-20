@@ -32,6 +32,7 @@ Steel Type Pokemon are weak against Fire, Ground and Fighting attacks. Keep this
 Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player iron ingots as currency for his services.
 
 #### Moves Taught
+<!--images here later maybe description of each move? Fix Agni's to do so too?-->
 | **Move** | **Cost** |
 | ------------- | ------------- |
 |Drill Run|15 Ingots|
@@ -41,6 +42,7 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 |Iron Head|10 Ingots|
 
 ### Pokémon Spawning
+<!--Remember to add mines Pokemon-->
 * Hitmontop - 2 SPECIAL DEFENSE EV
 * Lunatone - 2 SPECIAL ATTACK EV
 * Machop - 1 ATTACK EV
