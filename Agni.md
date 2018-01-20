@@ -6,8 +6,6 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 ### Unique Areas
 A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay mountains and some sparse vegetation it also houses archaeological dig sites, a collection of corridors under the Agni Gym, many open fires designed for the alleviation of trash as well as an oasis in the center of the town.
 
-## Notable Features
-
 ### Quests
 The following quests start Agni. Quests in _italics_ have some prerequisite that must be met before starting the quest.
 
