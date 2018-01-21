@@ -91,13 +91,19 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 ||TM94: Rock Smash |₽2500|
 ||TM39: Rock Tomb |₽5000|
 
-##### Butcher:
+### Butcher:
 * Steak 
 * Mutton 
-##### Alchemist:
-* Nether Wart 
-* Nether Wart Block 
-* Brewing Stand 
-* Glass Bottle 
-* Blaze Powder 
-* Slime Ball 
+### Alchemist
+Multiple alchemists (potion shops) are located in Nogrod. One is located very close to /warp Nogrod, in the south-eash corner of the cliff face.
+
+#### Alchemist stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+||Brewing Stand |₽200|
+|| Nether Wart |₽20|
+||Nether Wart Block |₽100|
+||Red Nether Brick|₽100|
+||Glass Bottle |₽25|
+||Slime Ball |₽100|
+||Blaze Powder |₽50|
