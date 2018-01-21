@@ -34,12 +34,12 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 #### Moves Taught
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |----- |----- |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |Drill Run||||||15 Ingots|
 |Earth Power||||||15 Ingots|
 |Ancient Power||||||15 Ingots|
 |Iron Defense||||||5 Ingots|
-|Iron Head|Physical| Steel| 80 power|100% accuracy |30% chance to cause the target to flinch|10 Ingots |
+|Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|10 Ingots |
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Nogrod, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
