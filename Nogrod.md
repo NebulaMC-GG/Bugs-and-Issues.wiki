@@ -52,9 +52,9 @@ On the surface you can expect to encounter the following Pokemon:
 
 If you venture into the mine shafts beneath the city you will find more Pokemon. The mines can be acceced from the cave side of the city. The following Pokemon inhabit the mines:
 
-*Sableye - 1 ATTACK EV 1 DEFENSE EV
-*Aron  - 1 DEFENSE EV
-*Lairon - 2 DEFENSE EV
+* Sableye - 1 ATTACK EV 1 DEFENSE EV
+* Aron  - 1 DEFENSE EV
+* Lairon - 2 DEFENSE EV
 
 ## Economy
 
