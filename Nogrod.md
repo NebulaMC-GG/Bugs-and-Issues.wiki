@@ -91,9 +91,16 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 ||TM94: Rock Smash |₽2500|
 ||TM39: Rock Tomb |₽5000|
 
-### Butcher:
-* Steak 
-* Mutton 
+### Butcher
+Nogrod is home to a few butchers.
+
+#### Butcher's stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+||Cooked Chicken|₽90|
+||Cooked Mutton|₽90|
+||Steak|₽120|
+
 ### Alchemist
 Multiple alchemists (potion shops) are located in Nogrod. One is located very close to /warp Nogrod, in the south-eash corner of the cliff face.
 
