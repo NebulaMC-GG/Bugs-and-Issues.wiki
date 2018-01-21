@@ -42,10 +42,19 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 |Iron Head|10 Ingots|
 
 ### Pokémon Spawning
-<!--Remember to add mines Pokemon-->
+These will not be the only wild Pokemon you will see in Nogrod, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
+
+On the surface you can expect to encounter the following Pokemon:
+
 * Hitmontop - 2 SPECIAL DEFENSE EV
 * Lunatone - 2 SPECIAL ATTACK EV
 * Machop - 1 ATTACK EV
+
+If you venture into the mine shafts beneath the city you will find more Pokemon. The mines can be acceced from the cave side of the city. The following Pokemon inhabit the mines:
+
+*Sableye - 1 ATTACK EV 1 DEFENSE EV
+*Aron  - 1 DEFENSE EV
+*Lairon - 2 DEFENSE EV
 
 ## Economy
 
