@@ -35,10 +35,10 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Drill Run||||||15 Ingots|
-|Earth Power||||||15 Ingots|
-|Ancient Power||||||15 Ingots|
-|Iron Defense||||||5 Ingots|
+|Drill Run|Physical|Ground|80|95%|An attack with an increased critical hit chance|15 Ingots|
+|Earth Power|Special|Ground|90|100%| 10% chance to lower the target's special defense|15 Ingots|
+|Ancient Power|Special|Rock|60|100%| 10% chance to raise all of the user's stats|15 Ingots|
+|Iron Defense|Status|Steel|--|--|Sharply raises the user's defense stat|5 Ingots|
 |Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|10 Ingots |
 
 ### Pokémon Spawning
