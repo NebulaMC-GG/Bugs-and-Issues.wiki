@@ -34,7 +34,7 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 #### Moves Taught
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |
+| ------------- | ------------- | ----- |----- |----- |----- |----- |
 |Drill Run||||||15 Ingots|
 |Earth Power||||||15 Ingots|
 |Ancient Power||||||15 Ingots|
