@@ -42,13 +42,13 @@ These will not be the only wild Pokemon you will see in Agni, but the following 
 Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player rubies as currency for his services.
 
 #### Moves
-| **Move** | **Cost** |
-| ------------- | ------------- |
-| Fire Pledge | 10 Rubies |
-| Heat Wave | 15 Rubies |
-| Block | 10 Rubies |
-| Covet | 5 Rubies |
-| Heal Bell | 10 Rubies |
+| **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
+| ------------- | ------------- |--|--|--|--|--|
+| Fire Pledge |||||| 10 Rubies |
+| Heat Wave | |||||15 Rubies |
+| Block |||||| 10 Rubies |
+| Covet |||||| 5 Rubies |
+| Heal Bell |||||| 10 Rubies |
 
 ## Economy
 
