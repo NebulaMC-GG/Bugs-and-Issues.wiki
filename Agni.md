@@ -88,7 +88,7 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |.                     | Glazed Terracotta |₽25|
 
 <details> 
-  <summary>Veiw sold TMs in detail</summary>
+  <summary>View sold TMs in detail</summary>
 
    | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
 |--|--|--|--|--|--|
