@@ -85,7 +85,19 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |.                      |   TM:11 Sunny Day|₽7500|
 |.                      |   TM:138 Mud Slap|₽2500|
 |.                      |   TM:61 Will-O-Wisp|₽7500|
-|.                      | Glazed Terracotta |₽25|
+|.                     | Glazed Terracotta |₽25|
+
+<details> 
+  <summary>Veiw sold TMs in detail</summary>
+
+   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
+|--|--|--|--|--|--|
+|TM:11 Sunny Day||||||
+|TM:28 Dig||||||
+|TM:61 Will-O-Wisp||||||
+|TM:138 Mud Slap||||||
+
+</details> 
 
 ### Fishing shop
 Agni is home to a fishing shop, located in the south-west corner of the town.
