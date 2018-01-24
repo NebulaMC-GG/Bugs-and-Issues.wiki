@@ -8,16 +8,22 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture and bright colors of this town shows off its many features such as, a bright cherry tree in the middle of town, lanterns strung across the town buildings, winding paths leading to the buildings, and relaxing hot springs
 
 ### Quests
+The following quests start in or near Kaun-Ti. Quests in _italics_ have some prerequisite that must be met before the player is able to start the quest. 
 * Cherry Blossoms
-
-* _Enter the Dojo_
 
 * Lost at Sea 
 
 * Man and Mankey
 
-* Mindless Traveler Ch2
+* _Enter the Dojo_
+
+* _Mindless Traveler Ch2_
 ## Notable Features
+
+### Fighting Gym
+Kuan-Ti is home to the Fighting type Gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Mine Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Ice Gym in Skadi.
+
+Fighting Type Pokemon are weak against Fairy, Flying and Psychic attacks. Keep this in mind when building a team to take on the gym.
 
 ### NPCs 
 #### Move Tutor
