@@ -92,10 +92,10 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 
    | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
 |--|--|--|--|--|--|
-|TM:11 Sunny Day||||||
-|TM:28 Dig||||||
-|TM:61 Will-O-Wisp||||||
-|TM:138 Mud Slap||||||
+|TM:11 Sunny Day|Status|Fire|--|--|Sets the battle's weather to [Sunny](https://bulbapedia.bulbagarden.net/wiki/Harsh_sunlight)|
+|TM:28 Dig| Physical|Ground|80|100%|Dig  hole, avoiding most attacks. then attacks the second turn|
+|TM:61 Will-O-Wisp|Status|Fire|--|85%|Inflicts a Brun on the target.|
+|TM:138 Mud Slap|Special|Ground|20|100%|Lowers the target's accuracy.|
 
 </details> 
 
