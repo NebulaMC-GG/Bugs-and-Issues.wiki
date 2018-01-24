@@ -91,6 +91,19 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 ||TM94: Rock Smash |₽2500|
 ||TM39: Rock Tomb |₽5000|
 
+<details> 
+  <summary>View sold TMs in detail</summary>
+
+   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
+|--|--|--|--|--|--| 
+|TM23: Smack Down|Physical|Rock|50|100%|Causes otherwise immune targets to be effected by Ground type moves.|
+|TM39: Rock Tomb|Physical|Rock|60|95%|Lowers the target's speed stat.|
+|TM69: Rock Polish |Status|Rock|--|--|Sharply raises the user's speed stat.|
+|TM74: Gyro Ball|Physical|Steel|Varies|100%|Does more damage the slower the target and the faster the user.|
+|TM94: Rock Smash|Physical|Fighting|40|100%|50% chance to lower the target's defense.|
+|TM129: Rollout|Physical|Rock|30|90%|Inflicts damage over five turns, doubling in power for each consecutive hit.|
+</details>
+
 ### Butcher
 Nogrod is home to a few butchers.
 
