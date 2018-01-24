@@ -18,7 +18,7 @@ The following quests start in Nogrod. Quests in _italics_ have some prerequisite
 
 * Where the Grass is Greener Ch1
 
-* _As Iron Sharpens Iron_
+* As Iron Sharpens Iron
 ## Notable Features
 
 ### Steel Gym
