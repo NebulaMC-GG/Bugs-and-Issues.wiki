@@ -26,14 +26,19 @@ Kuan-Ti is home to the Fighting type Gym, located in the north-west corner of th
 Fighting Type Pokemon are weak against Fairy, Flying and Psychic attacks. Keep this in mind when building a team to take on the gym.
 
 ### NPCs 
+
 #### Move Tutor
--426, 152, -1151 - Crystal
-* Low Kick
-* Superpower
-* Vacuum Wave
-* Helping Hand
-* Hyper Voice
-* Last Resort
+Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge of the city, at coordinates -426, 152, -1151. This NPC charges both bricks and crystal for his services. 
+
+#### Moves Taught
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|Low Kick|||||||
+|Superpower|||||||
+|Vacuum Wave|||||||
+|Helping Hand|||||||
+|Hyper Voice|||||||
+|Last Resort|||||||
 ### Pokémon Spawning
 * Phanpy - 1 HEALTH POINT EV
 * Machop - 1 ATTACK EV
