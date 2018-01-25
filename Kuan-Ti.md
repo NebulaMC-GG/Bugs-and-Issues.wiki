@@ -36,9 +36,10 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Low Kick|Physical|Fighting|--|100%|Has greater power, the heavier the target.|10 Bricks|
 |Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|15 Bricks|
 |Vacuum Wave|Special|Fighting|40|100%|Always attacks first.|10 Bricks|
-|Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle|5 Bricks|
-|Hyper Voice|||||||
-|Last Resort|||||||
+|Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 Bricks|
+|Hyper Voice|Special|Normal|90|100%|--|15 Crystals|
+|Last Resort|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 Bricks
+|
 ### Pokémon Spawning
 * Phanpy - 1 HEALTH POINT EV
 * Machop - 1 ATTACK EV
