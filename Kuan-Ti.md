@@ -33,8 +33,8 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Low Kick|||||||
-|Superpower|||||||
+|Low Kick|Physical|Fighting|--|100%|Has greater power, the heavier the target.|10 Bricks|
+|Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|15 Bricks|
 |Vacuum Wave|||||||
 |Helping Hand|||||||
 |Hyper Voice|||||||
