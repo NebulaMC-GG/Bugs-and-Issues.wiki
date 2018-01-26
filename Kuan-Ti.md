@@ -46,26 +46,49 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 * Golduck - 2 SPECIAL ATTACK EV
 ## Economy
 
-### Shopkeepers
-Fisherman
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball 
-* Ultra Ball 
-* Premier Ball 
-* Safari Ball 
-* Shiny Stone 
-* TM08: Bulk Up 
-* TM107: Submission
-* TM31: Brick Break 
-* TM52: Focus Punch 
-* TM143: Detect 
-* TM108: Counter 
+### Kuan-ti Pokemart
+Like other towns, Kuan-ti has more than one Pokemart each with an identical stock. These shops are particularly notable for selling the Shiny Stone. This shop's specialty Poke'balls are the Premier Ball and the Safari Ball.
+
+#### Kuan-Ti Pokemart stock
+| **sprite**            | **Item** |**Price**|
+| :-------------------- |:--------:|:-------:|
+|.                      | Poke Ball| ₽38     |
+|.                      |Great Ball| ₽75     |
+|.                      |Ultra Ball| ₽150    |
+|.                      |Premier Ball| ₽50   |
+|.                      |Safari Ball| ₽50     |
+|.                      |   Potion | ₽50     |
+|.                      |Super Potion| ₽100|
+|.                      |   Hyper Potion|₽200|
+|.                      |   Full Heal|₽100|
+|.                      |   Revive|₽500|
+|.                      |   Acacia Wood|₽10|
+|.                      |   Stone Bricks|₽3|
+|.                      |  Mossy Stone Bricks|₽3|
+|.                      |  Cracked Stone Bricks|₽3|
+|.                      |  Chiseled Stone Bricks|₽3|
+|.                      |  Bricks|₽15|
+|.                      |   Shiny Stone|₽3000|
+|.                      |TM:08 Bulk Up|₽7500|
+|.                      |TM:107 Submission|₽2500|
+|.                      |TM:31 Brick Break|₽15000|
+|.                      |TM:143 Detect|₽15000|
+|.                      |TM:108 Counter|₽5000|
+|.                      |TM:148 Focus Punch|2500₽|
+<details> 
+  <summary>View sold TMs in detail</summary>
+
+   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
+|--|--|--|--|--|--|
+|TM:08 Bulk Up||||||
+|TM:31 Brick Break||||||
+|TM:107 Submission||||||
+|TM:108 Counter||||||
+|TM:143 Detect||||||
+|TM:148 Focus Punch||||||
+
+</details> 
+
 ##### Fisherman
 * Old Rod
 #### Minecraft Items
