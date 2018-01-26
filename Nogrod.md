@@ -60,7 +60,7 @@ If you venture into the mine shafts beneath the city you will find more Pokemon.
 
 
 ### Nogrod Pokemart
-Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart in Nogrod, however, ahs an identical selection of items. The Pokemart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
+Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart in Nogrod, however, has an identical selection of items. The Pokemart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
 #### Nogrod Pokemart Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
