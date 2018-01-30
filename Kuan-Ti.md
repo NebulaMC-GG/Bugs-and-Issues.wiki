@@ -83,9 +83,9 @@ Like other towns, Kuan-ti has more than one Pokemart each with an identical stoc
 |TM:08 Bulk Up|Status|Fighting|--|--|Raises the users Attack and Defense stats.|
 |TM:31 Brick Break|Physical|Fighting|75|100%|Removes a target's light screen or reflect.|
 |TM:107 Submission|Physical|Fighting|80|80%|Damages the user for 1/4 of the damage dealt to the target. |
-|TM:108 Counter||||||
-|TM:143 Detect||||||
-|TM:148 Focus Punch||||||
+|TM:108 Counter|Physical|Fighting|--|100%|Attacks the target for double any damage received by the user that turn. Always goes last.|
+|TM:143 Detect|Status|Fighting|--|--|Protects the user from all damage and other effects, may fail if used in succession.|
+|TM:148 Focus Punch|Physical|Fighting|150|100%|A powerful attack that will fail if the user is damaged first in the turn.|
 
 </details> 
 
