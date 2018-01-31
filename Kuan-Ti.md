@@ -25,6 +25,13 @@ Kuan-Ti is home to the Fighting type Gym, located in the north-west corner of th
 
 Fighting Type Pokemon are weak against Fairy, Flying and Psychic attacks. Keep this in mind when building a team to take on the gym.
 
+### Pokémon Spawning
+These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
+* Phanpy - 1 HEALTH POINT EV
+* Machop - 1 ATTACK EV
+* Graveler - 1 DEFENSE EV
+* Golduck - 2 SPECIAL ATTACK EV
+
 ### NPCs 
 
 #### Move Tutor
@@ -39,11 +46,7 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 Bricks|
 |Hyper Voice|Special|Normal|90|100%|--|15 Crystals|
 |Last Resort|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 Bricks|
-### Pokémon Spawning
-* Phanpy - 1 HEALTH POINT EV
-* Machop - 1 ATTACK EV
-* Graveler - 1 DEFENSE EV
-* Golduck - 2 SPECIAL ATTACK EV
+
 ## Economy
 
 ### Kuan-ti Pokemart
