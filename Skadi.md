@@ -16,8 +16,9 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 * Where the Grass is Greener Ch2
 
 * Winged Nightmare
-## Notable Features
 
+## Notable Features
+<!--lv30 enchant table-->
 ### NPCs 
 #### Move Tutor
 423, 79, -984 - Pixelmon Snowball
