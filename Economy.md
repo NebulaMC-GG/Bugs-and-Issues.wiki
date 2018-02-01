@@ -153,7 +153,6 @@ Here is a table of every item that can be exchanged for currency, this is done f
 ### Tools
 | **Item**              | **Buy**  | **Sell**|
 | :---------------------|:--------:|:-------:|
-| Bucket                | ₽100     | ₽35     |
 | Music Disks (All)     | NA       | ₽25     |
 | Name Tag              | NA       | ₽50     |
 | Diamond Horse Armor   | NA       | ₽250    |
