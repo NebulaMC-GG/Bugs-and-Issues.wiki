@@ -15,7 +15,7 @@ The following quests start in or near Kaun-Ti. Quests in _italics_ have some pre
 
 * Man and Mankey
 
-* _Enter the Dojo_
+* _Enter the Dojo_ - **X**: -248 **Y**: 126 **Z**: -1009
 
 * _Mindless Traveler Ch2_
 ## Notable Features
