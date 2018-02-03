@@ -18,8 +18,20 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 * Winged Nightmare
 
 ## Notable Features
-<!--lv30 enchant table-->
+
+### Ice Gym
+Agni is home to the ice type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's pokemon may be up to level 55. A player must also have the Rumble Badge from Kaun-Ti's gym to challenge Nogrod's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
+
+Ground Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
+
+### Ice Rock
+Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glacion. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
+
+### Enchantment Table
+Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
+
 ### NPCs 
+
 #### Move Tutor
 423, 79, -984 - Pixelmon Snowball
 * Foul Play
@@ -32,6 +44,8 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 * Mareep - 1 SPECIAL ATTACK EV
 * Swinub - 1 ATTACK EV
 * Spheal - 1 HEALTH POINT EV
+* Zubat - 1 SPEED EV
+* Golbat - 2 SPEED EVS
 ## Economy
 
 ### Shopkeepers
