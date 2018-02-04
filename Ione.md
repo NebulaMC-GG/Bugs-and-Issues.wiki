@@ -27,6 +27,7 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 * Super Fange
 * Uproar
 * After You
+* Hyper Voice
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
 * Marill - 2 HEALTH POINT EV
