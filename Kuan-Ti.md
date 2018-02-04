@@ -44,7 +44,7 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|15 Bricks|
 |Vacuum Wave|Special|Fighting|40|100%|Always attacks first.|10 Bricks|
 |Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 Bricks|
-|Aura Sphere|Special|Fighting|80|100%|Bypasses accuracy checks to always hit|15 Crystals|
+|Aura Sphere|Special|Fighting|80|100%|Bypasses accuracy checks to always hit|15 Bricks|
 |Last Resort|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 Bricks|
 
 ## Economy
