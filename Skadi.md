@@ -34,6 +34,8 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 
 #### Move Tutor
 423, 79, -984 - Pixelmon Snowball
+
+####Moves Offered
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |Foul Play|||||||
@@ -42,6 +44,7 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 |Ominous Wind|||||||
 |Spite|||||||
 |Pain Split|||||||
+
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
 * Swinub - 1 ATTACK EV
