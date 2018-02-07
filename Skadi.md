@@ -22,7 +22,7 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ### Ice Gym
 Agni is home to the ice type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's pokemon may be up to level 55. A player must also have the Rumble Badge from Kaun-Ti's gym to challenge Nogrod's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
 
-Ground Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
+Ice Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
 
 ### Ice Rock
 Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glacion. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
