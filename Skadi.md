@@ -36,14 +36,12 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 423, 79, -984 - Pixelmon Snowball
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-||||||||
-||||||||
-* Foul Play
-* Knock off
-* Sucker Punch
-* Ominous Wind
-* Spite
-* Pain Split
+|Foul Play|||||||
+|Knock off|||||||
+|Sucker Punch|||||||
+|Ominous Wind|||||||
+|Spite|||||||
+|Pain Split|||||||
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
 * Swinub - 1 ATTACK EV
