@@ -34,6 +34,10 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 
 #### Move Tutor
 423, 79, -984 - Pixelmon Snowball
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+||||||||
+||||||||
 * Foul Play
 * Knock off
 * Sucker Punch
