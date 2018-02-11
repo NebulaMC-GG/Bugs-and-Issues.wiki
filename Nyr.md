@@ -43,7 +43,7 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 
 
 ### Nyr Pokemart
-Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop's specialty Poke'ball is the Nest Ball
+Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop's specialty Poke'balls are the Nest Ball and the Master Ball.
 
 #### Nyr Pokemart Stock
 | **sprite**            | **Item** |**Price**|
@@ -51,6 +51,7 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 |.                      | Poke Ball| ₽38     |
 |.                      |Great Ball| ₽75     |
 |.                      |Ultra Ball| ₽150    |
+|                       |Master Ball| ₽2000|
 |.                      | Nest Ball| ₽50     |
 |.                      |   Potion | ₽50     |
 |.                      |Super Potion| ₽100|
