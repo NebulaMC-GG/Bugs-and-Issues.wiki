@@ -43,9 +43,11 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 
 
 ### Nyr Pokemart
-Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop's specialty Poke'balls are the Nest Ball and the Master Ball.
+Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop features five vendors and between them sell a huge variety of items. 
 
-#### Nyr Pokemart Stock
+The shop's five vendors are a General Pokemart, A TM shop, A machines shop, a megastone shop, and a rare/held items shop.
+
+#### Nyr General Pokemart Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
 |.                      | Poke Ball| ₽38     |
@@ -63,15 +65,22 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 |.                      |   Bread|₽75|
 |.                      |   Steak|₽120|
 
-### Black Market?
-A suspicious looking stranger has been reported hiding somewhere around Nyr's Pokemart...
+#### Nyr TM Shop
+Nyr's TM shop sells nearly every TM in the game, except for the TMs awarded from gym battles. Tms range in price from ₽1,000 to ₽10,000. There are too many to effectively list here but if you would like to view a list of the TMs and which moves they offer [you can click here.](https://bulbapedia.bulbagarden.net/wiki/TM#Generation_VI) and check the 'Generation VI' list. 
 
-#### Shady guy's stock
+#### Nyr Machines Shop
+The Machines Vendor sells of of the basic machines players might want for their home outside of the RPG world, and who do not wish to craft them.
+
+#### Nyr Machines Shop Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
-|.                      | Sachet| ₽10000|
-|.                      | Whipped Dream| ₽10000|
-|.                      | Any Megastone| ₽20000|
+||Healer|₽500|
+||PC|₽500|
+||Trade Machine|₽500|
+||Mechanical Anvil|₽500|
+||Fossil Cleaner|₽500|
+||Fossil Machine|₽500|
+||Ranch Block|₽1000|
 
 ### Baker
 A baked goods vender is located on the south-west dock of the main spawn island.
