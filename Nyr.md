@@ -45,7 +45,7 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 ### Nyr Pokemart
 Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop features five vendors and between them sell a huge variety of items. 
 
-The shop's five vendors are a General Pokemart, A TM shop, A machines shop, a megastone shop, and a rare/held items shop.
+The shop's five vendors are a General Pokemart, A TM shop, A machines shop, a megastone shop, and a held items shop.
 
 #### Nyr General Pokemart Stock
 | **sprite**            | **Item** |**Price**|
@@ -81,6 +81,10 @@ The Machines Vendor sells of of the basic machines players might want for their 
 ||Fossil Cleaner|₽500|
 ||Fossil Machine|₽500|
 ||Ranch Block|₽1000|
+
+#### Megastone Vendor
+
+#### Held Item Vendor
 
 ### Baker
 A baked goods vender is located on the south-west dock of the main spawn island.
