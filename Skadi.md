@@ -38,8 +38,8 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 #### Moves Offered
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Foul Play|||||||
-|Knock off|||||||
+|Foul Play|Physical|Dark|95|100%|Uses the target's attack stat for damage||
+|Knock off|Physical|Dark|65|100%|Makes the target's held item unusable for the duration of the battle||
 |Sucker Punch|||||||
 |Ominous Wind|||||||
 |Spite|||||||
