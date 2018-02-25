@@ -3,7 +3,7 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ##### Coordinates: -660, 110, -710
 
 ### Unique Areas
-A mountainous town dictated by a large series of underground caves the cavernous aesthetic of the town drags many curious eyes to the features, such as a pool of water trickling down the mountain the town sits on, a large bridge over the main cavern, small spots of vegetation in the cave, and long corridors of mines.
+A mountainous town dictated by a large series of underground caves. the cavernous aesthetic of the town drags many curious eyes to the features, such as a pool of water trickling down the mountain the town sits on, a large bridge over the main cavern, small spots of vegetation in the cave, and long corridors of mines.
 
 ### Quests
 The following quests start in Nogrod. Quests in _italics_ have some prerequisite that must be met before the player is able to start the quest. 
