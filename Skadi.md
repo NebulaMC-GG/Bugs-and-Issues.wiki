@@ -1,10 +1,10 @@
 # Lore
 This small town is all that’s left of the once proud Kingdom of Skadara. The Skadarians, lead by their soon to be King, Menisis the Founder, established their town around a lake in the far north. At the time this lake sat between iron rich mountains and lush fields. For years the town prospered, and later grew into a small but powerful city state. It’s Trainers, who they dubbed Knights, roamed the lands removing threats be they Human or Pokemon in nature.
-Then came the war of the three birds. Shadara took the brunt of this war as the majority of it’s destructive fighting was fought on their land. Nearly all vegetation was burnt to cinders and ground became crusted with ice. The war had an awful impact on the land and people, it changed the climate of the region forever. In their most desperate hour their current King, King Menius the Noble, sacrificed himself and a legion of loyal knights to trap Articuno. Thus scaring off the other two bird and ending the war. However the cost was great. Without their king, land, or knights, the city state fell into ruin. Today it is a former shell of itself.
+Then came the war of the three birds. Skadara took the brunt of this war as the majority of it’s destructive fighting was fought on their land. Nearly all vegetation was burnt to cinders and ground became crusted with ice. The war had an awful impact on the land and people, it changed the climate of the region forever. In their most desperate hour their current King, King Menius the Noble, sacrificed himself and a legion of loyal knights to trap Articuno. Thus scaring off the other two bird and ending the war. However, the cost was great. Without their king, land, or knights, the city state fell into ruin. Today it is a former shell of itself.
 ##### Coordinates: 460, 72, -960
 
 ### Unique Areas
-The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest they include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
+The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest. They include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
 
 ### Quests
 * Heartfelt Gift
@@ -17,10 +17,12 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 
 * Winged Nightmare
 
+* Sunken Heirloom
+
 ## Notable Features
 
 ### Ice Gym
-Agni is home to the ice type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's pokemon may be up to level 55. A player must also have the Rumble Badge from Kaun-Ti's gym to challenge Nogrod's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
+Agni is home to the ice type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kaun-Ti's gym to challenge Nogrod's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
 
 Ice Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
 
