@@ -8,13 +8,16 @@ Fun fact: "Kuan-Ti is under the impression we have a rivalry between our towns. 
 The breathtaking blue and white structures of Ione sit upon a deep blue ocean lapping at its shores. The things you can spot from its shoreline include but are not limited to: lush islands of giant trees surrounding it, sandy beaches on the shores of the ocean, a large quartz structure dominating the town, and water that pours into the town’s gym.
 
 ### Quests
-* Chatot Chatter
+The following quests start in Ione.
 
-* Icy Reception
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Chatot Chatter|||25|None|
+|Icy Reception|||25|None|
+|The Mindless Traveler Ch. 3|||25|Completed [The Mindless Traveler Ch. 2](https://github.com/ObliqueNET/Terra/wiki/Kuan-Ti#quests)|
+|Remember to Exorcise|||25|None|
 
-* Mindless Traveler Ch3
-
-* Remember To Exercise
+***
 
 * Where the Grass is Greener Ch3
 ## Notable Features
