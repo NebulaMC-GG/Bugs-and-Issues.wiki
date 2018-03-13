@@ -15,7 +15,7 @@ The following quests start Agni. Quests in _italics_ reward the player with lege
 |The Mindless Traveler Ch. 1|||5|None|
 |Sand Must Flow|||5|None|
 |The Way of the Gym|||0|None|
-|_Avenging Flames_|||30|Defeated the Fire Gym|
+|_Avenging Flames_|||30|Defeated the Ground Gym|
 
 ***
 
