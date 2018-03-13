@@ -7,17 +7,16 @@ Then came the war of the three birds. Skadara took the brunt of this war as the 
 The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest. They include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
 
 ### Quests
-* Heartfelt Gift
+The following quests start Skadi. Quests in italics reward the player with legendary pokemon.
 
-* _The Monarch's Gift_
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Heartfelt Gift|||20|None|
+|Pickaxe for Miner|||15(?)|None|
+|The Monarch's Labyrinth|||45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
+|Winged Nightmare|||20|None|
 
-* Pickaxe for a Miner
-
-* Where the Grass is Greener Ch2
-
-* Winged Nightmare
-
-* Sunken Heirloom
+***
 
 ## Notable Features
 
