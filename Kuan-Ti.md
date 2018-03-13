@@ -7,17 +7,21 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### Unique Areas
 KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture and bright colors of this town shows off its many features such as, a bright cherry tree in the middle of town, lanterns strung across the town buildings, winding paths leading to the buildings, and relaxing hot springs
 
+***
+
 ### Quests
-The following quests start in or near Kaun-Ti. Quests in _italics_ have some prerequisite that must be met before the player is able to start the quest. 
-* Cherry Blossoms
+The following quests start in or near Kaun-Ti. Quests in _italics_ reward the player with legendary pokemon.
 
-* Lost at Sea 
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Cherry Blossoms|||15|None|
+|_Enter the Dojo_||**X**: -248 **Y**: 126 **Z**: -1009|45|None|
+|Lost at Sea|||15|None|
+|Man and Mankey|||15|None|
+|The Mindless Traveler Ch. 2|||15|Completed The Mindless Traveler Ch. 1|
 
-* Man and Mankey
+***
 
-* _Enter the Dojo_ - **X**: -248 **Y**: 126 **Z**: -1009
-
-* _Mindless Traveler Ch2_
 ## Notable Features
 
 ### Fighting Gym
@@ -46,6 +50,8 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 Bricks|
 |Aura Sphere|Special|Fighting|80|--|Bypasses accuracy checks to always hit|15 Bricks|
 |Last Resort|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 Bricks|
+
+***
 
 ## Economy
 
