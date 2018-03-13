@@ -18,7 +18,7 @@ The following quests start in or near Kaun-Ti. Quests in _italics_ reward the pl
 |_Enter the Dojo_||**X**: -248 **Y**: 126 **Z**: -1009|45|None|
 |Lost at Sea|||15|None|
 |Man and Mankey|||15|None|
-|The Mindless Traveler Ch. 2|||15|Completed The Mindless Traveler Ch. 1|
+|The Mindless Traveler Ch. 2|||15|Completed [The Mindless Traveler Ch. 1](https://github.com/ObliqueNET/Terra/wiki/Agni#quests)|
 
 ***
 
