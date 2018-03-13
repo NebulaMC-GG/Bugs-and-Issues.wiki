@@ -8,17 +8,16 @@ A mountainous town dictated by a large series of underground caves. the cavernou
 ### Quests
 The following quests start in Nogrod. Quests in _italics_ have some prerequisite that must be met before the player is able to start the quest. 
 
-* Bump in the Night
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|As Iron Sharpens Iron|||45|Iron Maiden|
+|Bump in the Night|||10|None|
+|Minertech5000|||10|None|
+|New in Town|||10|None|
+|Where the Grass is Greener|||10|None|
 
-* MinerTech 5000
+***
 
-* New in Town 
-
-* The Steel Curtain
-
-* Where the Grass is Greener Ch1
-
-* As Iron Sharpens Iron
 ## Notable Features
  
 ### Steel Gym
