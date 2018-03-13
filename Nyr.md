@@ -6,19 +6,27 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 
 ### Unique Areas
 A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
+
+***
+
 ### Quests 
 The following quests start in or around Nyr.
-* Bright New Day
 
-* Murkrow Invasion
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Bright New Day|.|.|0|None|
+|Murkrow Invasion|.|.|0|None|
+|The Mailman|.|.|0|None|
+|The Pirate's Treasure|.|.|0|None|
+|The Trainer's Way of Life|.|.|0|None|
+|The Woodworker|.|.|0|None|
 
-* The Pirate's Treasure
+***
 
-* The Trainer's Way of Life
-
-* The Woodworker
 ## Notable Features
 Nry offers fair mix of low level pokemon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
+
+***
 
 ### Unique NPCs 
 
@@ -29,6 +37,8 @@ Using the command '/warp pokecenter' will put you inside the building, on the gr
 
 The Move Relearner will also charge one (1) Emerald per move taught.  
 
+***
+
 ### Pokémon Spawning
 * Slowpoke - 1 HEALTH POINT EV
 * Yanma - 1 SPEED EV
@@ -38,6 +48,9 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 * Caterpie - 1 HEALTH POINT EV
 * Weedle - 1 SPEED EV
 * Murkrow - 1 SPEED EV
+
+***
+
 ## Economy
 
 
