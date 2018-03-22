@@ -25,12 +25,19 @@ The following quests start in Ione.
 ### NPCs 
 #### Move Tutor
 747, 97, -145 - Wool
-* Water Pledge
-* Aqua Tail
-* Super Fange
-* Uproar
-* After You
-* Hyper Voice
+
+#### Moves Taught
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|[Water Pledge](http://pixelmonmod.com/wiki/index.php?title=Water_Pledge)|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|15 White Wool|
+|[Aqua Tail](http://pixelmonmod.com/wiki/index.php?title=Aqua_Tail)|Physical|Water|90|90%||15 White Wool|
+|[Super Fang](http://pixelmonmod.com/wiki/index.php?title=Super_Fang)|Physical|Normal|--|90%|Does 50% of the targets current health.|15 White Wool|
+|[Uproar](http://pixelmonmod.com/wiki/index.php?title=Uproar)|Special|Normal|90|100%|Prevents pokemon from sleeping while active. Lasts 3 turns.|10 White Wool|
+|[After You](http://pixelmonmod.com/wiki/index.php?title=After_You)|Status|Normal|--|--|Forces the target to move after the user.|5 White Wool|
+|[Bind](http://pixelmonmod.com/wiki/index.php?title=Bind)|Physical|Normal|15|85%|Does 1/16th of the affected pokemon's health per turn and prevents switching out/fleeing.|5 White Wool|
+|[Hyper Voice](http://pixelmonmod.com/wiki/index.php?title=Hyper_Voice)|Special|Normal|90|100%||15 White Wool|
+|[Helping Hand](http://pixelmonmod.com/wiki/index.php?title=Helping_Hand)|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 White Wool|
+|[Last Resort](http://pixelmonmod.com/wiki/index.php?title=Last_Resort)|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 White Wool|
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
 * Marill - 2 HEALTH POINT EV
