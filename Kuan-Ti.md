@@ -39,7 +39,7 @@ These will not be the only wild Pokemon you will see in Kuan-Ti, but the followi
 ### NPCs 
 
 #### Move Tutor
-Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge of the city, at coordinates -426, 152, -1151. This NPC charges both bricks and crystal for his services. 
+Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge of the city, at coordinates -426, 152, -1151. This NPC charges bricks for his services. 
 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
