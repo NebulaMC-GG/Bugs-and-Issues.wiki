@@ -18,7 +18,7 @@ The following quests start in or around Nyr.
 |Murkrow Invasion|.|.|0|None|
 |The Mailman|.|.|0|None|
 |The Pirate's Treasure|.|.|0|None|
-|The Trainer's Way of Life|.|.|0|None|
+|The Trainer's Way of Life|Professor Ras|.|0|None|
 |The Woodworker|.|.|0|None|
 
 ***
