@@ -14,12 +14,12 @@ The following quests start in or around Nyr.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Bright New Day|.|.|0|None|
-|Murkrow Invasion|.|.|0|None|
-|The Mailman|.|.|0|None|
-|The Pirate's Treasure|.|.|0|None|
-|The Trainer's Way of Life|Professor Ras|.|0|None|
-|The Woodworker|.|.|0|None|
+|Bright New Day|Paul Dickens|-185 63 -258|0|None|
+|Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
+|The Mailman|Mailman Italo|-169 66 -311|0|None|
+|The Pirate's Treasure|Donald|-274 67 -307|0|None|
+|The Trainer's Way of Life|Professor Ras|-124 95 -303|0|None|
+|The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 
 ***
 
