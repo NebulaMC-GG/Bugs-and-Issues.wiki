@@ -15,7 +15,7 @@ The following quests start Skadi. Quests in italics reward the player with legen
 |Pickaxe for Miner|||15(?)|None|
 |The Monarch's Labyrinth|||45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
 |Winged Nightmare|||20|None|
-|Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Completed Where the Grass is Greener Ch1|
+|Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Completed Where the Grass is Greener Ch1(https://github.com/ObliqueNET/Terra/wiki/Nogrod)|
 ***
 
 ## Notable Features
