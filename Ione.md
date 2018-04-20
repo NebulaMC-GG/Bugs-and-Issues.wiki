@@ -16,7 +16,7 @@ The following quests start in Ione.
 |Icy Reception|||25|None|
 |The Mindless Traveler Ch. 3|||25|Completed [The Mindless Traveler Ch. 2](https://github.com/ObliqueNET/Terra/wiki/Kuan-Ti#quests)|
 |Remember to Exorcise|||25|None|
-|Where the Grass is Greener Ch3|||25|Completed [Where the Grass is Greener Ch2]|
+|Where the Grass is Greener Ch3|||25|Completed [Where the Grass is Greener Ch2](https://github.com/ObliqueNET/Terra/wiki/Skadi#quests)|
 
 ***
 
