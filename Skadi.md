@@ -13,7 +13,7 @@ The following quests start Skadi. Quests in italics reward the player with legen
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Heartfelt Gift|Gabby Littleway|423 69 -910|20|None|
 |Pickaxe for Miner|||20|None|
-|The Monarch's Labyrinth|||45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
+|The Monarch's Labyrinth|Grandfather Delrat|399 72 -863|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Completed [Where the Grass is Greener Ch1](https://github.com/ObliqueNET/Terra/wiki/Nogrod#quests)|
 ***
