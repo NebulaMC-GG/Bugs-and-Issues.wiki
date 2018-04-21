@@ -11,7 +11,7 @@ The following quests start in Arvandor.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |_Flute of the Pure Note_|J.W. Booth|895 70 527|30|None|
-|_The Water Beast_||Jake Williams|974 70 502|60|Completed _Fire Beast_|
+|_The Water Beast_|Jake Williams|974 70 502|60|Completed _Fire Beast_|
 |_Passion is Key_|Boy in cave|Spiral Cave|974 70 502|60|none|
 |Much needed supplies|Melfie|851 80 566|30|None|
 |The Mindless Traveler Ch. 4|Inspector Kenny|818 95 595|30|Completed [The Mindless Traveler Ch. 3](https://github.com/ObliqueNET/Terra/wiki/Ione#quests)|
