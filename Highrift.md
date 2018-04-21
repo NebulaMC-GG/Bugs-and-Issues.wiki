@@ -7,13 +7,14 @@ It has recently adopted its current tradition from the ruined town of Ner-gal, m
 Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is surrounded by hills of brown and black clay. There are many area's unique to Highrift, such as a bubbling lava pit in the lofty building home to the gym, a large open-ocean cave underneath the town, rickety wooden perches above the ocean, and one wooden bridge allowing Highrift to be accessible from below.
 
 ### Quests
-* Floral Attraction
+The following quests start in Tesla.
 
-* Mailman
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Floral Attraction|Lillian|203 78 1116|40|None|
+|The Mailman||Starts in Nyr|40|None|
 
-* The Road to Victory
 
-* Where the Grass is Greener Ch4
 ## Notable Features
 
 ### NPCs 
