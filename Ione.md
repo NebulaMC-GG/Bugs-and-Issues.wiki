@@ -12,11 +12,11 @@ The following quests start in Ione.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Chatot Chatter|||25|None|
-|Icy Reception|||25|None|
-|The Mindless Traveler Ch. 3|||25|Completed [The Mindless Traveler Ch. 2](https://github.com/ObliqueNET/Terra/wiki/Kuan-Ti#quests)|
-|Remember to Exorcise|||25|None|
-|Where the Grass is Greener Ch3|||25|Completed [Where the Grass is Greener Ch2](https://github.com/ObliqueNET/Terra/wiki/Skadi#quests)|
+|Chatot Chatter|Leora|869 69 -45|25|None|
+|Icy Reception|Cynthia Nikolaeyna|748 97 -154|25|None|
+|The Mindless Traveler Ch. 3|Zoey|939 70 -111|25|Completed [The Mindless Traveler Ch. 2](https://github.com/ObliqueNET/Terra/wiki/Kuan-Ti#quests)|
+|Remember to Exorcise|Regan|871 69 -182|25|None|
+|Where the Grass is Greener Ch3|Wilda|868 70 -108|25|Completed [Where the Grass is Greener Ch2](https://github.com/ObliqueNET/Terra/wiki/Skadi#quests)|
 
 ***
 
