@@ -7,17 +7,14 @@ A new trend has hit the city, that for forecasting the future. It has taken such
  Tesla’s colorful scheme accompanied by the clay mountains it sits on, creates a city of radiant skyscrapers, among other features it incorporate a large observatory housing the town gym, sky tubes linking up the skyscrapers, a spring of water found in a neighboring mountain as well as a budding space center
 
 ### Quests
-* A Madman's Magnum Opus
+The following quests start in Tesla.
 
-* _Bits and Bobs_
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Teleportal|Dr. Graceland|-40 141 442|35|None|
+|Porygon’s Conundrum|Suzanne|-23 101 496|35|None|
+|Electric Mouse|Worker James|-12 115 550|35|None|
 
-* _Crime Doesn't Pay_
- 
-* Electric Mouse
-
-* Porygon's Conundrum
-
-* Teleaportal
 ## Notable Features
 
 ### NPCs
