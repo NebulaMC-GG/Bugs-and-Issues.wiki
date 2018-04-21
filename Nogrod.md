@@ -12,9 +12,9 @@ The following quests start in Nogrod.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |As Iron Sharpens Iron|Symore|-668 106 -712|45|Iron Maiden|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
-|Minertech5000||-722 75 -693|10|None|
+|Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry||10|None|
-|Where the Grass is Greener Ch1|||10|None|
+|Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
 
 ***
 
