@@ -19,6 +19,7 @@ The following quests start in or near Kaun-Ti. Quests in _italics_ reward the pl
 |Lost at Sea|Pelipper statue|-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
 |The Mindless Traveler Ch. 2|Guru|-475 66 -1257|15|Completed [The Mindless Traveler Ch. 1](https://github.com/ObliqueNET/Terra/wiki/Agni#quests)|
+|Gone with the wind|Deedee Derman|-407 129 -1148|15|none|
 
 ***
 
