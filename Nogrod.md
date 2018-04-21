@@ -14,7 +14,7 @@ The following quests start in Nogrod. Quests in _italics_ have some prerequisite
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000||-722 75 -693|10|None|
 |New in Town|Dimtry||10|None|
-|Where the Grass is Greener|||10|None|
+|Where the Grass is Greener Ch1|||10|None|
 
 ***
 
