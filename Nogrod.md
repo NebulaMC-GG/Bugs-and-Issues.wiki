@@ -10,10 +10,10 @@ The following quests start in Nogrod. Quests in _italics_ have some prerequisite
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|As Iron Sharpens Iron|||45|Iron Maiden|
-|Bump in the Night|||10|None|
-|Minertech5000|||10|None|
-|New in Town|||10|None|
+|As Iron Sharpens Iron|Symore|-668 106 -712|45|Iron Maiden|
+|Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
+|Minertech5000||-722 75 -693|10|None|
+|New in Town|Dimtry||10|None|
 |Where the Grass is Greener|||10|None|
 
 ***
