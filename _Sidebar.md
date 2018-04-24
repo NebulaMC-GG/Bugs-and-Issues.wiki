@@ -15,6 +15,7 @@
 * [**Arvandor**](https://github.com/ObliqueNetwork/Terra/wiki/Arvandor)
 * [**Tesla**](https://github.com/ObliqueNetwork/Terra/wiki/Tesla)
 * [**Highrift**](https://github.com/ObliqueNetwork/Terra/wiki/Highrift)
+* [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
 
 ## Gym Info
 - Agni: Ground - Challenger's max level: 25
