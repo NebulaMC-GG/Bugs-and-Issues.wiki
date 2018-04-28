@@ -11,7 +11,8 @@ The following quests start Skadi. Quests in italics reward the player with legen
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Heartfelt Gift|Gabby Littleway|423 69 -910|20|None|
+|Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
+|Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
 |The Monarch's Labyrinth|Grandfather Delrat|399 72 -863|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
