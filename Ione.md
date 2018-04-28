@@ -42,6 +42,7 @@ The following quests start in Ione.
 * Tentcool - 1 SPECIAL DEFENSE EV
 * Marill - 2 HEALTH POINT EV
 * Poliwag - 1 SPEED EV
+* Lotad - 1 SPECIAL DEFENSE EV
 ## Economy
 
 ### Shopkeepers
