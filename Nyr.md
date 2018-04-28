@@ -18,7 +18,7 @@ The following quests start in or around Nyr.
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |The Mailman|Mailman Italo|-169 66 -311|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
-|The Trainer's Way of Life|Professor Ras|-124 95 -303|0|None|
+|Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 
 ***
