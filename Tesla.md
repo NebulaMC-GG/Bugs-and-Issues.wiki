@@ -14,6 +14,8 @@ The following quests start in Tesla.
 |Teleportal|Dr. Graceland|-40 141 442|35|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|35|None|
 |Electric Mouse|Worker James|-12 115 550|35|None|
+|Weather Masters|Mr. Weathers|-36 139 476|35|None|
+|Not Rocket Science|Orion|-48 102 570|35|None|
 
 ## Notable Features
 
