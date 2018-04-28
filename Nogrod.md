@@ -15,7 +15,7 @@ The following quests start in Nogrod.
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry||10|None|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
-|The Steel Curtain|Foreman Alexandra|-665 80 -1055|10|None|
+|The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
 
 ***
 
