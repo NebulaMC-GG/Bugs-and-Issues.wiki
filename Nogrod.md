@@ -10,7 +10,7 @@ The following quests start in Nogrod.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|As Iron Sharpens Iron|Symore|-668 106 -712|45|Iron Maiden|
+|As Iron Sharpens Iron|Symore|-668 106 -712|45|Iron Maiden completed|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry||10|None|
