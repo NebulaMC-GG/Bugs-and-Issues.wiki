@@ -15,7 +15,7 @@ The following quests start in or around Bastion.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |_The Fire Beast_|Mason|-257 136 -137|60|Level 40 Swordsmanship, all non-legend Bastion quests completed|
 |War Effort|Captain Angin|-264 154 -137|0|None|
-|Witch Hunt|Smith|-306 70 -227|0|none|
+|Witch Hunt|Smith|-306 82 -226|0|none|
 |Iron Maiden|Jean-Claude|-267 137 -143|0|None|
 ***
 
