@@ -10,7 +10,7 @@ The following quests start in Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_Flute of the Pure Note_|J.W. Booth|895 70 527|30|None|
+|_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
 |_The Water Beast_|Jake Williams|974 70 502|60|Completed _Fire Beast_|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|none|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
