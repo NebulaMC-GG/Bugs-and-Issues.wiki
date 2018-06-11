@@ -1,7 +1,7 @@
 # Lore
 The ‘City of Growth’ has sprawling gardens, huge trees that rival that of Nyr, and grass so lush and thick you could lay down on it and not even graze the ground beneath. The studious scientists and biologists take home in Arvandor, along with the nature loving people of the town.
 While there have been disputes that crop up from time to time, they tend to be handled by the town’s elders swiftly and effectively. Normally, this leaves all parties happy with the outcome. The town itself exudes peace, or that could be some of the plants that are grown there. I’m sure someone is ‘studying’ their effects.
-### Coordinates: 965, 70, 500
+##### Coordinates: 965, 70, 500
 
 ### Unique Areas
 
@@ -27,7 +27,7 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 * A music shop
 
 ### Fairy Gym
-Arvandor is home to the fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rumble Badge from Ione's gym to challenge Arvandor's gym.  Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Psychic Gym in Tesla.
+Arvandor is home to the fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rain Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Psychic Gym in Tesla.
 
 Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when building a team to take on the gym.
 
