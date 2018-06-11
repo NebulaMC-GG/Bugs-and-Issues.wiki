@@ -4,6 +4,11 @@ While there have been disputes that crop up from time to time, they tend to be h
 ##### Coordinates: 965, 70, 500
 
 ### Unique Areas
+Among rolling, grassy hills, one might find the serene village of Arvandor. As you venture through it’s lush plains and flower-filled forests you may lay eyes upon…
+* A massive tree supporting the town gym
+* A cavern opening up to the town center
+* A lake near the plain
+* A music shop
 
 ### Quests
 The following quests start in Arvandor.
@@ -20,11 +25,6 @@ The following quests start in Arvandor.
 
 ***
 ## Notable Features
-Among rolling, grassy hills, one might find the serene village of Arvandor. As you venture through it’s lush plains and flower-filled forests you may lay eyes upon…
-* A massive tree supporting the town gym
-* A cavern opening up to the town center
-* A lake near the plain
-* A music shop
 
 ### Fairy Gym
 Arvandor is home to the fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rain Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Psychic Gym in Tesla.
