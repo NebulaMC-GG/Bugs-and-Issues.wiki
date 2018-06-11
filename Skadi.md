@@ -14,15 +14,15 @@ The following quests start Skadi. Quests in italics reward the player with legen
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
 |Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
-|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ice Gym|
+|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ghost Gym|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Completed [Where the Grass is Greener Ch1](https://github.com/ObliqueNET/Terra/wiki/Nogrod#quests)|
 ***
 
 ## Notable Features
 
-### Ice Gym
-Agni is home to the ice type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kaun-Ti's gym to challenge Nogrod's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
+### Ghost Gym
+Skadi is home to the ghost type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kuan-Ti's gym to challenge Skadi's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Normal Gym in Ione.
 
 Ice Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
 
