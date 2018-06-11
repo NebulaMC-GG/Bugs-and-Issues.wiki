@@ -26,7 +26,7 @@ The following quests start in or near Kaun-Ti. Quests in _italics_ reward the pl
 ## Notable Features
 
 ### Fighting Gym
-Kuan-Ti is home to the Fighting type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Mine Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Ice Gym in Skadi.
+Kuan-Ti is home to the Fighting type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Mine Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Ghost Gym in Skadi.
 
 Fighting Type Pokemon are weak against Fairy, Flying and Psychic attacks. Keep this in mind when building a team to take on the gym.
 
