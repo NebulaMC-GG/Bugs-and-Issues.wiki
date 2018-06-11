@@ -18,6 +18,11 @@ The following quests start in Highrift.
 
 ## Notable Features
 
+### Flying Gym
+Highrift is home to the flying type gym, located in the giant building in town. The gym's Pokemon will all be level 90. Challenger's Pokemon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
+
+Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mind when building a team to take on the gym.
+
 ### NPCs 
 #### Move Tutor
 212, 87, 1009 - Diamond
