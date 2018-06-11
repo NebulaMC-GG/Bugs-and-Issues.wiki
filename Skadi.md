@@ -22,9 +22,9 @@ The following quests start Skadi. Quests in italics reward the player with legen
 ## Notable Features
 
 ### Ghost Gym
-Skadi is home to the ghost type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kuan-Ti's gym to challenge Skadi's gym.  Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Normal Gym in Ione.
+Skadi is home to the ghost type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kuan-Ti's gym to challenge Skadi's gym.  Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Water Gym in Ione.
 
-Ice Pokemon are weak against Fire, Fighting, Rock and Steel attacks. Keep that in mind when building a team to take on the gym.
+Ghost Pokemon are weak against dark and ghost attacks. Keep that in mind when building a team to take on the gym.
 
 ### Ice Rock
 Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glacion. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
