@@ -19,6 +19,11 @@ The following quests start in Tesla.
 
 ## Notable Features
 
+### Psychic Gym
+Tesla is home to the psychic type gym, located in the observatory on the top floor. The gym's Pokemon will all be level 80. Challenger's Pokemon may be up to level 85. A player must also have the Fairy Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Psychic Badge, which is needed to challenge the Flying Gym in Highrift.
+
+Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind when building a team to take on the gym.
+
 ### NPCs
 #### Move Tutor
 -44, 132, 441 - Silicon
