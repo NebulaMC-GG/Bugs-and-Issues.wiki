@@ -26,6 +26,11 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 * A lake near the plain
 * A music shop
 
+### Fairy Gym
+Arvandor is home to the fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rumble Badge from Ione's gym to challenge Arvandor's gym.  Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Psychic Gym in Tesla.
+
+Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when building a team to take on the gym.
+
 ### NPCs 
 #### Move Tutor
 847, 91, 583 - Emerald
