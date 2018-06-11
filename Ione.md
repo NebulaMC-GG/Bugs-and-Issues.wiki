@@ -24,6 +24,7 @@ The following quests start in Ione.
 
 ### Water Gym
 Ione is home to the water type Gym, located underneath the center of town. The gym's Pokemon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Relic Badge from Skadi's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Iceberg Badge, which is needed to challenge the Fairy Gym in Arvandor.
+Water Pokemon are weak against dark and ghost attacks. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
 #### Move Tutor
