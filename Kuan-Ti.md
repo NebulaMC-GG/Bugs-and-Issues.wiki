@@ -48,7 +48,8 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Low Kick|Physical|Fighting|--|100%|Has greater power, the heavier the target.|10 Bricks|
 |Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|15 Bricks|
 |Vacuum Wave|Special|Fighting|40|100%|Always attacks first.|10 Bricks|
-|Aura Sphere|Special|Fighting|80|--|Bypasses accuracy checks to always hit|15 Bricks|
+|Aura Sphere|Special|Fighting|80|--|Bypasses accuracy checks to always hit.|15 Bricks|
+|Endeavour|Physcial|Normal|--|--|Cuts down the target's HP to equal the user's HP.|10 Bricks|
 
 ***
 
