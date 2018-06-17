@@ -42,7 +42,7 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 * Gunk Shot
 * Bug Bite
 * Signal Beam
-* String Shot
+* Moon Blast
 ### Pokémon Spawning
 * Bellsprout - 1 ATTACK EV
 * Caterpie - 1 HEALTH POINT EV
