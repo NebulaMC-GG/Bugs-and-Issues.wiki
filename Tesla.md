@@ -33,7 +33,8 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 * Skill Swap
 * Shock Wave
 * Zen Headbutt
-* Thunder Punch 
+* Thunder Punch
+* Trick 
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
 * Girafarig - 2 SPECIAL ATTACK EV
