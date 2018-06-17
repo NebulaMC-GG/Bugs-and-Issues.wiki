@@ -44,8 +44,8 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 |Knock off|Physical|Dark|65|100%|Makes the target's held item unusable for the duration of the battle|15|
 |Sucker Punch|Physical|Dark|80|100%|Enables the user to attack first. Fails if target is not readying an attack.|15|
 |Ominous Wind|Special|Ghost|60|100%|Blasts target with a gust of repulsive wind. May also raise user's stats all at once.|10|
-|Spite|Status|Ghost||100%|User unleashes its grudge on the move last used by the target by cutting 4 PP from it.|5|
-|Pain Split|Status|Normal|||The user adds its HP to the target's HP. then equally shares the combined HP with its target.|10|
+|Spite|Status|Ghost|--|100%|User unleashes its grudge on the move last used by the target by cutting 4 PP from it.|5|
+|Pain Split|Status|Normal|--|--|The user adds its HP to the target's HP. then equally shares the combined HP with its target.|10|
 
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
