@@ -4,7 +4,7 @@
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 * [**Economy**](https://github.com/ObliqueNET/Terra/wiki/Economy)
 * [**Installation Guide**](https://github.com/ObliqueNET/Terra/wiki/Pixelmon-Installation)
-* [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/Rank-Rewards)
+* [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/dexrank-Rewards)
 ## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
 * [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
