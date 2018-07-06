@@ -12,7 +12,7 @@ Homes set: 3<br />
 |Potion| 10  |
 |Pokeball| 25     |
 
-## Poke 
+## Poke - 25 Pokemon
 ₽500<br />
 Claim Blocks:750<br />
 Homes set:6<br />
@@ -29,7 +29,7 @@ Homes set:6<br />
 |Yellow Apricorn| 32 |
 |HM:01 Cut| 1 |
 
-## Great
+## Great - 75 Pokemon
 ₽1000<br />
 Claim Blocks: 1500<br />
 Homes set: 9<br />
@@ -42,7 +42,7 @@ Homes set: 9<br />
 |Mechanical Anvil| 3 |
 
 
-## Ultra
+## Ultra - 150 Pokemon
 ₽1500<br />
 Claim Blocks:1500<br />
 Homes set: 12<br />
@@ -66,7 +66,7 @@ Homes set: 12<br />
 |Wolf Spawn Egg| 1 | 
 |Ocelot Spawn Egg| 1 |
 
-## Dream
+## Dream - 270 Pokemon
 ₽2000<br />
 Claim Blocks:4000<br />
 Homes set: 15<br />
@@ -90,7 +90,7 @@ Homes set: 15<br />
 |Luxury Ball| 32 |
 |Timer Ball| 32 |
 
-## Beast
+## Beast - 460 Pokemon
 ₽ 2500<br />
 Claim Blocks:7000<br />
 Homes set: 18<br />
@@ -103,7 +103,7 @@ Homes set: 18<br />
 |Parrot Spawn Egg| 1 |
 |Quick Ball| 64 |
 
-## Master
+## Master - 675 Pokemon
 ₽3000<br />
 Claim Blocks: 10000<br />
 Homes set: 21<br />
