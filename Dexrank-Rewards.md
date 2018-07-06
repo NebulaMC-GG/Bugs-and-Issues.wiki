@@ -10,6 +10,8 @@
 |Pokeball| 25     |
 
 ## Poke 
+₽500
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Potion| 32 |
@@ -22,8 +24,9 @@
 |Yellow Apricorn| 32 |
 |HM:01 Cut| 1 |
 
-₽500
 ## Great
+₽1000
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Great Ball| 64 |
@@ -31,8 +34,10 @@
 |Exp. Share| 2 |
 |Mechanical Anvil| 3 |
 
-₽1000
+
 ## Ultra
+₽1500
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Revive| 16 |
@@ -52,8 +57,9 @@
 |Wolf Spawn Egg| 1 | 
 |Ocelot Spawn Egg| 1 |
 
-₽1500
 ## Dream
+₽2000
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Old Amber| 1 |
@@ -73,8 +79,9 @@
 |Luxury Ball| 32 |
 |Timer Ball| 32 |
 
-₽2000
 ## Beast
+₽ 2500
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Rare Candy| 25 |
@@ -83,8 +90,9 @@
 |Parrot Spawn Egg| 1 |
 |Quick Ball| 64 |
 
-₽ 2500
 ## Master
+₽3000
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Master Ball| 5 |
@@ -96,5 +104,3 @@
 |Light Blue Shulker Box| 1 |
 |Dragon Skull| 1 |
 |Elytra| 1 |
-
-₽3000
