@@ -96,4 +96,5 @@
 |Light Blue Shulker Box| 1 |
 |Dragon Skull| 1 |
 |Elytra| 1 |
+
 ₽3000
