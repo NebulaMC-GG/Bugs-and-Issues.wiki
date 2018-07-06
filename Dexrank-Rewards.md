@@ -1,6 +1,9 @@
 
 
 ## Premier
+Claim Blocks: 350<br />
+Homes set: 3<br />
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Minecraft Compass| 1     |
@@ -10,7 +13,9 @@
 |Pokeball| 25     |
 
 ## Poke 
-₽500
+₽500<br />
+Claim Blocks:750<br />
+Homes set:6<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -25,7 +30,9 @@
 |HM:01 Cut| 1 |
 
 ## Great
-₽1000
+₽1000<br />
+Claim Blocks: 1500<br />
+Homes set: 9<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -36,7 +43,9 @@
 
 
 ## Ultra
-₽1500
+₽1500<br />
+Claim Blocks:1500<br />
+Homes set: 12<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -58,7 +67,9 @@
 |Ocelot Spawn Egg| 1 |
 
 ## Dream
-₽2000
+₽2000<br />
+Claim Blocks:4000<br />
+Homes set: 15<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -80,7 +91,9 @@
 |Timer Ball| 32 |
 
 ## Beast
-₽ 2500
+₽ 2500<br />
+Claim Blocks:7000<br />
+Homes set: 18<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -91,7 +104,9 @@
 |Quick Ball| 64 |
 
 ## Master
-₽3000
+₽3000<br />
+Claim Blocks: 10000<br />
+Homes set: 21<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
