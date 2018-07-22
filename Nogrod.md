@@ -11,11 +11,13 @@ The following quests start in Nogrod.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |As Iron Sharpens Iron|Symore|-668 106 -712|45|Completed [Iron Maiden](https://github.com/ObliqueNET/Terra/wiki/Bastion#quests)|
+|Bothersome Boldore|Head Miner|-785 44 -701|10|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry|-647 118 -710|10|None|
-|Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
+|Punk Problems|Dennis|-687 77 -713|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
+|Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
 
 ***
 
