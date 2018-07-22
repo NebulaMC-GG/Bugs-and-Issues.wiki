@@ -11,7 +11,7 @@ The following quests start Skadi. Quests in italics reward the player with legen
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed Rough Kangaskhan(https://github.com/ObliqueNET/Terra/wiki/Agni#quests)|
+|Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed [Rough Kangaskhan](https://github.com/ObliqueNET/Terra/wiki/Agni#quests)|
 |Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
