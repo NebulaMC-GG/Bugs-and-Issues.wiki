@@ -25,7 +25,7 @@ Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mi
 
 ### NPCs 
 #### Move Tutor
-212, 87, 1009 - Diamond
+212, 87, 1009 - orbs
 * Bounce
 * Tailwind
 * Air Cutter
