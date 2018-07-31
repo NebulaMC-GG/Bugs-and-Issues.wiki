@@ -24,7 +24,7 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 
 ## NPCs
 #### Move Tutor
--44, 132, 441 - Silicon
+-44, 132, 441 - orbs
 * Magnet rise
 * Trick Room
 * Electroweb
