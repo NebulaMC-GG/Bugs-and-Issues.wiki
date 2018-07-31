@@ -29,7 +29,7 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 
 ### NPCs 
 #### Move Tutor
-747, 97, -145 - Wool
+747, 97, -145 - orbs
 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
