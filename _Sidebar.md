@@ -19,7 +19,7 @@
 
 ## Gym Info
 - Agni: Ground - Challenger's max level: 25
-- Nogrod: Steel - Challenger's max level: 35
+- Nogrod: Rock - Challenger's max level: 35
 - Kuan-Ti: Fighting - Challenger's max level: 45
 - Skadi: Ghost - Challenger's max level: 55
 - Ione: Water - Challenger's max level: 65
