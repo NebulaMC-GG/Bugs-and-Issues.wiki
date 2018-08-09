@@ -23,7 +23,7 @@ The following quests start in or around Nyr.
 ***
 
 ## Notable Features
-Nry offers fair mix of low level pokemon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
+Nyr offers fair mix of low level pokemon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
 
 ***
 
