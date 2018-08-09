@@ -13,7 +13,6 @@ The following quests start in Highrift.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Floral Attraction|Lillian|203 78 1116|30|None|
 |The Mailman|Mailman Italo|[Starts in Nyr](https://github.com/ObliqueNET/Terra/wiki/Nyr#quests)|30|None|
-|The Road to Victory|Ernest|152 136 1083|30|Beat all 8 gyms on normal difficulty|
 |Where the Grass is Greener Ch5|Wilda|150 91 961|30|Completed [Where the Grass is Greener Ch4](https://github.com/ObliqueNET/Terra/wiki/Arvandor#quests)|
 
 ## Notable Features
