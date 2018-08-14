@@ -45,11 +45,12 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Low Kick|Physical|Fighting|--|100%|Has greater power, the heavier the target.|10 Bricks|
-|Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|15 Bricks|
-|Vacuum Wave|Special|Fighting|40|100%|Always attacks first.|10 Bricks|
-|Aura Sphere|Special|Fighting|80|--|Bypasses accuracy checks to always hit.|15 Bricks|
-|Endeavour|Physcial|Normal|--|100%|Cuts down the target's HP to equal the user's HP.|10 Bricks|
+|Aura Sphere|Special|Fighting|80|--|Bypasses accuracy checks to always hit.|2 Orbs|
+|Bug Bite|Physical|Bug|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect|3 Orbs|
+|Low Kick|Physical|Fighting|--|100%|Has greater power, the heavier the target.|2 Orbs|
+|Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 Orbs|
+|Superpower|Physical|Fighting|120|100%|Lowers the users Attack and Defense stats.|4 Orbs|
+|Vacuum Wave|Special|Fighting|40|100%|Always attacks first.|2 Orbs|
 
 ***
 
