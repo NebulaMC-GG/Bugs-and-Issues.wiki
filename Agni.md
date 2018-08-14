@@ -45,8 +45,10 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 #### Moves
 | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
-| Fire Pledge |Special|Fire|80|100%| In double battles has additional effects when used in conjunction with Grass Pledge or Water Pledge.| 10 Rubies |
-| Heat Wave | Special | Fire |95|90%|10% chance to inflict burn.|15 Rubies |
+|Blast Burn|Special|Fire|150|90%|Inflicts damage and then forces the user to recharge during the next turn.|4 Orbs|
+| Drill Run | Physical | Ground |80|95%| The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 Orbs |
+| Fire Pledge |Special|Fire|80|100%|In double battles has additional effects when used in conjunction with Grass Pledge or Water Pledge.| 1 Orb |
+| Heat Wave | Special | Fire |95|90%|10% chance to inflict burn.|3 Orbs|
 | Block |Status|Normal|--|--|Prevents the target from fleeing or switching out.| 10 Rubies |
 | Covet |Physical|Normal|60|100%|Steals the target's held item. (not permanently) | 5 Rubies |
 | Heal Bell |Status|Normal|--|--|Removes status conditions from then entire party.| 10 Rubies |
