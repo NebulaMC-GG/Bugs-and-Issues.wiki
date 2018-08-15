@@ -34,15 +34,22 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|[Water Pledge](http://pixelmonmod.com/wiki/index.php?title=Water_Pledge)|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|15 White Wool|
-|[Aqua Tail](http://pixelmonmod.com/wiki/index.php?title=Aqua_Tail)|Physical|Water|90|90%|User attacks by swinging its tail like a wave in a raging storm.|15 White Wool|
-|[Super Fang](http://pixelmonmod.com/wiki/index.php?title=Super_Fang)|Physical|Normal|--|90%|Does 50% of the targets current health.|15 White Wool|
-|[Uproar](http://pixelmonmod.com/wiki/index.php?title=Uproar)|Special|Normal|90|100%|Prevents pokemon from sleeping while active. Lasts 3 turns.|10 White Wool|
-|[After You](http://pixelmonmod.com/wiki/index.php?title=After_You)|Status|Normal|--|--|Forces the target to move after the user.|5 White Wool|
-|[Bind](http://pixelmonmod.com/wiki/index.php?title=Bind)|Physical|Normal|15|85%|Does 1/16th of the affected pokemon's health per turn and prevents switching out/fleeing.|5 White Wool|
-|[Hyper Voice](http://pixelmonmod.com/wiki/index.php?title=Hyper_Voice)|Special|Normal|90|100%|Screams at target to do significant damage.|15 White Wool|
-|[Helping Hand](http://pixelmonmod.com/wiki/index.php?title=Helping_Hand)|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|5 White Wool|
-|[Last Resort](http://pixelmonmod.com/wiki/index.php?title=Last_Resort)|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|5 White Wool|
+|After You|Status|Normal|--|--|Forces the target to move after the user.|1 Orb|
+|Aqua Tail|Physical|Water|90|90%|User attacks by swinging its tail like a wave in a raging storm.|3 Orbs|
+|Bind|Physical|Normal|15|85%|Does 1/16th of the affected Pokemon's health per turn and prevents switching out/fleeing.|1 Orb|
+|Block|Status|Normal|--|--|The user blocks the target's way with arms spread wide to prevent escape.|1 Orb|
+|Covet|Physical|Normal|60|100%|The user endearingly approaches the target, then steals the target's held item.|1 Orb|
+|Endeavor|Physical|Normal|--|100%|An attack move that cuts down the target's HP to equal the user's HP.|2 Orbs|
+|Heal Bell|Status|Normal|--|--|The user makes a soothing bell chime to heal the status conditions of all the party Pokémon.|2 Orbs|
+|Helping Hand|Status|Normal|--|--|Boost the ally Pokemon's attack in a double battle.|1 Orb|
+|Hydro Pump|Special|Water|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 Orbs|
+|Hyper Voice|Special|Normal|90|100%|Screams at target to do significant damage.|4 Orbs|
+|Last Resort|Physical|Normal|140|100%|Can only be used if the user has no other moves left.|2 Orbs|
+|Pain Split|Status|Normal|--|--|The user adds its HP to the target's HP, then equally shares the combined HP with the target.|2 Orbs|
+|Super Fang|Physical|Normal|--|90%|Does 50% of the targets current health.|2 Orbs|
+|Uproar|Special|Normal|90|100%|Prevents pokemon from sleeping while active. Lasts 3 turns.|1 Orb|
+|Water Pledge|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|1 Orb|
+
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
 * Marill - 2 HEALTH POINT EV
