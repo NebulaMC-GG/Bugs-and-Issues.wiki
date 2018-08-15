@@ -23,16 +23,23 @@ Tesla is home to the psychic type gym, located in the observatory on the top flo
 Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind when building a team to take on the gym.
 
 ## NPCs
+
 #### Move Tutor
 -44, 132, 441 - orbs
-* Magnet rise
-* Trick Room
-* Electroweb
-* Skill Swap
-* Shock Wave
-* Zen Headbutt
-* Thunder Punch
-* Trick 
+
+#### Moves Taught
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|Electroweb|Special|Electric|55|95%|The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stat.|2 Orbs|
+|Gravity|Status|Psychic|--|--|Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.|2 Orbs|
+|Magic Coat|Status|Psychic|--|--|A barrier reflects back to the target moves like Leech Seed and moves that damage status.|2 Orbs|
+|Magic Room|Status|Psychic|--|--|The user creates a bizarre area in which Pokémon's held items lose their effects for five turns.|1 Orb|
+|Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 Orbs|
+|Role Play|Status|Psychic|--|--|The user mimics the target completely, copying the target's natural Ability.|1 Orb|
+|Trick|Status|Psychic|--|100%|The user catches the target off guard and swaps its held item with its own.|2 Orbs|
+|Wonder Room|Status|Psychic|--|--|The user creates a bizarre area in which Pokémon's Defense and Sp. Def stats are swapped for five turns.|1 Orb|
+|Zen Headbutt|Physical|Psychic|80|90%|The user focuses its willpower to its head and attacks the target. This may also make the target flinch.|3 Orbs|
+
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
 * Girafarig - 2 SPECIAL ATTACK EV
