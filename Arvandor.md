@@ -32,16 +32,21 @@ Arvandor is home to the fairy type Gym, located towards the left side of town in
 Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
+
 #### Move Tutor
 847, 91, 583 - orbs
-* Grass Pledge
-* Seed Bomb
-* Synthesis
-* Worry Seed
-* Gastro Acid
-* Gunk Shot
-* Bug Bite
-* Signal Beam
+
+#### Moves Taught
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 Orbs|
+|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|3 Orbs|
+|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|1 Orb|
+|Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 Orbs|
+|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|2 Orbs|
+|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 Orbs|
+|Worry Seed|Status|Grass|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 Orb|
+
 ### Pokémon Spawning
 * Bellsprout - 1 ATTACK EV
 * Caterpie - 1 HEALTH POINT EV
