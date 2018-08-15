@@ -23,15 +23,21 @@ Highrift is home to the flying type gym, located in the giant building in town. 
 Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
+
 #### Move Tutor
 212, 87, 1009 - orbs
-* Bounce
-* Tailwind
-* Air Cutter
-* Draco Meteor
-* Dual Chop
-* Outrage
-* Twister
+
+#### Moves Taught
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|Air Cutter|Special|Flying|60|95%|The user launches razor-like wind to slash the opposing Pokémon. Critical hits land more easily.|2 Orbs|
+|Bounce|Physical|Flying|85|85%|The user bounces up high, then drops on the target on the second turn. This may also leave the target with paralysis.|2 Orbs|
+|Draco Meteor|Special|Dragon|130|90%|Comets are summoned down from the sky onto the target. The attack's recoil harshly lowers the user's Sp. Atk stat.|4 Orbs|
+|Dual Chop|Physical|Dragon|40|90%|The user attacks its target by hitting it with brutal strikes. The target is hit twice in a row.|2 Orbs|
+|Outrage|Physical|Dragon|120|100%|The user rampages and attacks for two to three turns. The user then becomes confused.|4 Orbs|
+|Twister|Special|Dragon|40|100%|The user whips up a vicious tornado to tear at the opposing Pokémon. May also make them flinch.|1 Orb|
+|Tailwind|Status|Flying|--|--|The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns.|2 Orbs|
+
 ### Pokémon Spawning
 * Pikachu - 2 SPEED EV
 * Togetic - 2 SPECIAL DEFENSE EV
