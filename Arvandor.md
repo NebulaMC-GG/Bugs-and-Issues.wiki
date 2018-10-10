@@ -15,7 +15,7 @@ The following quests start in Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_A Blank Mind_|||||
+|_A Blank Mind_||965 70 500|||
 |_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|none|
