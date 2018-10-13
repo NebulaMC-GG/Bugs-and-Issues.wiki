@@ -16,7 +16,7 @@ The following quests start Agni. Quests in _italics_ reward the player with lege
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
 |The Mindless Traveler Ch. 1|Adam|-552 48 -48|5|None|
-|The Way of the Gym|Cory the baller|-628 44 -202|0|None|
+|The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
 
 ***
 
