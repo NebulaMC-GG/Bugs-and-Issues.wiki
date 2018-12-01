@@ -6,21 +6,6 @@ Here you will find a wide variety Pokemon species. The island caretakers tend to
 
 ### Unique Areas
 A lush series of connected islands dotted with trees and sandy beaches, Nyr is home to many notable features such as a large tree overshadowing the main island, two large crystal caves, large mushrooms around the base of the tree, and multicolored wisps circling the island.
-
-***
-
-### Quests 
-The following quests start in or around Nyr.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Bright New Day|Paul Dickens|-185 63 -258|0|None|
-|An Uplifting Experience|Kathrine|-185 63 -358|0|None|
-|Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
-|The Heart of the Cards|Jacob|-110 67 -352|0|None|
-|The Pirate's Treasure|Donald|-274 67 -307|0|None|
-|The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
-|Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
 ***
 
 ## Notable Features
