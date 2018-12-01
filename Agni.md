@@ -5,19 +5,6 @@ Centered on the oasis waters, the town consists of an Inn and several stores. Th
 
 ### Unique Areas
 A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay mountains and some sparse vegetation it also houses archaeological dig sites, a collection of corridors under the Agni Gym, many open fires designed for the alleviation of trash as well as an oasis in the center of the town.
-
-### Quests
-The following quests start Agni. Quests in _italics_ reward the player with legendary pokemon.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and cheery trainer and sand must flow quest completed|
-|Rough Kangaskhan|Helen|-412 128 79|5|None|
-|Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
-|The Cheery Trainer|Grace|-570 43 -162|5|None|
-|The Mindless Traveler Ch. 1|Adam|-552 48 -48|5|None|
-|The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
-
 ***
 
 ## Notable Features
