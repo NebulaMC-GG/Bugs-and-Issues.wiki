@@ -1,10 +1,12 @@
 ## Oblique Terra
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
-* [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
-* [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
+* [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/dexrank-Rewards)
 * [**Economy**](https://github.com/ObliqueNET/Terra/wiki/Economy)
 * [**Installation Guide**](https://github.com/ObliqueNET/Terra/wiki/Pixelmon-Installation)
-* [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/dexrank-Rewards)
+* [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
+* [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
+* [**Quests**](https://github.com/ObliqueNET/Terra/wiki/quests)
+
 ## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
 * [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
