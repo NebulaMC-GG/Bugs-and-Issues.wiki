@@ -15,6 +15,7 @@ The following quests start in or around Nyr.
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
+
 ***
 
 ### Agni
@@ -22,13 +23,14 @@ The following quests start in or around Agni.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and cheery trainer and sand must flow quest completed|
+|_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and has completed Cheery Trainer and Sand Must Flow|
 |Icy Delights|Paul|-597 39 -57|5||
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
 |The Mindless Traveler Ch. 1|Adam|-552 48 -48|5|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
+
 ***
 
 ### Nogrod
@@ -36,7 +38,7 @@ The following quests start in or around Nogrod.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, Completed Iron Maiden|
+|As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, has completed Iron Maiden|
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
@@ -44,6 +46,7 @@ The following quests start in or around Nogrod.
 |Punk Problems|Dennis|-687 77 -713|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
+
 ***
 
 ### Kuan-ti
@@ -58,4 +61,56 @@ The following quests start in or around Kuan-Ti.
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
 |The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
 |The Mindless Traveler Ch. 2|Guru|-475 66 -1257|15|Completed The Mindless Traveler Ch. 1|
+
 ***
+
+### Skadi
+The following quests start in or around Skadi.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed Rough Kangaskhan|
+|Heartfelt Gift|Bale|411 70 -867|20|None|
+|Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
+|Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
+|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and Avenging Flames|
+|Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Has completed Where the Grass is Greener Ch1|
+|Winged Nightmare|Cora|608 124 -1026|20|None|
+***
+
+### Ione
+The following quests start in or around Ione.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Chatot Chatter|Leora|869 69 -45|25|None|
+|Icy Reception|Reynard|747 72 -141|25|None|
+|Remember to Exorcise|Regan|871 69 -182|25|None|
+|The Mindless Traveler Ch. 3|Zoey|939 70 -111|25|Has completed The Mindless Traveler Ch. 2|
+|Where the Grass is Greener Ch3|Wilda|868 70 -108|25|Has completed Where the Grass is Greener Ch2|
+
+***
+
+### Arvandor
+The following quests start in or around Arvandor.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|_A Blank Mind_||965 70 500|90|Has completed _Passion is Key_|
+|_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
+|Much Needed Supplies|Melfie|851 80 566|30|None|
+|_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|None|
+|The Mindless Traveler Ch4|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 3|
+|_The Water Beast_|Jake Williams|974 70 502|60|Has completed _Fire Beast_|
+|Where the Grass is Greener Ch4|Wilda|963 71 521|30|Has completed Where the Grass is Greener Ch3|
+
+***
+
+### Tesla
+The following quests start in or around Tesla.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Electric Mouse|Worker James|-12 115 550|30|None|
+|Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
+|Teleportal|Dr. Graceland|-40 141 442|30|None|
