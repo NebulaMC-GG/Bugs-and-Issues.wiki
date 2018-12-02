@@ -23,7 +23,7 @@ The following quests start in or around Agni.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and cheery trainer and sand must flow quest completed|
-|Icy Delights|
+|Icy Delights|Paul|-597 39 -57|5||
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
