@@ -114,3 +114,29 @@ The following quests start in or around Tesla.
 |Electric Mouse|Worker James|-12 115 550|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Teleportal|Dr. Graceland|-40 141 442|30|None|
+
+***
+
+### Highrift
+The following quests start in or around Highrift.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Floral Attraction|Lillian|203 78 1116|30|None|
+|Shattered Dreams|Andrea|168 95 930|30|None|
+|The Mailman|Mailman Italo|Starts in Nyr|30|None|
+|Where the Grass is Greener Ch5|Wilda|150 91 961|30|Has completed Where the Grass is Greener Ch4|
+
+***
+
+### Bastion
+The following quests start in or around Bastion.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|_The Fire Beast_|Mason|-257 136 -137|60|Level 40 Swordsmanship, all non-legend Bastion quests completed|
+|Iron Maiden|Jean-Claude|-267 137 -143|0|None|
+|War Effort|Captain Angin|-264 154 -137|0|None|
+|Witch Hunt|Smith|-306 82 -226|0|none|
+
+***
