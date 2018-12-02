@@ -24,7 +24,7 @@ The following quests start in or around Agni.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and has completed Cheery Trainer and Sand Must Flow|
-|Icy Delights|Paul|-597 39 -57|5||
+|Icy Delights|Paul|-597 39 -57|5|None|
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
@@ -73,7 +73,7 @@ The following quests start in or around Skadi.
 |Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
-|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and Avenging Flames|
+|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Has completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
 ***
