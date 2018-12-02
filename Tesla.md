@@ -4,16 +4,7 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 ##### Coordinates: -20, 100, 485
 
 ### Unique Areas
- Tesla’s colorful scheme accompanied by the clay mountains it sits on, creates a city of radiant skyscrapers, among other features it incorporate a large observatory housing the town gym, sky tubes linking up the skyscrapers, a spring of water found in a neighboring mountain as well as a budding space center
-
-### Quests
-The following quests start in Tesla.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Electric Mouse|Worker James|-12 115 550|30|None|
-|Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
-|Teleportal|Dr. Graceland|-40 141 442|30|None|
+ Tesla’s colorful scheme accompanied by the clay mountains it sits on, creates a city of radiant skyscrapers, among other features it incorporate a large observatory housing the town gym, sky tubes linking up the skyscrapers, a spring of water found in a neighboring mountain as well as a budding space center.
 
 ## Notable Features
 
