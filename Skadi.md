@@ -6,20 +6,6 @@ Then came the war of the three birds. Skadara took the brunt of this war as the 
 ### Unique Areas
 The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest. They include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
 
-### Quests
-The following quests start Skadi. Quests in italics reward the player with legendary pokemon.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed [Rough Kangaskhan](https://github.com/ObliqueNET/Terra/wiki/Agni#quests)|
-|Heartfelt Gift|Bale|411 70 -867|20|None|
-|Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
-|Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
-|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and [Avenging Flames](https://github.com/ObliqueNET/Terra/wiki/Agni#quests); Defeated the Ghost Gym|
-|Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Completed [Where the Grass is Greener Ch1](https://github.com/ObliqueNET/Terra/wiki/Nogrod#quests)|
-|Winged Nightmare|Cora|608 124 -1026|20|None|
-***
-
 ## Notable Features
 
 ### Ghost Gym
