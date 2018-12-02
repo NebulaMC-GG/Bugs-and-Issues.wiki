@@ -7,8 +7,6 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ### Unique Areas
 KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture and bright colors of this town shows off its many features such as, a bright cherry tree in the middle of town, lanterns strung across the town buildings, winding paths leading to the buildings, and relaxing hot springs
 
-***
-
 ## Notable Features
 
 ### Fighting Gym
