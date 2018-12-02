@@ -6,16 +6,6 @@ It has recently changed back to the flying type from dragon. Striding to rise ab
 ### Unique Areas
 Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is surrounded by hills of brown and black clay. There are many area's unique to Highrift, such as a bubbling lava pit in the lofty building home to the gym, a large open-ocean cave underneath the town, rickety wooden perches above the ocean, and one wooden bridge allowing Highrift to be accessible from below.
 
-### Quests
-The following quests start in Highrift.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Floral Attraction|Lillian|203 78 1116|30|None|
-|Shattered Dreams|Andrea|168 95 930|30|None|
-|The Mailman|Mailman Italo|[Starts in Nyr](https://github.com/ObliqueNET/Terra/wiki/Nyr#quests)|30|None|
-|Where the Grass is Greener Ch5|Wilda|150 91 961|30|Completed [Where the Grass is Greener Ch4](https://github.com/ObliqueNET/Terra/wiki/Arvandor#quests)|
-
 ## Notable Features
 
 ### Flying Gym
