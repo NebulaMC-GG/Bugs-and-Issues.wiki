@@ -5,20 +5,6 @@ Located in the Iron rich mountains, Nogrod was founded as a mining operation to 
 ### Unique Areas
 A mountainous town dictated by a large series of underground caves. the cavernous aesthetic of the town drags many curious eyes to the features, such as a pool of water trickling down the mountain the town sits on, a large bridge over the main cavern, small spots of vegetation in the cave, and long corridors of mines.
 
-### Quests
-The following quests start in Nogrod.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, Completed [Iron Maiden](https://github.com/ObliqueNET/Terra/wiki/Bastion#quests)|
-|Bothersome Boldore|Head Miner|-785 44 -701|10|None|
-|Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
-|Minertech5000|Salesman Joran|-722 75 -693|10|None|
-|New in Town|Dimtry|-647 118 -710|10|None|
-|Punk Problems|Dennis|-687 77 -713|10|None|
-|The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
-|Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
-
 ***
 
 ## Notable Features
