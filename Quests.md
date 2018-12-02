@@ -32,7 +32,7 @@ The following quests start in or around Agni.
 ***
 
 ### Nogrod
-The following quests start in Nogrod.
+The following quests start in or around Nogrod.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
@@ -47,7 +47,7 @@ The following quests start in Nogrod.
 ***
 
 ### Kuan-ti
-The following quests start in or near Kaun-Ti.
+The following quests start in or around Kuan-Ti.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
