@@ -114,6 +114,7 @@ The following quests start in or around Tesla.
 |Electric Mouse|Worker James|-12 115 550|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Teleportal|Dr. Graceland|-40 141 442|30|None|
+|The Sunbrite Conspiracy|Walter Redleaf|-8 102 469|30|None|
 
 ***
 
