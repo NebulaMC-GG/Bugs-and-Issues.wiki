@@ -12,7 +12,7 @@ Terra is one of the first of its kind: a Pixelmon adventure/survival hybrid. Fea
 * Is there an enjin where I can find IPs, pictures, and latest news?
 > No! And that's because we got something better. Enjin has historically bad displays and support, so we have taken this task onto ourselves and created [our own website](http://www.obliquemc.com/). The tracker has been redirected to [Github](https://github.com/ObliqueNET) (see below) and the Forums interactions are now through [Discord](https://discord.gg/B3XcYcR). It's better that way- it makes it easier to post memes.
 * You said you don't believe in P2W... is there then no shop for Oblique?
-> There is. EULA-compliant, our [webshop](http://www.obliquemc.com/store) is tailored to suit the sparkly, shiny and fabulous you. We have 4 permanent, paid ranks, and item bundles to pretty up your gameplay. Secure checkout is done through Buycraft. Start shopping [here](http://www.obliquemc.com/store).
+> There is. EULA-compliant, our [webshop](http://www.obliquemc.com/store) is tailored to suit the sparkly, shiny and fabulous you. We have 5 permanent, paid ranks, and item bundles to pretty up your gameplay. Secure checkout is done through Buycraft. Start shopping [here](http://www.obliquemc.com/store).
 * Where can I report an issue or suggest an improvement to the server?
 > We would adore you till the end of time if you would write up a nice ticket on [our tracker](https://github.com/ObliqueNET/Terra/issues).
 * Where can I find quest walk-throughs?
