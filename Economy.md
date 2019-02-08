@@ -148,7 +148,7 @@ Here is a table of every item that can be exchanged for currency, this is done f
 | Gold Ingot            | ₽30      | ₽10     |
 | Diamond               | NA       | ₽15     |
 | Emerald               | NA       | ₽15     |
-| Lapis Lazuli          | ₽9       | ₽3      |
+| Lapis Lazuli          | ₽9       | ₽NA      |
 
 ### Tools
 | **Item**              | **Buy**  | **Sell**|
