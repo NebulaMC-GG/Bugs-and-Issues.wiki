@@ -22,11 +22,11 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |After You|Status|Normal|--|--|The user helps the target and makes it use its move right after the user.|1 Orb|
-|Aqua Tail|Physical|Water|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 Orbs|
+|Aqua Tail|Physical|Water|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 Orb|
 |Bind|Physical|Normal|15|85%|Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns.|1 Orb|
 |Block|Status|Normal|--|--|The user blocks the target's way with arms spread wide to prevent escape.|1 Orb|
 |Covet|Physical|Normal|60|100%|The user endearingly approaches the target, then steals the target's held item.|1 Orb|
-|Endeavor|Physical|Normal|--|100%|This attack move cuts down the target's HP to equal the user's HP.|2 Orbs|
+|Endeavor|Physical|Normal|--|100%|This attack move cuts down the target's HP to equal the user's HP.|2 Orb|
 |Heal Bell|Status|Normal|--|--|The user makes a soothing bell chime to heal the status conditions of all the party Pokémon.|2 Orb|
 |Helping Hand|Status|Normal|--|--|The user assists an ally by boosting the power of that ally's attack|1 Orb|
 |Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 Orb|
