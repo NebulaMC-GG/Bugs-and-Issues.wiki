@@ -32,7 +32,7 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 |Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 Orb|
 |Hyper Voice|Special|Normal|90|100%|The user lets loose a horribly echoing shout with the power to inflict damage.|4 Orb|
 |Laser Focus|Status|Normal|--|--|The user concentrates intensely. The attack on the next turn always results in a critical hit.|1 Orb|
-|Last Resort|Physical|Normal|140|100%|This move can be used only after the user has used all the other moves it knows in the battle.|4 Orb|
+|Last Resort|Physical|Normal|140|100%|This move can be used only after the user has used all the other moves it knows in the battle.|2 Orb|
 |Liquidation|Physical|Water|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 Orb|
 |Pain Split|Status|Normal|--|--|The user adds its HP to the target's HP, then equally shares the combined HP with the target.|2 Orb|
 |Recycle|Normal|Status|--|--|The user recycles a held item that has been used in battle so it can be used again.|1 Orb|
