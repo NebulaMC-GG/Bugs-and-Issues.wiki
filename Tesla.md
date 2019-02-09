@@ -31,6 +31,7 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 |Shockwave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 Orbs|
 |Skill Swap|Status|Psychic|--|--|The user employs its psychic power to exchange Abilities with the target.|2 Orbs|
 |Telekinesis|Status|Psychic|--|--|The user makes the target float with its psychic power. The target is easier to hit for three turns.|1 Orb|
+|Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 Orbs|
 |Trick|Status|Psychic|--|100%|The user catches the target off guard and swaps its held item with its own.|2 Orbs|
 |Wonder Room|Status|Psychic|--|--|The user creates a bizarre area in which Pokémon's Defense and Sp. Def stats are swapped for five turns.|1 Orb|
 |Zen Headbutt|Physical|Psychic|80|90%|The user focuses its willpower to its head and attacks the target. This may also make the target flinch.|3 Orbs|
