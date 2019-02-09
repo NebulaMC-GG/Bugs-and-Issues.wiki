@@ -30,7 +30,7 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 |Foul Play|Physical|Dark|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 Orbs|
 |Ice Punch|Physical|Ice|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 Orbs|
 |Icy Wind|Special|Ice|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 Orbs|
-|Knock off|Physical|Dark|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 Orbs|
+|Knock Off|Physical|Dark|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 Orbs|
 |Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 Orb|
 |Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 Orb|
 |Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 Orbs|
