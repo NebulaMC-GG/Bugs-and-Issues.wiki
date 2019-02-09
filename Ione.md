@@ -22,26 +22,26 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |After You|Status|Normal|--|--|The user helps the target and makes it use its move right after the user.|1 Orb|
-|Aqua Tail|Physical|Water|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 Orb|
+|Aqua Tail|Physical|Water|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 Orbs|
 |Bind|Physical|Normal|15|85%|Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns.|1 Orb|
 |Block|Status|Normal|--|--|The user blocks the target's way with arms spread wide to prevent escape.|1 Orb|
 |Covet|Physical|Normal|60|100%|The user endearingly approaches the target, then steals the target's held item.|1 Orb|
-|Endeavor|Physical|Normal|--|100%|This attack move cuts down the target's HP to equal the user's HP.|2 Orb|
-|Heal Bell|Status|Normal|--|--|The user makes a soothing bell chime to heal the status conditions of all the party Pokémon.|2 Orb|
+|Endeavor|Physical|Normal|--|100%|This attack move cuts down the target's HP to equal the user's HP.|2 Orbs|
+|Heal Bell|Status|Normal|--|--|The user makes a soothing bell chime to heal the status conditions of all the party Pokémon.|2 Orbs|
 |Helping Hand|Status|Normal|--|--|The user assists an ally by boosting the power of that ally's attack|1 Orb|
-|Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 Orb|
-|Hyper Voice|Special|Normal|90|100%|The user lets loose a horribly echoing shout with the power to inflict damage.|4 Orb|
+|Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 Orbs|
+|Hyper Voice|Special|Normal|90|100%|The user lets loose a horribly echoing shout with the power to inflict damage.|4 Orbs|
 |Laser Focus|Status|Normal|--|--|The user concentrates intensely. The attack on the next turn always results in a critical hit.|1 Orb|
-|Last Resort|Physical|Normal|140|100%|This move can be used only after the user has used all the other moves it knows in the battle.|2 Orb|
-|Liquidation|Physical|Water|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 Orb|
-|Pain Split|Status|Normal|--|--|The user adds its HP to the target's HP, then equally shares the combined HP with the target.|2 Orb|
+|Last Resort|Physical|Normal|140|100%|This move can be used only after the user has used all the other moves it knows in the battle.|2 Orbs|
+|Liquidation|Physical|Water|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 Orbs|
+|Pain Split|Status|Normal|--|--|The user adds its HP to the target's HP, then equally shares the combined HP with the target.|2 Orbs|
 |Recycle|Normal|Status|--|--|The user recycles a held item that has been used in battle so it can be used again.|1 Orb|
-|Relic Song|Normal|Status|--|--|The user sings an ancient song and attacks by appealing to the hearts of the listening opposing Pokémon. This may also induce sleep.|4 Orb|
+|Relic Song|Normal|Status|--|--|The user sings an ancient song and attacks by appealing to the hearts of the listening opposing Pokémon. This may also induce sleep.|4 Orbs|
 |Snore|Normal|Special|50|100|This attack can be used only if the user is asleep. The harsh noise may also make the target flinch.|1 Orb|
-|Super Fang|Physical|Normal|--|90%|The user chomps hard on the target with its sharp front fangs. This cuts the target's HP in half.|2 Orb|
+|Super Fang|Physical|Normal|--|90%|The user chomps hard on the target with its sharp front fangs. This cuts the target's HP in half.|2 Orbs|
 |Uproar|Special|Normal|90|100%|The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.|1 Orb|
-|Water Pledge|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 Orb|
-|Water Pulse|Special|Water|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 Orb|
+|Water Pledge|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 Orbs|
+|Water Pulse|Special|Water|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 Orbs|
 
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
