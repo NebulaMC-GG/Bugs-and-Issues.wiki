@@ -32,11 +32,13 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 #### Moves
 | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
-|Blast Burn|Special|Fire|150|90%|Inflicts damage and then forces the user to recharge during the next turn.| 4 Orbs |
-|Drill Run|Physical|Ground|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 Orbs |
-|Earth Power|Special|Ground|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 Orbs |
-|Fire Pledge|Special|Fire|80|100%|In double battles has additional effects when used in conjunction with Grass Pledge or Water Pledge.| 1 Orb |
-|Heat Wave|Special|Fire|95|90%|10% chance to inflict burn.| 3 Orbs |
+|Blast Burn|Special|Fire|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 Orb |
+|Drill Run|Physical|Ground|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 Orb |
+|Earth Power|Special|Ground|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 Orb |
+|Fire Pledge|Special|Fire|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 Orb |
+|Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 Orb |
+|Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 Orb |
+|Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 Orb |
 
 ## Economy
 
