@@ -26,7 +26,8 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 Orbs|
-|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|3 Orbs|
+|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 Orbs|
+|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 Orb|
 |Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|1 Orb|
 |Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 Orbs|
 |Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|2 Orbs|
