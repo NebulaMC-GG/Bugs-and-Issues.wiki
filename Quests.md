@@ -28,6 +28,7 @@ The following quests start in or around Agni.
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
+|The Jewel Thief||-578 46 -150|5|None|
 |The Mindless Traveler Ch. 1|Adam|-552 48 -48|5|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
 
@@ -111,10 +112,10 @@ The following quests start in or around Tesla.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Electric Mouse|Worker James|-12 115 550|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Static|Quincy|-7 122 435|30|None|
 |Teleportal|Dr. Graceland|-40 141 442|30|None|
+|The Electric Mouse|Worker James|-12 115 550|30|None|
 |The Sunbrite Conspiracy|Walter Redleaf|-8 102 469|30|None|
 
 ***
