@@ -99,8 +99,6 @@ The following quests start in or around Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_A Blank Mind_|||90|Has completed _Passion is Key_|
-|_A Pure Heart_|||120|Has completed _A Blank Mind_|
 |_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|None|
@@ -151,8 +149,12 @@ Coming soon to a wiki page near you.
 
 | **Quest**                   | **Required Quest Points** | **Requirements**              | **Riddle**                   |
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
+|_A Blank Mind_|90|Has completed _Passion is Key_|A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor. (Yes we know it doesn't rhyme.)|
+|_A Pure Heart_|120|Has completed _Life and Destruction_ and Help at the Pokecenter|A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.|
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
 |_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold|
-|_The Fire Beast_|60|Level 40 Swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
+|_Life and Destruction_|100|Has completed _A Blank Mind_|Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.|
+|_The Fire Beast_|60|Level 40 swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
+|_Trials of a Magma Storm_|90|Level 30 catching|On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.|
 ***
