@@ -25,6 +25,6 @@
 - Kuan-Ti: Fighting - Challenger's max level: 45
 - Skadi: Ghost - Challenger's max level: 55
 - Ione: Water - Challenger's max level: 65
-- Arvandor: Fairy - Challenger's max level: 75
-- Tesla: Psychic - Challenger's max level: 85
-- Highrift: Flying - Challenger's max level: 95
+- Arvandor: Dark/Fairy - Challenger's max level: 75
+- Tesla: Poison/Flying - Challenger's max level: 85
+- Highrift: Dragon/Steel - Challenger's max level: 95
