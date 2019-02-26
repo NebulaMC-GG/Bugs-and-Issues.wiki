@@ -140,7 +140,6 @@ The following quests start in or around Bastion.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_The Fire Beast_|Mason|-257 136 -137|60|Level 40 Swordsmanship, all non-legend Bastion quests completed|
 |Iron Maiden|Jean-Claude|-267 137 -143|0|None|
 |War Effort|Captain Angin|-264 154 -137|0|None|
 |Witch Hunt|Smith|-306 82 -226|0|none|
@@ -150,10 +149,10 @@ The following quests start in or around Bastion.
 ### Legendary Quests
 Coming soon to a wiki page near you.
 
-| **Quest**       | **Required Quest Points** | **Requirements**              | **Riddle**               |
-|:---------------:|:-------------------------:|:-----------------------------:|:------------------------:|
+| **Quest**                   | **Required Quest Points** | **Requirements**              | **Riddle**                   |
+|:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
-
-
+|_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold|
+|_The Fire Beast_|60|Level 40 Swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
 ***
