@@ -151,8 +151,8 @@ The following quests start in or around Bastion.
 ### Legendary Quests
 Coming soon to a wiki page near you.
 
-| **Quest**            | **Required Quest Points** | **Requirements** | **Riddle** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+| **Quest**            | **Required Quest Points** | **Requirements**        | **Riddle**                |
+|:--------------------:|:-------------------------:|:------------------------:|:------------------------:|
 |_As the Ocean Roars_|140|Has completed As the Ground Quakes|
 
 ***
