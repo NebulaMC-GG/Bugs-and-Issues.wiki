@@ -23,7 +23,6 @@ The following quests start in or around Agni.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_As the Ground Quakes_|||120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and has completed Cheery Trainer and Sand Must Flow|
 |Icy Delights|Paul|-597 39 -57|5|None|
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
@@ -151,8 +150,10 @@ The following quests start in or around Bastion.
 ### Legendary Quests
 Coming soon to a wiki page near you.
 
-| **Quest**            | **Required Quest Points** | **Requirements**        | **Riddle**                |
-|:--------------------:|:-------------------------:|:------------------------:|:------------------------:|
+| **Quest**       | **Required Quest Points** | **Requirements**              | **Riddle**               |
+|:---------------:|:-------------------------:|:-----------------------------:|:------------------------:|
+|_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
+
 
 ***
