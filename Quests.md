@@ -153,6 +153,6 @@ Coming soon to a wiki page near you.
 
 | **Quest**            | **Required Quest Points** | **Requirements**        | **Riddle**                |
 |:--------------------:|:-------------------------:|:------------------------:|:------------------------:|
-|_As the Ocean Roars_|140|Has completed As the Ground Quakes|
+|_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
 
 ***
