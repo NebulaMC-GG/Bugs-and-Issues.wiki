@@ -144,7 +144,7 @@ The following quests start in or around Bastion.
 ***
 
 ### Legendary Quests
-Coming soon to a wiki page near you.
+Here is a list of the legendary quests available on the server. Locations are in the riddles.
 
 | **Quest**                   | **Required Quest Points** | **Requirements**              | **Riddle**                   |
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
@@ -153,8 +153,12 @@ Coming soon to a wiki page near you.
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
 |_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.|
+|_Human Nature_|125|None|Why do humans prevail when morals fail. What was the price where peace meets ice.|
+|_Imprisoned_|?|None|Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed with the power to clench any mans greed.|
 |_Life and Destruction_|100|Has completed _A Blank Mind_|Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.|
+|_The Betrayer's Oubliette_|?|Has beaten the ghost gym on normal difficulty, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn, you’ll find him yet, hidden in his fabled Oubliette.|
 |_The Fire Beast_|60|Level 40 swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
+|_The Thunder Beast_|100|Has completed _The Water Beast_|Where men do guard the safety of others, where creatures roam without their brothers. If tamed the first two now the third is released, travel there now and catch the Thunder Beast!|
 |_The Water Beast_|60|Has completed _Fire Beast_|Riddle needed.|
 |_Trials of a Magma Storm_|90|Level 30 catching|On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.|
 ***
