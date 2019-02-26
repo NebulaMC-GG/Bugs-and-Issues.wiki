@@ -8,8 +8,8 @@ The following quests start in or around Nyr.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Bright New Day|Paul Dickens|-185 63 -258|0|None|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
+|Bright New Day|Paul Dickens|-185 63 -258|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
@@ -23,6 +23,7 @@ The following quests start in or around Agni.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|_As the Ground Quakes_|||120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and has completed Cheery Trainer and Sand Must Flow|
 |Icy Delights|Paul|-597 39 -57|5|None|
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
@@ -39,6 +40,7 @@ The following quests start in or around Nogrod.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Anniversary Surprise||-664 107 -691|10|None|
 |As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, has completed Iron Maiden|
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
@@ -71,6 +73,7 @@ The following quests start in or around Skadi.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed Rough Kangaskhan|
+|Cold Company|Soon(tm)||20|None|
 |Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
@@ -97,7 +100,8 @@ The following quests start in or around Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_A Blank Mind_||965 70 500|90|Has completed _Passion is Key_|
+|_A Blank Mind_|||90|Has completed _Passion is Key_|
+|_A Pure Heart_|||120|Has completed _A Blank Mind_|
 |_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|None|
@@ -143,3 +147,10 @@ The following quests start in or around Bastion.
 |Witch Hunt|Smith|-306 82 -226|0|none|
 
 ***
+
+### Legendary Quests
+Coming soon to a wiki page near you.
+
+| **Quest**            | **Required Quest Points** | **Requirements**| **Riddle** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|_As the Ocean Roars_|140|Has completed As the Ground Quakes|
