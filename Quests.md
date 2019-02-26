@@ -103,7 +103,6 @@ The following quests start in or around Arvandor.
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|None|
 |The Mindless Traveler Ch4|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 3|
-|_The Water Beast_|Jake Williams|974 70 502|60|Has completed _Fire Beast_|
 |Where the Grass is Greener Ch4|Wilda|963 71 521|30|Has completed Where the Grass is Greener Ch3|
 
 ***
@@ -153,8 +152,9 @@ Coming soon to a wiki page near you.
 |_A Pure Heart_|120|Has completed _Life and Destruction_ and Help at the Pokecenter|A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.|
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
-|_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold|
+|_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.|
 |_Life and Destruction_|100|Has completed _A Blank Mind_|Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.|
 |_The Fire Beast_|60|Level 40 swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
+|_The Water Beast_|60|Has completed _Fire Beast_|Riddle needed.|
 |_Trials of a Magma Storm_|90|Level 30 catching|On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.|
 ***
