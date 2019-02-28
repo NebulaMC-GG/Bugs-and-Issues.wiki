@@ -41,10 +41,14 @@ Checks the mail in your inbox. All messages you received can be clicked on in ch
 Clears all mail in your inbox.
 * /message [username] [message]
 
-Sends a private message to a player.  (also /msg)
+Alias: /msg
+
+Sends a private message to a player.
 * /reply 
 
-Replies to your most recent message. (also /r)
+Alias: /r
+
+Replies to your most recent message.
 
 ## **Grief Prevention**
 * /abandonclaim
@@ -71,19 +75,19 @@ Names your claim.
 * /accesstrust
 
 Grants a player access to your claim and use of your bed.
-* /permissiontrust [username]
+* /permissiontrust \<username\>
 
 Trusts a player to be able to manage the permissions of others, but not higher than their own level of trust, on your claim.
 * /containertrust
 
 Grants a player access to your claim containers, crops, animals, bed, buttons, and levers.
-* /trust [username]
+* /trust \<username\>
 
 Allows a player to be able to build on your claim and access the items placed there. 
 * /trustlist
 
 Shows who you have trusted.
-* /untrust [username]
+* /untrust \<username\>
 
 Disallows a player to be able to build on your claim or access the items placed there.
 * /untrustall
@@ -91,12 +95,15 @@ Disallows a player to be able to build on your claim or access the items placed 
 Disallows all players to your claim permissions.
 
 ## **Features**
-* /wondertrade [slot] 
+* /wondertrade \<slot\> 
 
 This places a pokemon in a specific slot in your party to be put into a pool of roughly 100 pokemon. You will no longer own this pokemon, and in return it will be replaced with another random pokemon from the pot. (also /wt)
 * /tmtrade
 
 Trades the TM/HM in your hand to be replaced by another random TM/HM.
+* /mstrade
+
+Trades the Mega Stone in your hand to be replaced by another random Mega Stone.
 * /quests
 
 Shows the current quests you have started and progressed on. You can click on the titles in chat to view a hint.
@@ -112,10 +119,27 @@ Shows all kits you have available to you.
 * /kit 
 
 Redeems a kit you have access to.
+* /levellock \<slot\> \<level\>
 
-* /ctb <on|off>
+Alias: /ll
 
-Sets whether you can right click on wild pokemon to start a battle with it. Default is off. Does not work on other players' pokemon.
+Prevents the pokemon from gaining EXP after it reaches the given <level>.
+* /checklevellock \<slot\>
+
+Alias: /cll
+
+Checks if the given <slot> has a level lock on it.
+* /removelevellock \<slot\>
+
+Alias: /rll
+
+Removes the level lock from the given <slot>
+* /safetrade
+
+A safer way to trade than just blind trust. Allows you to see what is being traded for before accepting.
+* /list
+
+See who is online and what rank/staff position they are while doing it.
 
 ## **Gyms**
 * /gyms
