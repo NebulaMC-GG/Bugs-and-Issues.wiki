@@ -23,7 +23,6 @@ The following quests start in or around Agni.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_Avenging Flames_|Captain Marcus|-657 40 -66|30|Defeated the Ground Gym, 30qp and has completed Cheery Trainer and Sand Must Flow|
 |Icy Delights|Paul|-597 39 -57|5|None|
 |Rough Kangaskhan|Helen|-412 128 79|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
@@ -57,7 +56,6 @@ The following quests start in or around Kuan-Ti.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Cherry Blossoms|Usagi|-386 82 -1226|15|None|
-|_Enter the Dojo_|Master Toturi|-248 126 -1009|45|None|
 |Gone with the Wind|Deedee Derman|-407 129 -1148|15|none|
 |Lost at Sea|Pelipper statue|-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
@@ -99,7 +97,6 @@ The following quests start in or around Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|_Flute of the Pure Note_|J.W. Booth|895 70 527|60|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |_Passion is Key_|Ogrin Stoneshield|Spiral Cave|60|None|
 |The Mindless Traveler Ch4|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 3|
@@ -152,7 +149,13 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_A Pure Heart_|120|Has completed _Life and Destruction_ and Help at the Pokecenter|A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.|
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
+|_Avenging Flames_|30|Defeated the Ground Gym and completed Cheery Trainer and Sand Must Flow|What selfish men would be so brash, to bring the wrath of the sun on Vanha, all in the name of cash?
+Scorching the sands, the palms, razing Agni to naught but smoldering ash.|
+|Enter the Dojo|45|None|Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill.|
+Does your spirit possess the balance and beauty of the lotus flower?
+The Master of Kuan-Ti shall test your willpower.
 |_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.|
+|_Flute of the Pure Note_|60|None||
 |_Human Nature_|125|None|Why do humans prevail when morals fail. What was the price where peace meets ice.|
 |_Imprisoned_|?|None|Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed with the power to clench any mans greed.|
 |_Life and Destruction_|100|Has completed _A Blank Mind_|Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.|
