@@ -18,7 +18,7 @@ Fighting Type Pokemon are weak against Fairy, Flying and Psychic attacks. Keep t
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 * Phanpy - 1 HEALTH POINT EV
 * Machop - 1 ATTACK EV
-* Graveler - 1 DEFENSE EV
+* Makuhita - 1 HP EV
 * Golduck - 2 SPECIAL ATTACK EV
 
 ### NPCs 
