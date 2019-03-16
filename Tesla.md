@@ -39,7 +39,9 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
 * Girafarig - 2 SPECIAL ATTACK EV
-* Phanpy - 1 HEALTH POINT EV
+* Grimer - 1 HEALTH POINT EV
+* Pikachu - 1 SPEED EV
+* Raichu - 2 SPEED EV
 ## Economy
 
 ### Shopkeepers
