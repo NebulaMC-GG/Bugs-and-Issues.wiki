@@ -32,7 +32,7 @@ Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mi
 |Tailwind|Status|Flying|--|--|The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns.|2 Orbs|
 
 ### Pokémon Spawning
-* Pikachu - 2 SPEED EV
+* Persian - 2 SPEED EV
 * Togetic - 2 SPECIAL DEFENSE EV
 * Pineco - 1 DEFENSE EV
 ## Economy
