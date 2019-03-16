@@ -35,9 +35,10 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 |Worry Seed|Status|Grass|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 Orb|
 
 ### Pokémon Spawning
-* Bellsprout - 1 ATTACK EV
-* Caterpie - 1 HEALTH POINT EV
-* Gloom - 2 SPECIAL ATTACK EV
+* Paras - 1 ATTACK EV
+* Skiddo - 1 HEALTH POINT EV
+* Sunflora - 2 SPECIAL ATTACK EV
+* Ponyta - 1 SPEED EV
 ## Economy
 
 ### Shopkeepers
