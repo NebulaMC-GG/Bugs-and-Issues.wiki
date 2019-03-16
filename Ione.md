@@ -48,6 +48,9 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 * Marill - 2 HEALTH POINT EV
 * Poliwag - 1 SPEED EV
 * Lotad - 1 SPECIAL DEFENSE EV
+* Pansear - 1 SPEED EV
+* Pansage - 1 SPEED EV
+* Panpour - 1 SPEED EV
 ## Economy
 
 ### Shopkeepers
