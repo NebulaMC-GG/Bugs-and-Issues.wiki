@@ -34,25 +34,18 @@ These will not be the only wild Pokemon you will see in Nogrod, but the followin
 On the surface you can expect to encounter the following Pokemon:
 
 * Hitmontop - 2 SPECIAL DEFENSE EV
-* Lunatone - 2 SPECIAL ATTACK EV
+* Solrock - 2 ATTACK EV
 * Sentret- 1 ATTACK EV
 
 If you venture into the mine shafts beneath the city you will find more Pokemon. The mines can be accessed from the cave side of the city. The following Pokemon inhabit the mines:
 
-* Sableye - 1 ATTACK EV 1 DEFENSE EV
 * Aron  - 1 DEFENSE EV
 * Lairon - 2 DEFENSE EV
-* Aggron- 3 DEFENSE EV
 * Whismur- 1 HP EV
-* Loudred - 2 HP EV
-* Solrock- 2 Attack EV
 * Lunatone - 2 SPECIAL ATTACK EV
 * Larvitar- 1 Attack EV
-* Magnezone - 3 SPECIAL ATTACK EV
-* Roggenrola - 1 DEFENSE EV
 * Boldore - 1 Attack EV, 1 DEFENSE EV
 * Diglett - 1 Speed EV
-* Dugtrio - 2 Speed EV
 
 ## Economy
 
