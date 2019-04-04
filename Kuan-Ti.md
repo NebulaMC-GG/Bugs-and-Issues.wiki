@@ -62,14 +62,3 @@ Like other towns, Kuan-ti has more than one Pokemart each with an identical stoc
 |   Stone Brick Variants|₽10|
 |   Brick|₽15|
 
-### Fishing shop
-Kuan-Ti is home to a fishing shop, located in the north-west corner of the town, very close to where /warp Kuan-Ti places the player.
-
-#### Fishing shop stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-||Cooked Fish|₽75|
-||Fishing Rod|₽100|
-||Old Rod|₽100|
-||Any Boat|₽25|
-
