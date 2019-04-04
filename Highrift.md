@@ -89,7 +89,7 @@ Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mi
 |Raw Chicken| ₽50 |
 |Hay Bale|₽50|
 
-#### Bakery Stock
+#### Baker's Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
 | Cake| ₽150     |
