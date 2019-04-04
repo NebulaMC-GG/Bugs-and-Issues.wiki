@@ -53,6 +53,8 @@ Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mi
 |   White Wool|₽10|
 |   Glowstone|₽50|
 |   Bookshelves|₽40|
+|   End Stone|₽40|
+|   End Rod|₽40|
 |   Music Discs|₽500|
 
 
