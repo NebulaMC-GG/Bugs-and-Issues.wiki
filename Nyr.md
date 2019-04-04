@@ -85,39 +85,4 @@ The Machines Vendor sells of of the basic machines players might want for their 
 
 #### Megastone Vendor
 
-#### Held Item Vendor
 
-### Baker
-A baked goods vender is located on the south-west dock of the main spawn island.
-
-#### Nyr Bakery Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Cake| ₽150     |
-| Cookie| ₽10     |
-| Pumpkin Pie| ₽25     |
-| Bread| ₽25     |
-| Cocoa Beans|₽10|
-
-### Flower Shop
-A florist sells flowers and other plants on the south-west dock of the main spawn island.
-
-#### Nyr Flower Shop Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Allium| ₽10     |
-|Poppy| ₽10    |
-|Dandelion| ₽10    |
-|Blue Orchid| ₽10  |
-|Azure Bluet| ₽10    |
-|Red Tulip| ₽15     |
-|White Tulip| ₽10 |
-| Orange Tulip|₽10|
-| Pink Tulip|₽10|
-|   Oxeye Daisy|₽10|
-|   Lilac|₽20|
-|   Rose Bush|₽20|
-|   Peony|₽20|
-|   Mycelium|₽25|
-|   Grass Block|₽25|
-|   Podzol|₽25|
