@@ -53,41 +53,35 @@ Water Pokemon are weak against grass and electric attacks. Keep that in mind whe
 * Panpour - 1 SPEED EV
 ## Economy
 
-### Shopkeepers
-Fisherman, Farmer
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball 
-* Ultra Ball 
-* Dive Ball 
-* Net Ball 
-* Water Stone
-* TM45: Attract 
-* TM42: Facade 
-* TM54: False Swipe 
-* TM18: Rain Dance 
-* TM149: Water Pulse 
-* TM156: Brine 
-##### Fisherman
-* Old Rod
-#### Minecraft Items
-* Prismarine 
-* Sponge 
-* Sea Lantern 
-* Ink Sac 
-* Quartz 
-##### Fisherman
-* Fishing Rod 
-* Cooked Fish 
-* Boat 
-##### Farmer
-* Hay Bale 
-* Carrot 
-* Potato 
-* Pumpkin 
-* Apple
+#### Ione's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Dive Ball| ₽100  |
+| Net Ball| ₽100    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Dark Oak Logs|₽10|
+|   Quartz Blocks|₽30|
+|   Prismarine|₽30|
+|   Prismarine Bricks|₽30|
+|   Dark Prismarine|₽30|
+|   Sea Lantern|₽50|
+|   Ink Sac|₽20|
+
+#### Farmer's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+|Apple| ₽10     |
+|Potato| ₽10    |
+|Carrot| ₽10    |
+| Egg| ₽10  |
+| Raw Beef| ₽50    |
+|Raw Porkchop | ₽50|
+|Raw Chicken| ₽50 |
+|Hay Bale|₽50|
