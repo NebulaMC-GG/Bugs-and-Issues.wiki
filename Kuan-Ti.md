@@ -44,45 +44,23 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 ### Kuan-ti Pokemart
 Like other towns, Kuan-ti has more than one Pokemart each with an identical stock. These shops are particularly notable for selling the Shiny Stone. This shop's specialty Poke'balls are the Premier Ball and the Safari Ball.
 
-#### Kuan-Ti Pokemart stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Poke Ball| ₽38     |
-|.                      |Great Ball| ₽75     |
-|.                      |Ultra Ball| ₽150    |
-|.                      |Premier Ball| ₽50   |
-|.                      |Safari Ball| ₽50     |
-|.                      |   Potion | ₽50     |
-|.                      |Super Potion| ₽100|
-|.                      |   Hyper Potion|₽200|
-|.                      |   Full Heal|₽100|
-|.                      |   Revive|₽500|
-|.                      |   Acacia Wood|₽10|
-|.                      |   Stone Bricks|₽3|
-|.                      |  Mossy Stone Bricks|₽3|
-|.                      |  Cracked Stone Bricks|₽3|
-|.                      |  Chiseled Stone Bricks|₽3|
-|.                      |  Bricks|₽15|
-|.                      |   Shiny Stone|₽3000|
-|.                      |TM:08 Bulk Up|₽7500|
-|.                      |TM:107 Submission|₽2500|
-|.                      |TM:31 Brick Break|₽15000|
-|.                      |TM:143 Detect|₽15000|
-|.                      |TM:108 Counter|₽5000|
-|.                      |TM:148 Focus Punch|2500₽|
-<details> 
-  <summary>View sold TMs in detail</summary>
-
-   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
-|--|--|--|--|--|--|
-|TM:08 Bulk Up|Status|Fighting|--|--|Raises the users Attack and Defense stats.|
-|TM:31 Brick Break|Physical|Fighting|75|100%|Removes a target's light screen or reflect.|
-|TM:107 Submission|Physical|Fighting|80|80%|Damages the user for 1/4 of the damage dealt to the target. |
-|TM:108 Counter|Physical|Fighting|--|100%|Attacks the target for double any damage received by the user that turn. Always goes last.|
-|TM:143 Detect|Status|Fighting|--|--|Protects the user from all damage and other effects, may fail if used in succession.|
-|TM:148 Focus Punch|Physical|Fighting|150|100%|A powerful attack that will fail if the user is damaged first in the turn.|
-
-</details> 
+#### Kuan-Ti's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Safari Ball| ₽100  |
+| Premier Ball| ₽50   |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Acacia Logs|₽10|
+|   Stone Bricks|₽5|
+|   Stone Brick Variants|₽10|
+|   Brick|₽15|
 
 ### Fishing shop
 Kuan-Ti is home to a fishing shop, located in the north-west corner of the town, very close to where /warp Kuan-Ti places the player.
