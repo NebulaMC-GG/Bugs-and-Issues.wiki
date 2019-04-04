@@ -40,10 +40,10 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 
 
 
-### Nyr Pokemart
-Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the south-east of the main spawn island. Using the command '/warp spawnshop' will place you directly inside the shop. This shop features five vendors and between them sell a huge variety of items. 
+### Nyr Shops
+Like all towns Nyr features a Pokemart and several other shops. The majority of these can be found in a small bazaar next to /warp crates.
 
-The shop's five vendors are a General Pokemart, A TM shop, A machines shop, a megastone shop, and a held items shop.
+The shop's five vendors are a General Pokemart, a TM shop, a machines shop, an evolution shop, and a z-crystal shop.
 
 #### Nyr's General Pokemart Stock
 | **Item** |**Price**|
