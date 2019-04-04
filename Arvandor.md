@@ -42,6 +42,9 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 
 ## Economy
 
+###Arvandor's Pokemart
+Arvandor's Pokemart resides in the first floor of one of the stilted buildings near the giant chasm at the center of Arvandor.
+
 #### Arvandor's Pokemart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
@@ -57,6 +60,9 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 |   Revive|₽250|
 |   Birch Logs|₽10|
 |   Oak Logs|₽10|
+
+###Florist
+A small florist has opened up directly off the main road of Arvandor.
 
 #### Florist's Stock
 | **Item** |**Price**|
@@ -78,6 +84,8 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 |   Grass Block|₽25|
 |   Podzol|₽25|
 
+###Arvandor Farmer
+A local farmer has entered a deal with the local Pokemart, selling his produce out of the same building as the standard wares.
 
 #### Farmer's Stock
 | **Item** |**Price**|
