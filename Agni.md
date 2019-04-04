@@ -49,45 +49,30 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 #### Agni's Pokemart stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
-|.                      | Poke Ball| ₽38     |
-|.                      |Great Ball| ₽75     |
-|.                      |Ultra Ball| ₽150    |
-|.                      | Repeat Ball| ₽50   |
-|.                      | Fast Ball| ₽50     |
-|.                      |   Potion | ₽50     |
-|.                      |Super Potion| ₽100|
-|.                      |   Hyper Potion|₽200|
+|.                      | Poke Ball| ₽50     |
+|.                      |Great Ball| ₽100    |
+|.                      |Ultra Ball| ₽175    |
+|.                      | Repeat Ball| ₽175  |
+|.                      | Fast Ball| ₽100    |
+|.                      |   Potion | ₽25     |
+|.                      |Super Potion| ₽50 |
+|.                      |   Hyper Potion|₽100|
 |.                      |   Full Heal|₽100|
-|.                      |   Revive|₽500|
-|.                      |   Sandstone|₽25|
-|.                      |   Chiseled Sandstone|₽25|
-|.                      |   Smooth Sandstone|₽25|
-|.                      |   Red Sand|₽100|
-|.                      |   Red Sandstone|₽400|
-|.                      |   Chiseled Red Sandstone|₽400|
-|.                      |   Smooth Red Sandstone|₽400|
-|.                      |   Terracotta|₽5|
-|.                      |   Cactus|₽9|
-|.                      |   Fire Stone|₽3000|
-|.                      |   TM:37 Sandstorm|₽7500|
-|.                      |   TM:28 Dig|₽2500|
-|.                      |   TM:43 Flame Charge|₽5000|
-|.                      |   TM:11 Sunny Day|₽7500|
-|.                      |   TM:138 Mud Slap|₽2500|
-|.                      |   TM:61 Will-O-Wisp|₽7500|
-|.                     | Glazed Terracotta |₽25|
+|.                      |   Revive|₽250|
+|.                      |   Sand|₽15|
+|.                      |   Sandstone|₽15|
+|.                      |   Chiseled Sandstone|₽15|
+|.                      |   Smooth Sandstone|₽15|
+|.                      |   Red Sand|₽20|
+|.                      |   Red Sandstone|₽20|
+|.                      |   Chiseled Red Sandstone|₽20|
+|.                      |   Smooth Red Sandstone|₽20|
+|.                      |   Glass|₽15|
+|.                      |   Terracotta|₽10|
+|.                      |   Stained Terracotta|₽15|
+|.                      |   Glazed Terracotta|₽15|
+|.                      |   Cactus|₽10|
 
-<details> 
-  <summary>View sold TMs in detail</summary>
-
-   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
-|--|--|--|--|--|--|
-|TM:11 Sunny Day|Status|Fire|--|--|Sets the battle's weather to [Sunny](https://bulbapedia.bulbagarden.net/wiki/Harsh_sunlight)|
-|TM:28 Dig| Physical|Ground|80|100%|Dig  hole, avoiding most attacks. then attacks the second turn|
-|TM:61 Will-O-Wisp|Status|Fire|--|85%|Inflicts a Burn on the target.|
-|TM:138 Mud Slap|Special|Ground|20|100%|Lowers the target's accuracy.|
-
-</details> 
 
 ### Fishing shop
 Agni is home to a fishing shop, located in the south-west corner of the town.
@@ -106,7 +91,8 @@ A bakery is located on the southern edge of the town.
 #### Bakery Stock
 | **sprite**            | **Item** |**Price**|
 | :-------------------- |:--------:|:-------:|
-|.                      | Cake| ₽210     |
+|.                      | Cake| ₽150     |
 |.                      | Cookie| ₽10     |
-|.                      | Pumpkin Pie| ₽120     |
-|.                      | Bread| ₽75     |
+|.                      | Pumpkin Pie| ₽25     |
+|.                      | Bread| ₽25     |
+|.                      | Cocoa Beans|₽10|
