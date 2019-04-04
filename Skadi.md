@@ -43,39 +43,20 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 * Golbat - 2 SPEED EVS
 ## Economy
 
-### Shopkeepers
-Butcher, Alchemist
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball
-* Ultra Ball 
-* Dusk Ball
-* Quick Ball 
-* Dusk Stone 
-* TM07: Hail 
-* TM79: Frost Breath 
-* TM161: Avalanche 
-* TM01: Hone Claws 
-* TM12: Taunt 
-* TM128: Curse 
-
-#### Minecraft Items
-* Ice 
-* Packed Ice 
-* Snow 
-* Spruce Wood 
-##### Butcher
-* Steak 
-* Mutton 
-##### Alchemist
-* Nether Wart 
-* Nether Wart Block 
-* Brewing Stand 
-* Glass Bottle 
-* Blaze Powder 
-* Slime Ball 
+#### Skadi's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Dusk Ball| ₽200|
+| Quick Ball| ₽200|
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Spruce Logs|₽10|
+|   Ice|₽15|
+|   Packed Ice|₽30|
+|   Snow|₽10|
