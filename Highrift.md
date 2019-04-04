@@ -37,66 +37,63 @@ Flying Pokemon are weak against electric, ice, and rock attacks. Keep that in mi
 * Pineco - 1 DEFENSE EV
 ## Economy
 
-### Shopkeepers
-Florist, Farmer, Baker
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball 
-* Ultra Ball 
-* Heal Ball 
-* Luxury Ball 
-* Dawn Stone 
-* TM82: Dragon Tail 
-* TM112: Dragon Rage 
-* TM137: Dragon Breath 
-* TM155: Roost
-* TM88: Pluck 
-* TM40: Aerial Ace 
+#### Highrift's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Heal Ball| ₽100  |
+| Luxury Ball| ₽50    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   White Wool|₽10|
+|   Glowstone|₽50|
+|   Bookshelves|₽40|
+|   Music Discs|₽500|
 
-#### Minecraft Items
-* Wool 
-* Jukebox 
-* Glowstone 
-* Bookshelf 
-* Podzol 
-##### Florist
-* Allium 
-*Poppy 
-* Dandelion 
-* Blue Orchid 
-* Azure Bluet 
-* Red Tulip 
-* White Tulip
-* Orange Tulip
-* Pink Tulip  
-* Oxeye Daisy 
-* Oak Leaves
-* Spruce Leaves 
-* Birch Leaves 
-* Jungle Leaves
-* Acacia Leaves 
-* Dark Oak Leaves
-* Lily Pad 
-* Sunflower
-* Lilac
-* Rose Bush 
-* Peony 
-* Mycelium 
-* Grass Block 
-* Cocoa Bean 
-##### Farmer
-* Hay Bale
-* Carrot 
-* Potato 
-* Pumpkin 
-* Apple 
-##### Baker
-* Cake 
-* Bread 
-* Cookie 
-* Pumpkin Pie 
+
+#### Florist's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Allium| ₽10     |
+|Poppy| ₽10    |
+|Dandelion| ₽10    |
+|Blue Orchid| ₽10  |
+|Azure Bluet| ₽10    |
+|Red Tulip| ₽15     |
+|White Tulip| ₽10 |
+| Orange Tulip|₽10|
+| Pink Tulip|₽10|
+|   Oxeye Daisy|₽10|
+|   Lilac|₽20|
+|   Rose Bush|₽20|
+|   Peony|₽20|
+|   Mycelium|₽25|
+|   Grass Block|₽25|
+|   Podzol|₽25|
+
+
+#### Farmer's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+|Apple| ₽10     |
+|Potato| ₽10    |
+|Carrot| ₽10    |
+| Egg| ₽10  |
+| Raw Beef| ₽50    |
+|Raw Porkchop | ₽50|
+|Raw Chicken| ₽50 |
+|Hay Bale|₽50|
+
+#### Bakery Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Cake| ₽150     |
+| Cookie| ₽10     |
+| Pumpkin Pie| ₽25     |
+| Bread| ₽25     |
+| Cocoa Beans|₽10|
