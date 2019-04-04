@@ -61,12 +61,8 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |.                      |   Revive|₽250|
 |.                      |   Sand|₽15|
 |.                      |   Sandstone|₽15|
-|.                      |   Chiseled Sandstone|₽15|
-|.                      |   Smooth Sandstone|₽15|
 |.                      |   Red Sand|₽20|
 |.                      |   Red Sandstone|₽20|
-|.                      |   Chiseled Red Sandstone|₽20|
-|.                      |   Smooth Red Sandstone|₽20|
 |.                      |   Glass|₽15|
 |.                      |   Terracotta|₽10|
 |.                      |   Stained Terracotta|₽15|
