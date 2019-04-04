@@ -52,69 +52,22 @@ If you venture into the mine shafts beneath the city you will find more Pokemon.
 
 ### Nogrod Pokemart
 Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart in Nogrod, however, has an identical selection of items. The Pokemart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
-#### Nogrod Pokemart Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-||Poke Ball |₽38|
-||Great Ball|₽75 |
-||Ultra Ball |₽150|
-||Heavy Ball|₽50|
-||Timer Ball |₽50|
-||Potion |₽50|
-|| Super Potion |₽100|
-||Hyper Potion |₽200|
-||Full Heal |₽100|
-||Revive |₽500|
-||Stone |₽3|
-||Granite|₽3|
-||Andesite |₽3|
-||Diorite |₽3|
-||Aluminum Ingot|₽21|
-||Iron Ingot|₽25|
-||Gold Ingot|₽30|
-||Coal|₽3|
-||Ink Sack|₽9|
-||Anvil |₽775|
-||TM74: Gyro Ball |₽15000|
-||TM69: Rock Polish |₽7500|
-||TM23: Smack Down |₽5000|
-||TM129: Rollout |₽2500|
-||TM94: Rock Smash |₽2500|
-||TM39: Rock Tomb |₽5000|
-
-<details> 
-  <summary>View sold TMs in detail</summary>
-
-   | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** |
-|--|--|--|--|--|--| 
-|TM23: Smack Down|Physical|Rock|50|100%|Causes otherwise immune targets to be effected by Ground type moves.|
-|TM39: Rock Tomb|Physical|Rock|60|95%|Lowers the target's speed stat.|
-|TM69: Rock Polish |Status|Rock|--|--|Sharply raises the user's speed stat.|
-|TM74: Gyro Ball|Physical|Steel|Varies|100%|Does more damage the slower the target and the faster the user.|
-|TM94: Rock Smash|Physical|Fighting|40|100%|50% chance to lower the target's defense.|
-|TM129: Rollout|Physical|Rock|30|90%|Inflicts damage over five turns, doubling in power for each consecutive hit.|
-</details>
-
-### Butcher
-Nogrod is home to a few butchers.
-
-#### Butcher's stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-||Cooked Chicken|₽90|
-||Cooked Mutton|₽90|
-||Steak|₽120|
-
-### Alchemist
-Multiple alchemists (potion shops) are located in Nogrod. One is located very close to /warp Nogrod, in the south-eash corner of the cliff face.
-
-#### Alchemist stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-||Brewing Stand |₽200|
-|| Nether Wart |₽20|
-||Nether Wart Block |₽100|
-||Red Nether Brick|₽100|
-||Glass Bottle |₽25|
-||Slime Ball |₽100|
-||Blaze Powder |₽50|
+#### Nogrod's Pokemart Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Heavy Ball| ₽100|
+| Timer Ball| ₽200|
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Stone|₽5|
+|   Stone Variants|₽5|
+|   Aluminum Ingot|₽15|
+|   Iron Ingot|₽25|
+|   Gold Ingot|₽30|
+|   Coal|₽5|
