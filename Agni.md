@@ -82,7 +82,7 @@ Agni is home to a fishing shop, located in the south-west corner of the town.
 ||Any Boat|₽25|
 
 ### Bakery
-A bakery is located on the southern edge of the town.
+A bakery is located in the back section of the southern Pokemart..
 
 #### Bakery Stock
 | **Item** |**Price**|
