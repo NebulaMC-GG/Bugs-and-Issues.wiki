@@ -59,7 +59,6 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 |   Oak Logs|₽10|
 
 #### Florist's Stock
-#### Agni's Pokemart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
 | Allium| ₽10     |
