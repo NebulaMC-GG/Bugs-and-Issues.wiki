@@ -47,35 +47,35 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone. This shop's specialty Poke'balls are the Repeat Ball and the Fast Ball.
 
 #### Agni's Pokemart stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Poke Ball| ₽50     |
-|.                      |Great Ball| ₽100    |
-|.                      |Ultra Ball| ₽175    |
-|.                      | Repeat Ball| ₽175  |
-|.                      | Fast Ball| ₽100    |
-|.                      |   Potion | ₽25     |
-|.                      |Super Potion| ₽50 |
-|.                      |   Hyper Potion|₽100|
-|.                      |   Full Heal|₽100|
-|.                      |   Revive|₽250|
-|.                      |   Sand|₽15|
-|.                      |   Sandstone|₽15|
-|.                      |   Red Sand|₽20|
-|.                      |   Red Sandstone|₽20|
-|.                      |   Glass|₽15|
-|.                      |   Terracotta|₽10|
-|.                      |   Stained Terracotta|₽15|
-|.                      |   Glazed Terracotta|₽15|
-|.                      |   Cactus|₽10|
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Repeat Ball| ₽175  |
+| Fast Ball| ₽100    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Sand|₽15|
+|   Sandstone|₽15|
+|   Red Sand|₽20|
+|   Red Sandstone|₽20|
+|   Glass|₽15|
+|   Terracotta|₽10|
+|   Stained Terracotta|₽15|
+|   Glazed Terracotta|₽15|
+|   Cactus|₽10|
 
 
 ### Fishing shop
 Agni is home to a fishing shop, located in the south-west corner of the town.
 
 #### Fishing shop stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
+| **Item** |**Price**|
+|:--------:|:-------:|
 ||Cooked Fish|₽75|
 ||Fishing Rod|₽100|
 ||Old Rod|₽100|
@@ -85,10 +85,10 @@ Agni is home to a fishing shop, located in the south-west corner of the town.
 A bakery is located on the southern edge of the town.
 
 #### Bakery Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Cake| ₽150     |
-|.                      | Cookie| ₽10     |
-|.                      | Pumpkin Pie| ₽25     |
-|.                      | Bread| ₽25     |
-|.                      | Cocoa Beans|₽10|
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Cake| ₽150     |
+| Cookie| ₽10     |
+| Pumpkin Pie| ₽25     |
+| Bread| ₽25     |
+| Cocoa Beans|₽10|
