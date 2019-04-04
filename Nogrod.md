@@ -84,3 +84,15 @@ A miner has taken up residence in the surface Pokemart, selling various gems and
 | Sapphire Block| ₽50|
 | Lapis Lazuli| ₽10|
 |   Pixelmon Gems| ₽100|
+
+### Nogrod Bakery
+A small building serves as both bar and beneath the streets of Nogrod. Locals converge on this safe haven to discuss rumors and trade gossip during breaks from the mine.
+
+#### Bakery Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Cake| ₽150     |
+| Cookie| ₽10     |
+| Pumpkin Pie| ₽25     |
+| Bread| ₽25     |
+| Cocoa Beans|₽10|
