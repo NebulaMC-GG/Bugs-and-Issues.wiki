@@ -45,40 +45,43 @@ Like all towns Nyr features a Pokemart. Nry's pokemart is on an island to the so
 
 The shop's five vendors are a General Pokemart, A TM shop, A machines shop, a megastone shop, and a held items shop.
 
-#### Nyr General Pokemart Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Poke Ball| ₽38     |
-|.                      |Great Ball| ₽75     |
-|.                      |Ultra Ball| ₽150    |
-|                       |Master Ball| ₽2000|
-|.                      | Nest Ball| ₽50     |
-|.                      |   Potion | ₽50     |
-|.                      |Super Potion| ₽100|
-|.                      |   Hyper Potion|₽200|
-|.                      |   Full Heal|₽100|
-|.                      |   Revive|₽500|
-|.                      |   Dark Oak Wood|₽10|
-|.                      |   Apple|₽60|
-|.                      |   Bread|₽75|
-|.                      |   Steak|₽120|
+#### Nyr's General Pokemart Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Nest Ball| ₽100    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Jungle Logs|₽10|
+|   Nametag|₽100|
+|   Soul Badge|₽750|
 
 #### Nyr TM Shop
-Nyr's TM shop sells nearly every TM in the game, except for the TMs awarded from gym battles. Tms range in price from ₽1,000 to ₽10,000. There are too many to effectively list here but if you would like to view a list of the TMs and which moves they offer [you can click here.](https://bulbapedia.bulbagarden.net/wiki/TM#Generation_VI) and check the 'Generation VI' list. 
+Nyr's TM shop sells nearly every TM in the game, except for the TMs awarded from gym battles. Tms range in price from ₽1,000 to ₽10,000. There are too many to effectively list here but if you would like to view a list of the TMs and which moves they offer [you can click here.](https://pixelmonmod.com/wiki/index.php?title=TMs).
 
 #### Nyr Machines Shop
 The Machines Vendor sells of of the basic machines players might want for their home outside of the RPG world, and who do not wish to craft them.
 
-#### Nyr Machines Shop Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-||Healer|₽500|
-||PC|₽500|
-||Trade Machine|₽500|
-||Mechanical Anvil|₽500|
-||Fossil Cleaner|₽500|
-||Fossil Machine|₽500|
-||Ranch Block|₽1000|
+#### Nyr's Machines Shop Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Healer| ₽750     |
+|PC| ₽750    |
+|Trade Machine| ₽750|
+| Mechanical Anvil| ₽1000|
+| Movement Plate| ₽500|
+|   Fossil Cleaner| ₽500|
+|Fossil Machine| ₽1000|
+|   Washing Machine|₽1500|
+|   Fan|₽1500|
+|   Mower|₽1500|
+|   Fridge|₽1500|
+|   Ranch|₽2000|
 
 #### Megastone Vendor
 
@@ -88,40 +91,33 @@ The Machines Vendor sells of of the basic machines players might want for their 
 A baked goods vender is located on the south-west dock of the main spawn island.
 
 #### Nyr Bakery Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Cake| ₽210     |
-|.                      | Cookie| ₽10     |
-|.                      | Pumpkin Pie| ₽120     |
-|.                      | Bread| ₽75     |
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Cake| ₽150     |
+| Cookie| ₽10     |
+| Pumpkin Pie| ₽25     |
+| Bread| ₽25     |
+| Cocoa Beans|₽10|
 
 ### Flower Shop
 A florist sells flowers and other plants on the south-west dock of the main spawn island.
 
 #### Nyr Flower Shop Stock
-| **sprite**            | **Item** |**Price**|
-| :-------------------- |:--------:|:-------:|
-|.                      | Allium| ₽9     |
-|.                      | Poppy| ₽9     |
-|.                      | Dandelion| ₽9     |
-|.                      | Blue Orchid| ₽9     |
-|.                      | Azure Bluet| ₽9     |
-|.                      | Red Tulip| ₽9     |
-|.                      | White Tulip| ₽9     |
-|.                      | Orange Tulip| ₽9     |
-|.                      | Pink Tulip| ₽9     |
-|.                      | Oxeye Daisy| ₽9     |
-|.                      | Oak Leaves| ₽25     |
-|.                      | Spruce Leaves| ₽25     |
-|.                      | Birch Leaves| ₽25     |
-|.                      | Jungle Leaves| ₽25     |
-|.                      | Acacia Leaves| ₽25     |
-|.                      | Dark Oak Leaves| ₽25     |
-|.                      | Lily Pad| ₽100     |
-|.                      | Sunflower| ₽18    |
-|.                      | Lilac| ₽18     |
-|.                      | Rose Bush| ₽18     |
-|.                      | Peony| ₽18     |
-|.                      | Mycelium| ₽50     |
-|.                      | Grass Block| ₽25     |
-|.                      | Cocoa Beans| ₽9     |
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Allium| ₽10     |
+|Poppy| ₽10    |
+|Dandelion| ₽10    |
+|Blue Orchid| ₽10  |
+|Azure Bluet| ₽10    |
+|Red Tulip| ₽15     |
+|White Tulip| ₽10 |
+| Orange Tulip|₽10|
+| Pink Tulip|₽10|
+|   Oxeye Daisy|₽10|
+|   Lilac|₽20|
+|   Rose Bush|₽20|
+|   Peony|₽20|
+|   Mycelium|₽25|
+|   Grass Block|₽25|
+|   Podzol|₽25|
