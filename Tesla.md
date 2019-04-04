@@ -44,40 +44,18 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 * Raichu - 2 SPEED EV
 ## Economy
 
-### Shopkeepers
-Alchemist
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball
-* Great Ball 
-* Ultra Ball 
-* Lure Ball 
-* Friend Ball 
-* Thunder Stone 
-* TM16: Light Screen 
-* TM33: Reflect 
-* TM124: Psywave 
-* TM73: Thunder Wave 
-* TM57: Charge Beam 
-* TM151: Shock Wave - 
-
-#### Minecraft Items
-* Redstone 
-* Daylight Sensor 
-* Rail 
-* Concrete 
-* Minecart 
-* Redstone Repeater 
-* Trapped Chest 
-* Redstone Lamp 
-##### Alchemist
-* Nether Wart 
-* Nether Wart Block 
-* Brewing Stand 
-* Glass Bottle 
-* Blaze Powder 
-* Slime Ball 
+#### Tesla's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Lure Ball| ₽100|
+| Friend Ball| ₽100    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Concrete|₽25|
+|   Purpur|₽40|
