@@ -59,3 +59,15 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 |   Revive|₽250|
 |   Concrete|₽25|
 |   Purpur|₽40|
+
+### Bakery
+A small bakery has opened up in the Tesla Pokecenter, allowing guests to munch on some well-deserved goodies while their Pokemon are treated.
+
+#### Bakery Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Cake| ₽150     |
+| Cookie| ₽10     |
+| Pumpkin Pie| ₽25     |
+| Bread| ₽25     |
+| Cocoa Beans|₽10|
