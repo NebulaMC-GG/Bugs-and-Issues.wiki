@@ -39,70 +39,55 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 * Skiddo - 1 HEALTH POINT EV
 * Sunflora - 2 SPECIAL ATTACK EV
 * Ponyta - 1 SPEED EV
+
 ## Economy
 
-### Shopkeepers
-Florist, Farmer
-#### Pixelmon Items
-* Potion 
-* Super Potion 
-* Hyper Potion 
-* Full Heal 
-* Revive 
-* Poke Ball 
-* Great Ball 
-* Ultra Ball 
-* Moon Ball 
-* Love Ball 
-* Leaf Stone 
-* Sun Stone 
-* Pomeg Berry 
-* Kelpsy Berry 
-* Qualot Berry 
-* Hondew Berry 
-* Grepa Berry 
-* Tamato Berry 
-* TM86: Grass Knot 
-* TM76: Struggle Bug
-* TM111: Mega Drain 
-* TM150: Bullet Seed 
-* TM146: Fury Cutter 
-* TM159: Silver Wind 
+#### Arvandor's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+| Moon Ball| ₽100  |
+| Love Ball| ₽100    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   Birch Logs|₽10|
+|   Oak Logs|₽10|
 
-#### Minecraft Items
-* Birch Wood 
-* Oak Wood 
-* Jungle Wood
-* Slime Ball
-* Flower Pot 
-##### Florist
-* Allium 
-*Poppy 
-* Dandelion 
-* Blue Orchid 
-* Azure Bluet 
-* Red Tulip 
-* White Tulip
-* Orange Tulip 
-* Pink Tulip 
-* Oxeye Daisy 
-* Oak Leaves  
-* Spruce Leaves 
-* Birch Leaves
-* Jungle Leaves 
-* Acacia Leaves 
-* Dark Oak Leaves 
-* Lily Pad 
-* Sunflower
-* Lilac 
-* Rose Bush 
-* Peony
-* Mycelium 
-* Grass Block 
-* Cocoa Bean 
-##### Farmer
-* Hay Bale
-* Carrot
-* Potato 
-* Pumpkin
-* Apple 
+#### Florist's Stock
+#### Agni's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Allium| ₽10     |
+|Poppy| ₽10    |
+|Dandelion| ₽10    |
+|Blue Orchid| ₽10  |
+|Azure Bluet| ₽10    |
+|Red Tulip| ₽15     |
+|White Tulip| ₽10 |
+| Orange Tulip|₽10|
+| Pink Tulip|₽10|
+|   Oxeye Daisy|₽10|
+|   Lilac|₽20|
+|   Rose Bush|₽20|
+|   Peony|₽20|
+|   Mycelium|₽25|
+|   Grass Block|₽25|
+|   Podzol|₽25|
+
+
+#### Farmer's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+|Apple| ₽10     |
+|Potato| ₽10    |
+|Carrot| ₽10    |
+| Egg| ₽10  |
+| Raw Beef| ₽50    |
+|Raw Porkchop | ₽50|
+|Raw Chicken| ₽50 |
+|Hay Bale|₽50|
