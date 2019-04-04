@@ -71,3 +71,16 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 |   Iron Ingot|₽25|
 |   Gold Ingot|₽30|
 |   Coal|₽5|
+
+### Gem Seller
+A miner has taken up residence in the surface Pokemart, selling various gems and sparkly things mined from the city.
+
+#### Gem Seller's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Ruby Block| ₽50|
+|Crystal Block| ₽50|
+|Amethyst Block| ₽50|
+| Sapphire Block| ₽50|
+| Lapis Lazuli| ₽10|
+|   Pixelmon Gems| ₽100|
