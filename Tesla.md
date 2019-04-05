@@ -25,7 +25,7 @@ Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind
 |Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 SB|
 |Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 SB|
 |Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 SB|
-|Shockwave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 SB|
+|Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 SB|
 |Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 SB|
 
 ### Pokémon Spawning
