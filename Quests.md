@@ -141,16 +141,16 @@ The following quests start in or around Bastion.
 ***
 
 ### Legendary Quests
-Here is a list of the legendary quests available on the server. Locations are in the riddles.
+Here is a list of the legendary quests available on the server. Locations are in the riddles under the Legendary Riddles tab.
 
 | **Quest**                   | **Legendary Pokemon** | **Required Quest Points**  | **Requirements**                    |
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
 |_A Blank Mind_|Celebi|90|Has completed _Passion is Key_|
-|_A Pure Heart_|120|Has completed _Life and Destruction_ and Help at the Pokecenter|A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.|
-|_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
-|_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
-|_Avenging Flames_|30|Defeated Ground Gym, completed Cheery Trainer and Sand Must Flow|From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.|
-|Enter the Dojo|45|None|Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill. Does your spirit possess the balance and beauty of the lotus flower? The Master of Kuan-Ti shall test your willpower.|
+|_A Pure Heart_|Shaymin|120|Has completed _Life and Destruction_ and Help at the Pokecenter|
+|_As the Ground Quakes_|Groudon|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
+|_As the Ocean Roars_|Kyogre|140|Has completed _As the Ground Quakes_|
+|_Avenging Flames_|Moltres|30|Defeated Ground Gym, completed Cheery Trainer and Sand Must Flow|
+|Enter the Dojo|Azelf|45|None|
 |_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.|
 |_Flute of the Pure Note_|60|None||
 |_Human Nature_|125|None|Why do humans prevail when morals fail. What was the price where peace meets ice.|
