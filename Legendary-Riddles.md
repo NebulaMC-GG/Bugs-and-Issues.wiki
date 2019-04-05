@@ -1,3 +1,6 @@
+### Azelf
+Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill. Does your spirit possess the balance and beauty of the lotus flower? The Master of Kuan-Ti shall test your willpower.
+
 ### Celebi
 A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
 
