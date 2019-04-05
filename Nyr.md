@@ -88,11 +88,11 @@ The Machines Vendor sells of of the basic machines players might want for their 
 #### Evolution Vendor's Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Sachet| ₽2500|
+|Sachet| ₽2500|
 |Whipped Dream| ₽2500|
 |Metal Coat| ₽2500|
-| Prism Scale| ₽2500|
-|   Dubious Disc| ₽2500|
+|Prism Scale| ₽2500|
+|Dubious Disc| ₽2500|
 |Protector| ₽2500|
 |Electirizer|₽2500|
 |Magmarizer|₽2500|
@@ -106,3 +106,11 @@ The Machines Vendor sells of of the basic machines players might want for their 
 |Oval Stone|₽2500|
 |Reaper Cloth|₽2500|
 |Megastones|₽7500|
+
+#### Crystal Vendor
+
+#### Crystal Vendor's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+|Type Based Z-Crystal| ₽7500|
+|Pokemon Based Z-Crystal| ₽12500|
