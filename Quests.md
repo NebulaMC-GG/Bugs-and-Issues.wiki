@@ -143,9 +143,9 @@ The following quests start in or around Bastion.
 ### Legendary Quests
 Here is a list of the legendary quests available on the server. Locations are in the riddles.
 
-| **Quest**                   | **Required Quest Points** | **Requirements**              | **Riddle**                   |
+| **Quest**                   | **Legendary Pokemon** | **Required Quest Points**  | **Requirements**                    |
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
-|_A Blank Mind_|90|Has completed _Passion is Key_|A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor. (Yes we know it doesn't rhyme.)|
+|_A Blank Mind_|Celebi|90|Has completed _Passion is Key_|
 |_A Pure Heart_|120|Has completed _Life and Destruction_ and Help at the Pokecenter|A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.|
 |_As the Ground Quakes_|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|Old towns fall, new towns arise. When the dragons awake, the grounds they quake.|
 |_As the Ocean Roars_|140|Has completed _As the Ground Quakes_|In the freezing north, something stirs below the seafloor. You’ve looked to the skies, and touched the earth. Now listen to the Ocean, hear its primal roar.|
