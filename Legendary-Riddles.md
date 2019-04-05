@@ -1,5 +1,5 @@
 ### Celebi
-A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor (Yes we know it doesn't rhyme).
+A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
 
 ### Giratina
 In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
