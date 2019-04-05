@@ -30,7 +30,7 @@ Fairy Pokemon are weak against poison and steel attacks. Dark Pokemon are weak t
 |Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 SB|
 |Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 SB|
 |Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 SB|
-|Worry Seed|Status|Grass|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 SB|
+|Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 SB|
 
 ### Pokémon Spawning
 * Paras - 1 ATTACK EV
