@@ -41,3 +41,35 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 |Wonder Room|Status|Psychic|--|--|The user creates a bizarre area in which Pokémon's Defense and Sp. Def stats are swapped for five turns.|1 SB|
 |Uproar|Special|Normal|90|100%|The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.|1 SB|
 |Zen Headbutt|Physical|Psychic|80|90%|The user focuses its willpower to its head and attacks the target. This may also make the target flinch.|3 SB|
+
+## Economy
+
+
+### E4 Pokemart
+
+#### E4's Pokemart stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Poke Ball| ₽50     |
+|Great Ball| ₽100    |
+|Ultra Ball| ₽175    |
+|   Potion | ₽25     |
+|Super Potion| ₽50 |
+|   Hyper Potion|₽100|
+|   Full Heal|₽100|
+|   Revive|₽250|
+|   TM78: Bulldoze|₽3000|
+|   TM26: Earthquake|₽7500|
+|   TM80: Rock Slide|₽5000|
+|   TM71: Stone Edge|₽5000|
+|   TM158: Drain Punch|₽5000|
+|   TM52: Focus Blast|₽7500|
+|   TM75: Swords Dance|₽3000|
+|   TM55: Scald|₽7500|
+|   TM30: Shadow Ball|₽5000|
+|   TM169: Dazzling Gleam|₽7500|
+|   TM164: Dark Pulse|₽5000|
+|   TM34: Sludge Wave|₽7500|
+|   TM62: Acrobatics|₽5000|
+|   TM91: Flash Cannon|₽7500|
+|   TM169: Dragon Claw|₽7500|
