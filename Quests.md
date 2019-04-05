@@ -156,10 +156,10 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_Human Nature_|Mew & Mewtwo|125|None|
 |_Imprisoned_|Hoopa|?|None|
 |_Life and Destruction_|Xerneus and Yveltal|100|Has completed _A Blank Mind_|
-|_The Arbiter's Downfall_|80|Defeated psychic gym, _The Monarch's Labyrinth_|Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.|
-|_The Betrayer's Oubliette_|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn, you’ll find him yet, hidden in his fabled Oubliette.|
-|_The Fire Beast_|60|Level 40 swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
-|_The Thunder Beast_|100|Has completed _The Water Beast_|Where men do guard the safety of others, where creatures roam without their brothers. If tamed the first two now the third is released, travel there now and catch the Thunder Beast!|
-|_The Water Beast_|60|Has completed _The Fire Beast_|Riddle needed.|
-|_Trials of a Magma Storm_|90|Level 30 catching|On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.|
+|_The Arbiter's Downfall_|Zapdos|80|Defeated psychic gym, _The Monarch's Labyrinth_|
+|_The Betrayer's Oubliette_|Giratina|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
+|_The Fire Beast_|Entei|60|Level 40 swordsmanship, all non-legend Bastion quests completed|
+|_The Thunder Beast_|Raikou|100|Has completed _The Water Beast_|
+|_The Water Beast_|Suicune|60|Has completed _The Fire Beast_|
+|_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
 ***
