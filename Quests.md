@@ -74,7 +74,6 @@ The following quests start in or around Skadi.
 |Heartfelt Gift|Bale|411 70 -867|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
-|_The Monarch's Labyrinth_|Grandfather Delrat|399 72 -863|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Has completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
 ***
@@ -155,7 +154,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_Human Nature_|Mew & Mewtwo|125|None|
 |_Imprisoned_|Hoopa|?|None|
 |_Life and Destruction_|Xerneus & Yveltal|100|Has completed _A Blank Mind_|
-|_Passion is Key_|Uxie|60|None|
+|_Passion is Key_|Mespirit|60|None|
 |_The Arbiter's Downfall_|Zapdos|80|Defeated psychic gym, _The Monarch's Labyrinth_|
 |_The Betrayer's Oubliette_|Giratina|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
 |_The Fire Beast_|Entei|60|Level 40 swordsmanship, all non-legend Bastion quests completed|
