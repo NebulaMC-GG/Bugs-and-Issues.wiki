@@ -151,11 +151,11 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_As the Ocean Roars_|Kyogre|140|Has completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Defeated Ground Gym, completed Cheery Trainer and Sand Must Flow|
 |Enter the Dojo|Azelf|45|None|
-|_Fallen but Not Forgotten_|100|None|In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.|
-|_Flute of the Pure Note_|60|None||
-|_Human Nature_|125|None|Why do humans prevail when morals fail. What was the price where peace meets ice.|
-|_Imprisoned_|?|None|Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed with the power to clench any mans greed.|
-|_Life and Destruction_|100|Has completed _A Blank Mind_|Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.|
+|_Fallen but Not Forgotten_|Rayquaza|100|None|
+|_Flute of the Pure Note_|Jirachi|60|None|
+|_Human Nature_|Mew & Mewtwo|125|None|
+|_Imprisoned_|Hoopa|?|None|
+|_Life and Destruction_|Xerneus and Yveltal|100|Has completed _A Blank Mind_|
 |_The Arbiter's Downfall_|80|Defeated psychic gym, _The Monarch's Labyrinth_|Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.|
 |_The Betrayer's Oubliette_|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn, you’ll find him yet, hidden in his fabled Oubliette.|
 |_The Fire Beast_|60|Level 40 swordsmanship, all non-legend Bastion quests completed|Surprised there is no Entei riddle, sad.|
