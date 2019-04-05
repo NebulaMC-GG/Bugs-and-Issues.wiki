@@ -40,8 +40,6 @@ Pokemon Drop Pricing:
 * Sapphire Block - 20
 * Slimeball - 11
 * Spider Eye - 20
-* Spider Eye - 20
-
 ### Poke Loot
 You'll notice that there's... quite a lot of Poke Loot on the server as well! Players are encouraged to go out and explore, finding those loots in the process. Nearly all undesired items can be sold back to the shop. Here's a list of all the items the shop buys, minus the TMs.
 
