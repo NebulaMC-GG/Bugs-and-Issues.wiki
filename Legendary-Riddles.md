@@ -1,5 +1,8 @@
+### Celebi
+
+
 ### Giratina
-In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette
+In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
 
 ### Groudon
 Old towns fall, new towns arise. When the dragons awake, the grounds they quake.
