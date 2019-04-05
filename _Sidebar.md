@@ -18,7 +18,7 @@
 * [**Arvandor**](https://github.com/ObliqueNetwork/Terra/wiki/Arvandor)
 * [**Tesla**](https://github.com/ObliqueNetwork/Terra/wiki/Tesla)
 * [**Highrift**](https://github.com/ObliqueNetwork/Terra/wiki/Highrift)
-* [**E4 Town**](https://github.com/ObliqueNetwork/Terra/wiki/E4)
+* [**E4 Town**](https://github.com/ObliqueNetwork/Terra/wiki/E4-Town)
 * [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
 
 ## Gym Info
