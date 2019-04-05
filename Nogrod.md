@@ -23,10 +23,10 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Iron Defense|Status|Steel|--|--|The user hardens its body's surface like iron, sharply raising its Defense stat.|1 Orb|
-|Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|3 Orbs|
-|Iron Tail|Physical| Steel| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 Orbs|
-|Stealth Rock|Status|Rock|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 Orb|
+|Iron Defense|Status|Steel|--|--|The user hardens its body's surface like iron, sharply raising its Defense stat.|1 SB|
+|Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|3 SB|
+|Iron Tail|Physical| Steel| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 SB|
+|Stealth Rock|Status|Rock|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 SB|
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Nogrod, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
