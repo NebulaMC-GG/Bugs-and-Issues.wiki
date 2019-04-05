@@ -155,6 +155,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_Human Nature_|Mew & Mewtwo|125|None|
 |_Imprisoned_|Hoopa|?|None|
 |_Life and Destruction_|Xerneus & Yveltal|100|Has completed _A Blank Mind_|
+|_Passion is Key_|Uxie|60|None|
 |_The Arbiter's Downfall_|Zapdos|80|Defeated psychic gym, _The Monarch's Labyrinth_|
 |_The Betrayer's Oubliette_|Giratina|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
 |_The Fire Beast_|Entei|60|Level 40 swordsmanship, all non-legend Bastion quests completed|
