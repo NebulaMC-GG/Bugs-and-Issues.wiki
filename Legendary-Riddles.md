@@ -43,6 +43,9 @@ A sleeping creature in the flowery woods. But back in Arvandor, they are being s
 ### Suicune
 Riddle needed.
 
+### Mespirit
+Riddle needed.
+
 ### Xerneas & Yveltal
 Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.
 
