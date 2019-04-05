@@ -19,6 +19,9 @@ In the freezing north, something stirs below the seafloor. You’ve looked to th
 ### Mew & Mewtwo
 Why do humans prevail when morals fail. What was the price, where peace meets ice.
 
+### Moltres
+From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
+
 ### Raikou
 Where men do guard the safety of others, where creatures roam without their brothers. If tamed the first two, now the third is released. Travel there now and catch the Thunder Beast!
 
