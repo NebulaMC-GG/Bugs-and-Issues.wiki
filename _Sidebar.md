@@ -13,8 +13,8 @@
 * [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
 * [**Nogrod**](https://github.com/ObliqueNetwork/Terra/wiki/Nogrod)
 * [**Kuan-Ti**](https://github.com/ObliqueNetwork/Terra/wiki/Kuan-Ti)
-* [**Skadi**](https://github.com/ObliqueNetwork/Terra/wiki/Skadi)
 * [**Ione**](https://github.com/ObliqueNetwork/Terra/wiki/Ione)
+* [**Skadi**](https://github.com/ObliqueNetwork/Terra/wiki/Skadi)
 * [**Arvandor**](https://github.com/ObliqueNetwork/Terra/wiki/Arvandor)
 * [**Tesla**](https://github.com/ObliqueNetwork/Terra/wiki/Tesla)
 * [**Highrift**](https://github.com/ObliqueNetwork/Terra/wiki/Highrift)
@@ -25,8 +25,8 @@
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Rock - Challenger's max level: 35
 - Kuan-Ti: Fighting - Challenger's max level: 45
-- Skadi: Ghost - Challenger's max level: 55
-- Ione: Water - Challenger's max level: 65
+- Ione: Water - Challenger's max level: 55
+- Skadi: Ghost - Challenger's max level: 65
 - Arvandor: Dark/Fairy - Challenger's max level: 75
 - Tesla: Poison/Flying - Challenger's max level: 85
 - Highrift: Dragon/Steel - Challenger's max level: 95
