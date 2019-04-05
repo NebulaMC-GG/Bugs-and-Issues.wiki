@@ -22,6 +22,9 @@ Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be free
 ### Kyogre
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 
+### Mespirit
+Riddle needed.
+
 ### Mew & Mewtwo
 Why do humans prevail when morals fail. What was the price, where peace meets ice.
 
@@ -41,9 +44,6 @@ Riddle needed.
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 
 ### Suicune
-Riddle needed.
-
-### Mespirit
 Riddle needed.
 
 ### Xerneas & Yveltal
