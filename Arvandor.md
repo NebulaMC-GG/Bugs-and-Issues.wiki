@@ -20,19 +20,17 @@ Fairy Pokemon are weak against poison and steel attacks. Keep that in mind when 
 ### NPCs 
 
 #### Move Tutor
-847, 91, 583 - orbs
+847, 91, 583
 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 Orbs|
-|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 Orbs|
-|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 Orb|
-|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 Orb|
-|Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 Orbs|
-|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 Orbs|
-|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 Orbs|
-|Worry Seed|Status|Grass|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 Orb|
+|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 SB|
+|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 SB|
+|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 SB|
+|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 SB|
+|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 SB|
+|Worry Seed|Status|Grass|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 SB|
 
 ### Pokémon Spawning
 * Paras - 1 ATTACK EV
