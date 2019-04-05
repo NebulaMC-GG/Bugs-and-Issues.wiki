@@ -10,6 +10,9 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 
 #### Move Tutor -1204, 70, 503
 
+#### Moves
+| **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
+| ------------- | ------------- |--|--|--|--|--|
 |After You|Status|Normal|--|--|The user helps the target and makes it use its move right after the user.|1 SB|
 |Ally Switch|Status|Psychic|--|--|The user teleports using a strange power and switches places with one of its allies.|1 SB|
 |Bind|Physical|Normal|15|85%|Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns.|1 SB|
