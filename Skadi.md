@@ -22,18 +22,18 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 ### NPCs 
 
 #### Move Tutor
-425, 79, -985 - orbs
+425, 79, -985
 
 #### Moves Offered
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Foul Play|Physical|Dark|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 Orbs|
-|Ice Punch|Physical|Ice|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 Orbs|
-|Icy Wind|Special|Ice|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 Orbs|
-|Knock Off|Physical|Dark|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 Orbs|
-|Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 Orb|
-|Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 Orb|
-|Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 Orbs|
+|Foul Play|Physical|Dark|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 SB|
+|Ice Punch|Physical|Ice|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 SB|
+|Icy Wind|Special|Ice|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 SB|
+|Knock Off|Physical|Dark|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 SB|
+|Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 SB|
+|Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 SB|
+|Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 SB|
 
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
