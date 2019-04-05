@@ -64,6 +64,19 @@ The following quests start in or around Kuan-Ti.
 
 ***
 
+### Ione
+The following quests start in or around Ione.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Chatot Chatter|Leora|869 69 -45|25|None|
+|Icy Reception|Reynard|747 72 -141|25|None|
+|Remember to Exorcise|Regan|871 69 -182|25|None|
+|The Mindless Traveler Ch. 3|Zoey|939 70 -111|25|Has completed The Mindless Traveler Ch. 2|
+|Where the Grass is Greener Ch3|Wilda|868 70 -108|25|Has completed Where the Grass is Greener Ch2|
+
+***
+
 ### Skadi
 The following quests start in or around Skadi.
 
@@ -76,19 +89,6 @@ The following quests start in or around Skadi.
 |Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Has completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|20|None|
-***
-
-### Ione
-The following quests start in or around Ione.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Chatot Chatter|Leora|869 69 -45|25|None|
-|Icy Reception|Reynard|747 72 -141|25|None|
-|Remember to Exorcise|Regan|871 69 -182|25|None|
-|The Mindless Traveler Ch. 3|Zoey|939 70 -111|25|Has completed The Mindless Traveler Ch. 2|
-|Where the Grass is Greener Ch3|Wilda|868 70 -108|25|Has completed Where the Grass is Greener Ch2|
-
 ***
 
 ### Arvandor
@@ -158,6 +158,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Arbiter's Downfall_|Zapdos|80|Defeated psychic gym, _The Monarch's Labyrinth_|
 |_The Betrayer's Oubliette_|Giratina|?|Defeated the ghost gym, _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
 |_The Fire Beast_|Entei|60|Level 40 swordsmanship, all non-legend Bastion quests completed|
+|_The Monarch's Labyrinth_|Articuno|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_The Thunder Beast_|Raikou|100|Has completed _The Water Beast_|
 |_The Water Beast_|Suicune|60|Has completed _The Fire Beast_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
