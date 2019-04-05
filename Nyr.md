@@ -83,6 +83,26 @@ The Machines Vendor sells of of the basic machines players might want for their 
 |   Fridge|₽1500|
 |   Ranch|₽2000|
 
-#### Megastone Vendor
+#### Evolution Vendor
 
-
+#### Evolution Vendor's Stock
+| **Item** |**Price**|
+|:--------:|:-------:|
+| Sachet| ₽2500|
+|Whipped Dream| ₽2500|
+|Metal Coat| ₽2500|
+| Prism Scale| ₽2500|
+|   Dubious Disc| ₽2500|
+|Protector| ₽2500|
+|Electirizer|₽2500|
+|Magmarizer|₽2500|
+|King's Rock|₽2500|
+|Upgrade|₽2500|
+|Razor Fang|₽2500|
+|Razor Claw|₽2500|
+|Dragon Scale|₽2500|
+|Deep Sea Scale|₽2500|
+|Deep Sea Tooth|₽2500|
+|Oval Stone|₽2500|
+|Reaper Cloth|₽2500|
+|Megastones|₽7500|
