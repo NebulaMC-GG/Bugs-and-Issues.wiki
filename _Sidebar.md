@@ -21,6 +21,11 @@
 * [**E4 Town**](https://github.com/ObliqueNetwork/Terra/wiki/E4-Town)
 * [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
 
+## Teams
+* [**Oxus Guild**](https://github.com/ObliqueNET/Terra/wiki/Oxus-Guild)
+* [**Erudi Covenant**](https://github.com/ObliqueNET/Terra/wiki/Erudi-Covenant)
+* [**Vulpe Brotherhood**](https://github.com/ObliqueNET/Terra/wiki/Vulpe-Brotherhood)
+
 ## Gym Info
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Rock - Challenger's max level: 35
