@@ -82,13 +82,13 @@ The following quests start in or around Skadi.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|20|Has completed Rough Kangaskhan|
-|Cold Company|Soon(tm)||20|None|
-|Heartfelt Gift|Bale|411 70 -867|20|None|
-|Pickaxe for Miner|Maddox the miner|425 81 -964|20|None|
-|Sunken Heirloom|Gabby Littleway|423 69 -910|20|None|
-|Where the Grass is Greener Ch2|Wilda|469 72 -1018|20|Has completed Where the Grass is Greener Ch1|
-|Winged Nightmare|Cora|608 124 -1026|20|None|
+|Avalanche|Ursaring Grylls|513 84 -1035|25|Has completed Rough Kangaskhan|
+|Cold Company|Soon(tm)||25|None|
+|Heartfelt Gift|Bale|411 70 -867|25|None|
+|Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
+|Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
+|Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch1|
+|Winged Nightmare|Cora|608 124 -1026|25|None|
 ***
 
 ### Arvandor
