@@ -1,7 +1,5 @@
 
-
 ## Premier
-Claim Blocks: 350<br />
 Homes set: 3<br />
 
 | **Item** |**Amount**|
