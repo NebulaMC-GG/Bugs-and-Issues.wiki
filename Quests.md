@@ -139,6 +139,15 @@ The following quests start in or around Bastion.
 
 ***
 
+### Ner-Gal
+The following quests start in or around Ner-Gal.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Dark Aura||ooo|30|None|
+
+***
+
 ### Legendary Quests
 Here is a list of the legendary quests available on the server. Locations are in the riddles under the Legendary Riddles tab.
 
