@@ -96,7 +96,7 @@ The following quests start in or around Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Baker's Dozen|...|...|30|None|
+|Baker's Dozen|Richard|834 72 486|30|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |The Mindless Traveler Ch4|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 3|
 |Where the Grass is Greener Ch4|Wilda|963 71 521|30|Has completed Where the Grass is Greener Ch3|
