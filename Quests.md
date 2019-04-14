@@ -69,11 +69,11 @@ The following quests start in or around Ione.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Chatot Chatter|Leora|869 69 -45|25|None|
-|Icy Reception|Reynard|747 72 -141|25|None|
-|Remember to Exorcise|Regan|871 69 -182|25|None|
-|The Mindless Traveler Ch. 3|Zoey|939 70 -111|25|Has completed The Mindless Traveler Ch. 2|
-|Where the Grass is Greener Ch3|Wilda|868 70 -108|25|Has completed Where the Grass is Greener Ch2|
+|Chatot Chatter|Leora|168 97 -576|20|None|
+|Icy Reception|Reynard|747 72 -141|20|None|
+|Remember to Exorcise|Regan|871 69 -182|20|None|
+|The Mindless Traveler Ch. 3|Zoey|939 70 -111|20|Has completed The Mindless Traveler Ch. 2|
+|Where the Grass is Greener Ch3|Wilda|868 70 -108|20|Has completed Where the Grass is Greener Ch2|
 
 ***
 
