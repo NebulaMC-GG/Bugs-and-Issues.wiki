@@ -144,7 +144,7 @@ The following quests start in or around Ner-Gal.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Dark Aura||ooo|30|None|
+|Dark Aura||Ner-Gal|30|None|
 
 ***
 
