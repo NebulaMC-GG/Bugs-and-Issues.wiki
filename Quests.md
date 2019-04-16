@@ -28,7 +28,7 @@ The following quests start in or around Agni.
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
 |The Jewel Thief||-578 46 -150|5|None|
-|The Mindless Traveler Ch. 1|Adam|-552 48 -48|5|None|
+|The Mindless Traveler Ch1|Adam|-552 48 -48|5|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
 
 ***
@@ -60,7 +60,7 @@ The following quests start in or around Kuan-Ti.
 |Lost at Sea|Pelipper statue|-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
 |The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
-|The Mindless Traveler Ch. 2|Guru|-475 66 -1257|15|Completed The Mindless Traveler Ch. 1|
+|The Mindless Traveler Ch2|Guru|-475 66 -1257|15|Completed The Mindless Traveler Ch1|
 
 ***
 
@@ -70,10 +70,10 @@ The following quests start in or around Ione.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Chatot Chatter|Leora|168 97 -576|20|None|
-|Icy Reception|Reynard|747 72 -141|20|None|
-|Remember to Exorcise|Regan|871 69 -182|20|None|
-|The Mindless Traveler Ch. 3|Zoey|939 70 -111|20|Has completed The Mindless Traveler Ch. 2|
-|Where the Grass is Greener Ch3|Wilda|868 70 -108|20|Has completed Where the Grass is Greener Ch2|
+|Icy Reception|Reynard|156 77 -531|20|None|
+|Remember to Exorcise|Regan|122 97 -563|20|None|
+|The Mindless Traveler Ch3|Zoey|132 80 -647|20|Has completed The Mindless Traveler Ch2|
+|Where the Grass is Greener Ch2|Wilda|179 97 -645|20|Has completed Where the Grass is Greener Ch1|
 
 ***
 
@@ -87,7 +87,7 @@ The following quests start in or around Skadi.
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
-|Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch1|
+|Where the Grass is Greener Ch3|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch2|
 |Winged Nightmare|Cora|608 124 -1026|25|None|
 ***
 
