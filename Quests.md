@@ -73,7 +73,6 @@ The following quests start in or around Ione.
 |Icy Reception|Reynard|156 77 -531|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|20|Has completed The Mindless Traveler Ch2|
-|Where the Grass is Greener Ch2|Wilda|179 97 -645|20|Has completed Where the Grass is Greener Ch1|
 
 ***
 
@@ -87,7 +86,7 @@ The following quests start in or around Skadi.
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
-|Where the Grass is Greener Ch3|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch2|
+|Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|25|None|
 ***
 
@@ -99,7 +98,6 @@ The following quests start in or around Arvandor.
 |Baker's Dozen|Richard|834 72 486|30|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |The Mindless Traveler Ch4|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 3|
-|Where the Grass is Greener Ch4|Wilda|963 71 521|30|Has completed Where the Grass is Greener Ch3|
 
 ***
 
@@ -124,7 +122,7 @@ The following quests start in or around Highrift.
 |Floral Attraction|Lillian|203 78 1116|30|None|
 |Shattered Dreams|Andrea|168 95 930|30|None|
 |The Mailman|Mailman Italo|Starts in Nyr|30|None|
-|Where the Grass is Greener Ch5|Wilda|150 91 961|30|Has completed Where the Grass is Greener Ch4|
+|Where the Grass is Greener Ch3|Wilda|150 91 961|30|Has completed Where the Grass is Greener Ch2|
 
 ***
 
