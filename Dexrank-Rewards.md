@@ -131,5 +131,5 @@ Homes set: 21<br />
 |Nether Star| 1 |
 |Everstone| 1 |
 |Destiny Knot| 1 |
-|Randon Shiny!| 1 |
+|Random Shiny!| 1 |
 |Mending Book| 1 |
