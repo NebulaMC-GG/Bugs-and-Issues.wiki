@@ -131,9 +131,9 @@ The following quests start in or around Bastion.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Iron Maiden|Jean-Claude|-267 137 -143|0|None|
-|War Effort|Captain Angin|-264 154 -137|0|None|
-|Witch Hunt|Smith|-306 82 -226|0|none|
+|Iron Maiden|Jean-Claude|-23 95 -25|0|None|
+|War Effort|Captain Angin|-19 113 -15|0|None|
+|Witch Hunt|Smith|50 76 83|0|none|
 
 ***
 
