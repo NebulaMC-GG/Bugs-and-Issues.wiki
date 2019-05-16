@@ -116,7 +116,6 @@ Homes set: 18<br />
 
 ## Master - 675 Pokemon
 ₽25000<br />
-Claim Blocks: 10000<br />
 Homes set: 21<br />
 
 | **Item** |**Amount**|
