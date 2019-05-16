@@ -69,7 +69,6 @@ Homes set: 12<br />
 
 ## Dream - 270 Pokemon
 ₽7500<br />
-Claim Blocks:4000<br />
 Homes set: 15<br />
 
 | **Item** |**Amount**|
