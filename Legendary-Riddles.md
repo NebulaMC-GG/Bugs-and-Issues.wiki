@@ -40,9 +40,6 @@ Where men do guard the safety of others, where creatures roam without their brot
 ### Rayquaza
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
 
-### Raikou
-Riddle needed.
-
 ### Shaymin
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 
