@@ -24,7 +24,7 @@ Homes set:6<br />
 |Badge Case| 1 |
 |PC| 1 |
 |Healer| 1 |
-|Apricorns| 8 |
+|Apricorns| 8 of each |
 
 ## Great - 75 Pokemon
 ₽2500<br />
