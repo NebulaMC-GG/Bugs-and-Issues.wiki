@@ -5,6 +5,7 @@
 * [**Installation Guide**](https://github.com/ObliqueNET/Terra/wiki/Pixelmon-Installation)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
+* [**Guilds**] (https://github.com/ObliqueNET/Terra/wiki/Guilds)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 
