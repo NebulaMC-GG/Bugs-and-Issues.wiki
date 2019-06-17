@@ -13,9 +13,9 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 ## Notable Features
 
 ### Dark/Fairy Gym
-Arvandor is home to the combo dark and fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rain Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Psychic Gym in Tesla.
+Arvandor is home to the combo Dark and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rain Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Poison/Flying Gym in Tesla.
 
-Fairy Pokemon are weak against poison and steel attacks. Dark Pokemon are weak to bug and fighting. Keep that in mind when building a team to take on the gym.
+Fairy type Pokemon are weak against Poison and Steel attacks. Dark type Pokemon are weak to Bug and Fighting attacks. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
 
