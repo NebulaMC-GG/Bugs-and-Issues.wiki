@@ -1,5 +1,5 @@
 # Lore
-Located in the Iron rich mountains, Nogrod was founded as a mining operation to fill the needs of warriors still fighting monsters in Heill, a function it still fulfills today. This town sports the second gym that a trainer encounters on their journey. Formerly based on Rock type pokemon the gym leaders have switched over to Steel types to better represent their town’s history of mining for sturdy materials. The majority of the town is underground in a vast cavern left behind by the former miners in search for precious resources. Along with the Gym, Nogrod houses a lively bar within its cavernous depths. Most of the town’s shops and Pokecenter are topside for the convenience of passing travelers.
+Located in the Iron rich mountains, Nogrod was founded as a mining operation to fill the needs of warriors still fighting monsters in Heill, a function it still fulfills today. This town sports the second gym that a trainer encounters on their journey. After swapping between rock and steel typing, they finally decided on electric type while moving towards a cleaner future for their town. The majority of the town is underground in a vast cavern left behind by the former miners in search for precious resources. Along with the Gym, Nogrod houses a lively bar within its cavernous depths. Most of the town’s shops and Pokecenter are topside for the convenience of passing travelers.
 ##### Coordinates: -660, 110, -710
 
 ### Unique Areas
@@ -9,10 +9,10 @@ A mountainous town dictated by a large series of underground caves. the cavernou
 
 ## Notable Features
  
-### Rock Gym
-Nogrod is home to the Rock type Gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 30. Challenger's Pokemon may be up to level 35. A player must also have the Quake Badge from Agni's gym to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will receive the Mine Badge, which is needed to challenge the Fighting Gym in Kuan-Ti.
+### Electric Gym
+Nogrod is home to the Electric type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 30. Challenger's Pokemon may be up to level 35. A player must also have the Quake Badge from Agni's gym to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will receive the blank Badge, which is needed to challenge the Fire Gym in Kuan-Ti.
 
-Rock Type Pokemon are weak against Fighting, Grass, Ground, Water, and Fighting attacks. Keep this in mind when building a team to take on the gym.
+Electric type Pokemon are only weak to Ground type Pokemon. Keep this in mind when building a team to take on the gym.
 
 ### NPCs 
 
