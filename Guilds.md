@@ -1,0 +1,3 @@
+Along with all the other features of Terra, players can choose to join guilds. Unlike player teams, guilds are adventure map-based locations run by NPCs. By joining one of these guilds, you can get certain perks based on the one you choose. They are still currently being enhanced, but you are able to join the guilds.
+
+There are three guilds to choose from: Oxus, Erudi, and Vulpe. In order to join these guilds, you must first complete the intro quests for each guild.
