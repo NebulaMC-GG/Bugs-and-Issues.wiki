@@ -12,7 +12,7 @@ A mountainous town dictated by a large series of underground caves. the cavernou
 ### Electric Gym
 Nogrod is home to the Electric type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 30. Challenger's Pokemon may be up to level 35. A player must also have the Quake Badge from Agni's gym to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will receive the blank Badge, which is needed to challenge the Fire Gym in Kuan-Ti.
 
-Electric type Pokemon are only weak to Ground type Pokemon. Keep this in mind when building a team to take on the gym.
+Electric type Pokemon are only weak to Ground attacks. Keep this in mind when building a team to take on the gym.
 
 ### NPCs 
 
