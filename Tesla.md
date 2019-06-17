@@ -8,10 +8,10 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 
 ## Notable Features
 
-### Psychic Gym
-Tesla is home to the psychic type gym, located in the observatory on the top floor. The gym's Pokemon will all be level 80. Challenger's Pokemon may be up to level 85. A player must also have the Fairy Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Psychic Badge, which is needed to challenge the Flying Gym in Highrift.
+### Posion/Flying Gym
+Tesla is home to the Poison/Flying type gym, located in the building with smoke coming out of it on the top floor. The gym's Pokemon will all be level 80. Challenger's Pokemon may be up to level 85. A player must also have the Fairy Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Psychic Badge, which is needed to challenge the Dragon/Steel Gym in Highrift.
 
-Psychic Pokemon are weak against dark, bug, and ghost attacks. Keep that in mind when building a team to take on the gym.
+Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pokemon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
 
 ## NPCs
 
