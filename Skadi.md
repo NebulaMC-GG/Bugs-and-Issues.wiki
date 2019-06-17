@@ -14,7 +14,7 @@ Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of
 Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
 ### Ice Rock
-Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glacion. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
+Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glaceon. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
 
 ### Enchantment Table
 Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
