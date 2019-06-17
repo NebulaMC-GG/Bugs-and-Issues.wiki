@@ -4,14 +4,14 @@ Then came the war of the three birds. Skadara took the brunt of this war as the 
 ##### Coordinates: 460, 72, -960
 
 ### Unique Areas
-The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest. They include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town
+The many features of Skadi’s barren, frozen landscape are expansive and not as boring as the plain white biome may suggest. They include a crystal clear lake surrounded by an icy seclusion, a windmill at the peak of town, a stone castle like structure representing the gym, and frozen, icy, twisting caves lurking beneath the town.
 
 ## Notable Features
 
 ### Ghost Gym
-Skadi is home to the combo ghost and normal type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Kuan-Ti's gym to challenge Skadi's gym.  Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Water Gym in Ione.
+Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Fairy/Dark Gym in Arvandor.
 
-Ghost Pokemon are weak against dark and ghost attacks. Normal Pokemon are weak against fighting attacks. Keep that in mind when building a team to take on the gym.
+Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
 ### Ice Rock
 Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glacion. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
