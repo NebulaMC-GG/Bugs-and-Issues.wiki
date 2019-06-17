@@ -1,5 +1,5 @@
 # Lore
-Home of the rich and prosperous, Ione houses the most costly design throughout Vanha. Made from the finest quartz, ivory, and stained glass, it seems more a work of art than a town. The town is governed by a council of family heads.
+Before the Night of the Torn Veil, Ione was the home of the rich and prosperous, having the most costly house designs throughout Vanha. Made from the finest quartz, ivory, and stained glass, it seems more a work of art than a town. However, after the destruction of their old town, they had to move to a new location and rebuild. The town is governed by a council of family heads.
 On the outside, Ione is perfection. However, that ‘perfection’ covers up a rotten core. The main families are always at war with one another. Making and breaking deals at the drop of a hat, doing anything they can to get over on their rivals. The true power of Ione is cloaked in shadows and drenched in blood.
 Fun fact: "Kuan-Ti is under the impression we have a rivalry between our towns. This is silly as we could crush those low born muck dwellers in mere seconds. That being said I hate those guys…" -Head of the Nikolaeyna family
 ##### Coordinates: 820, 70, -110
@@ -10,9 +10,9 @@ The breathtaking blue and white structures of Ione sit upon a deep blue ocean la
 ## Notable Features
 
 ### Water Gym
-Ione is home to the water type gym, located underneath the center of town. The gym's Pokemon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Relic Badge from Skadi's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Fairy Gym in Arvandor.
+Ione is home to the water type gym, located at the top edge of town. The gym's Pokemon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Normal Gym in Skadi.
 
-Water Pokemon are weak against grass and electric attacks. Keep that in mind when building a team to take on the gym.
+Water type Pokemon are weak against Grass and Electric attacks. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
 #### Move Tutor
