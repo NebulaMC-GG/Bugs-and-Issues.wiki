@@ -1,6 +1,6 @@
 # Lore
 The ‘City of the Future’ is here today! Grown on the back of scientists and the businessmen that exploit them, the city’s sprawling skyscrapers are a testament of what men can do when they don’t care about the people ‘below’ them. Filled with greed the city runs on a clock of deadlines and vile experiments.
-A new trend has hit the city, that for forecasting the future. It has taken such a hold of the city that the gym has moved from its former Electricity plant to the Observatory. Even the typing was changed, due to back alley deals and a few other underhanded methods, to Psychic.
+A new trend has hit the city, that for forecasting the future. It has taken such a hold of the city that the gym has moved from its former Electricity plant to a factory. Even the typing was changed. Due to back alley deals and a few other underhanded methods, but still rising above the crooks, it changed to Poison/Flying.
 ##### Coordinates: -20, 100, 485
 
 ### Unique Areas
