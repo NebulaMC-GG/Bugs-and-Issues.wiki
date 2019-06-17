@@ -1,6 +1,6 @@
 # Lore
 The ‘Last of the Kingdoms’ still sits upon its elevated perch, looking down on all others, at least that’s how most others see them. In truth, Highrifters are taught to ‘rise above’ petty arguments, see the brighter side of things, and generally have a more positive outlook on life. This of course, annoys most other citizens of Vanha.
-It has recently changed back to the flying type from dragon. Striding to rise above all others within Vanha is a way of life for those that reside here. Highrift has the most citizens per city that become warriors and fight to protect The Bastion.
+It has recently changed to the dragon/steel type for its gym. Striding to rise above all others within Vanha is a way of life for those that reside here. Highrift has the most citizens per city that become warriors and fight to protect The Bastion.
 ##### Coordinates: 145, 100, 1030
 
 ### Unique Areas
@@ -9,9 +9,9 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 ## Notable Features
 
 ### Dragon/Steel Gym
-Highrift is home to the dragon/steel type gym, located in the giant building in town. The gym's Pokemon will all be level 90. Challenger's Pokemon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
+Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokemon will all be level 90. Challenger's Pokemon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
 
-Dragon type Pokemon are weak against dragon, ice, and fairy attacks. Steel type Pokemon are weak against fighting, ground, and fire types. Keep that in mind when building a team to take on the gym.
+Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokemon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
 ### NPCs 
 
