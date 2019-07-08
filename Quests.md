@@ -172,7 +172,7 @@ The following quests do not start in any town.
 |Practice Makes Perfect|Cat Village|668 68 25|15|None|
 |Rough Kangaskhan|Helen|-389 127 28|5|None|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
-|the CATastrophe|Cat Village|692 69 50|25|None|
+|The CATastrophe|Cat Village|692 69 50|25|None|
 ***
 
 ### Legendary Quests
@@ -182,7 +182,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
 |_A Blank Mind_|Celebi|90|Has completed _Passion is Key_|
 |_A Pure Heart_|Shaymin|120|Has completed _Life and Destruction_ and Help at the Pokecenter|
-|_A Sparkling Mutation|Diancie|60|Has completed _Anniversary Surprise_|
+|_A Sparkling Mutation_|Diancie|60|Has completed _Anniversary Surprise_|
 |_As the Ground Quakes_|Groudon|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Has completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Has completed Cheery Trainer and Sand Must Flow|
