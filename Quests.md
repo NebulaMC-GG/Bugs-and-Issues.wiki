@@ -13,8 +13,13 @@ The following quests start in or around Nyr.
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
+|Under The Sea|Donald|-274 67 -307|0|Has completed The Pirate's Treasure|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
+|Help at the Pokecenter|Jess|-28 76 -271|0|None|
+|A Gathering on Ships|Argus|90 64 -263|0|None|
+|Riddle Me This|Gardevoir Statue|-151 73 -277|35|None|
+
 
 ***
 
