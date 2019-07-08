@@ -7,9 +7,6 @@ Good and evil, a battle fueled by strength of will. An adept hand in training, a
 ### Celebi
 A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
 
-### Entei
-Riddle needed.
-
 ### Giratina
 In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
 
@@ -34,17 +31,11 @@ Why do humans prevail when morals fail. What was the price, where peace meets ic
 ### Moltres
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
 
-### Raikou
-Where men do guard the safety of others, where creatures roam without their brothers. If tamed the first two, now the third is released. Travel there now and catch the Thunder Beast!
-
 ### Rayquaza
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
 
 ### Shaymin
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
-
-### Suicune
-Riddle needed.
 
 ### Xerneas & Yveltal
 Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.
