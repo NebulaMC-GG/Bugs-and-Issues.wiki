@@ -8,6 +8,7 @@
 * [**Guilds**](https://github.com/ObliqueNET/Terra/wiki/Guilds)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
+* [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
 
 ## Towns
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
