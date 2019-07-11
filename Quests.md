@@ -128,6 +128,7 @@ The following quests start in or around Tesla.
 |Static|Quincy|-7 122 435|30|None|
 |Magnets|Yzma|129 71 530|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
+|A Vigilante's Tale|OFficer Jenny|31 96 529|30|Has completed Teleportal|
 
 ***
 
