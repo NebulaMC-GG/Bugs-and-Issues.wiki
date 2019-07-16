@@ -107,6 +107,7 @@ The following quests start in or around Arvandor.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|A Noxious Request|Nurse Kimberly|906 78 662|30|None|
 |Baker's Dozen|Richard|834 72 486|30|None|
 |Bound By blood|Mads Mann|898 77 654|30|None|
 |Lost in The Woods|Mr Mire|869 77 658|30|None|
