@@ -191,6 +191,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |Enter the Dojo|Azelf|45|None|
 |_Fallen but Not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
+|_Human Nature_|Mew and Mewtwo|100|None|
 |_Imprisoned_|Hoopa|120|None|
 |_Life and Destruction_|Xerneus & Yveltal|100|Has completed _A Blank Mind_|
 |_Passion is Key_|Mespirit|60|None|
