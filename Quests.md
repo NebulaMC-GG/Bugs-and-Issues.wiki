@@ -8,19 +8,18 @@ The following quests start in or around Nyr.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-185 63 -258|0|None|
+|Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
+|Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
+|Riddle Me This|Gardevoir Statue|-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |Under The Sea|Donald|-274 67 -307|0|Has completed The Pirate's Treasure|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
-|Help at the Pokecenter|Jess|-28 76 -271|0|None|
-|A Gathering on Ships|Argus|90 64 -263|0|None|
-|Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
-|Riddle Me This|Gardevoir Statue|-151 73 -277|35|None|
-
 
 ***
 
@@ -29,14 +28,14 @@ The following quests start in or around Agni.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Breath of a Dragon|Marv|-643 46 -189|5|None|
 |Icy Delights|Paul|-597 39 -57|5|None|
+|Just Keep Smithing|Marek|-568 39 -107|5|None|
 |Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
 |The Jewel Thief||-578 46 -150|5|None|
 |The Mindless Traveler Ch1|Adam|-552 48 -48|5|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
-|Breath of a Dragon|Marv|-643 46 -189|5|None|
-|Just Keep Smithing|Marek|-568 39 -107|5|None|
 
 ***
 
@@ -52,9 +51,9 @@ The following quests start in or around Nogrod.
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry|-647 118 -710|10|None|
 |Punk Problems|Dennis|-687 77 -713|10|None|
+|The Electric Demon|Simon|-684 95 -727|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
-|The Electric Demon|Simon|-684 95 -727|10|None|
 
 ***
 
@@ -67,9 +66,9 @@ The following quests start in or around Kuan-Ti.
 |Gone with the Wind|Deedee Derman|-407 129 -1148|15|None|
 |Lost at Sea|Pelipper Statue|-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
+|Stardust Poachers|Samuel|-409 78 -1247|15|None|
 |The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
 |The Mindless Traveler Ch2|Guru|-475 66 -1257|15|Completed The Mindless Traveler Ch1|
-|Stardust Poachers|Samuel|-409 78 -1247|15|None|
 
 ***
 
@@ -80,9 +79,9 @@ The following quests start in or around Ione.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Chatot Chatter|Leora|168 97 -576|20|None|
 |Icy Reception|Reynard|156 77 -531|20|None|
+|Keen Eye|Chester|139 97 -625|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|20|Has completed The Mindless Traveler Ch2|
-|Keen Eye|Chester|139 97 -625|20|None|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|20|None|
 
 ***
@@ -97,9 +96,10 @@ The following quests start in or around Skadi.
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
+|That's Not My Doll|Annie|492 72 -1003|25|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|25|None|
-|That's Not My Doll|Annie|492 72 -1003|25|None|
+
 ***
 
 ### Arvandor
@@ -121,15 +121,14 @@ The following quests start in or around Tesla.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|A Vigilante's Tale|Officer Jenny|31 96 529|30|Has completed Teleportal|
+|Magnets|Yzma|129 71 530|30|None|
+|Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Static|Quincy|-7 122 435|30|None|
 |Teleportal|Dr. Graceland|-40 141 442|30|None|
 |The Electric Mouse|Worker James|-12 115 550|30|None|
 |The Sunbrite Conspiracy|Walter Redleaf|-8 102 469|30|None|
-|Static|Quincy|-7 122 435|30|None|
-|Magnets|Yzma|129 71 530|30|None|
-|Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
-|A Vigilante's Tale|OFficer Jenny|31 96 529|30|Has completed Teleportal|
 
 ***
 
@@ -184,7 +183,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
 |_A Blank Mind_|Celebi|90|Has completed _Passion is Key_|
 |_A Pure Heart_|Shaymin|120|Has completed _Life and Destruction_ and Help at the Pokecenter|
-|_A Sparkling Mutation_|Diancie|60|Has completed _Anniversary Surprise_|
+|_A Sparkling Mutation_|Diancie|60|Has completed Anniversary Surprise|
 |_As the Ground Quakes_|Groudon|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Has completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Has completed Cheery Trainer and Sand Must Flow|
@@ -200,4 +199,5 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Helix Foundation_|Deoxys|140|Has completed _Fallen But Not Forgotten_, and _The Sunbrite Conspiracy_|
 |_The Monarch's Labyrinth_|Articuno|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
+
 ***
