@@ -26,7 +26,8 @@ In the freezing north, something stirs below the seafloor. You’ve looked to th
 Riddle needed.
 
 ### Mew & Mewtwo
-Why do humans prevail when morals fail. What was the price, where peace meets ice.
+Peace at right, Frozen in the flow of time,
+Where they meet, Humanity will pay the price.
 
 ### Moltres
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
