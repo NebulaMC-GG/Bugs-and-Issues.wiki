@@ -25,12 +25,12 @@ Fairy type Pokemon are weak against Poison and Steel attacks. Dark type Pokemon 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 SB|
-|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 SB|
-|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 SB|
-|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 SB|
-|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 SB|
-|Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 SB|
+|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 MB|
+|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 MB|
+|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 MB|
+|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 MB|
+|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
+|Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
 
 ### Pokémon Spawning
 * Paras - 1 ATTACK EV
