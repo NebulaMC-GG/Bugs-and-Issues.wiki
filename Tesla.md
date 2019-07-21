@@ -21,12 +21,12 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Electroweb|Special|Electric|55|95%|The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stat.|2 SB|
-|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 SB|
-|Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 SB|
-|Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 SB|
-|Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 SB|
-|Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 SB|
+|Electroweb|Special|Electric|55|95%|The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stat.|2 MB|
+|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 MB|
+|Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 MB|
+|Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 MB|
+|Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 MB|
+|Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 MB|
 
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
