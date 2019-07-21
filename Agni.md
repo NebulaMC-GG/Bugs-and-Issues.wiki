@@ -32,13 +32,13 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 #### Moves
 | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
-|Blast Burn|Special|Fire|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 SB |
-|Drill Run|Physical|Ground|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 SB |
-|Earth Power|Special|Ground|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 SB |
-|Fire Pledge|Special|Fire|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 SB|
-|Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 SB|
-|Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 SB|
-|Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 SB|
+|Blast Burn|Special|Fire|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 MB |
+|Drill Run|Physical|Ground|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 MB |
+|Earth Power|Special|Ground|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 MB |
+|Fire Pledge|Special|Fire|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 MB|
+|Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
+|Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
+|Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
 
 ## Economy
 
