@@ -27,7 +27,7 @@ These will not be the only wild Pokemon you will see in Agni, but the following 
 ### NPCs 
 
 #### Move Tutor
-Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player soul badges as currency for his services.
+Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player mind badges as currency for his services.
 
 #### Moves
 | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
