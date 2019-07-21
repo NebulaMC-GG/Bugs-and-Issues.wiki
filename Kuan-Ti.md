@@ -29,11 +29,11 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Drain Punch|Physical|Fighting|75|100%|An energy-draining punch. The user's HP is restored by half the damage taken by the target.|3 SB|
-|Focus Punch|Physical|Fighting|150|100%|The user focuses its mind before launching a punch. This move fails if the user is hit before it is used.|1 SB|
-|Low Kick|Physical|Fighting|--|100%|A powerful low kick that makes the target fall over. The heavier the target, the greater the move's power.|2 SB|
-|Secret Sword|Special|Fighting|85|100%|The user cuts with its long horn. The odd power contained in the horn does physical damage to the target.|4 SB|
-|Superpower|Physical|Fighting|120|100%|The user attacks the target with great power. However, this also lowers the user's Attack and Defense stats.|4 SB|
+|Drain Punch|Physical|Fighting|75|100%|An energy-draining punch. The user's HP is restored by half the damage taken by the target.|3 MB|
+|Focus Punch|Physical|Fighting|150|100%|The user focuses its mind before launching a punch. This move fails if the user is hit before it is used.|1 MB|
+|Low Kick|Physical|Fighting|--|100%|A powerful low kick that makes the target fall over. The heavier the target, the greater the move's power.|2 MB|
+|Secret Sword|Special|Fighting|85|100%|The user cuts with its long horn. The odd power contained in the horn does physical damage to the target.|4 MB|
+|Superpower|Physical|Fighting|120|100%|The user attacks the target with great power. However, this also lowers the user's Attack and Defense stats.|4 MB|
 
 ***
 
