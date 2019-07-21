@@ -17,7 +17,7 @@ Electric type Pokemon are only weak to Ground attacks. Keep this in mind when bu
 ### NPCs 
 
 #### Move Tutor
-Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player soul badges as currency for his services.
+Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player mind badges as currency for his services.
 
 #### Moves Taught
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
