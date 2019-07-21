@@ -1,46 +1,51 @@
-### Articuno
+### Articuno (The Monarch's Labyrinth)
 Riddle needed.
 
-### Azelf
+### Azelf (Enter the Dojo)
 Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill. Does your spirit possess the balance and beauty of the lotus flower? The Master of Kuan-Ti shall test your willpower.
 
-### Celebi
+### Celebi (A Blank Mind)
 A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
 
-### Giratina
+### Deoxys
+The mysteries of the sky, the salt of the earth. Within the confines of the Helix the outsider lurks. Stop the doctors, the liars, they who style themselves as creators. Lest the people of Vanha finally meet their makers.
+
+### Diancie
+The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.
+
+### Giratina (The Betrayer's Oubliette)
 In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
 
-### Groudon
+### Groudon (As the Ground Quakes)
 Old towns fall, new towns arise. When the dragons awake, the grounds they quake.
 
-### Heatran
+### Heatran (Trials of a Magma Storm)
 On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.
 
-### Hoopa
+### Hoopa (Imprisoned)
 Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed, with the power to clench any mans greed.
 
-### Kyogre
+### Kyogre (As the Ocean Roars)
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 
-### Mespirit
+### Mespirit (Passion is Key)
 Riddle needed.
 
-### Mew & Mewtwo
+### Mew & Mewtwo (Human Nature)
 Peace at right, Frozen in the flow of time,
 Where they meet, Humanity will pay the price.
 
-### Moltres
+### Moltres (Avenging Flames)
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
 
-### Rayquaza
+### Rayquaza (Fallen but not Forgotten)
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
 
-### Shaymin
+### Shaymin (A Pure Heart)
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 
-### Xerneas & Yveltal
+### Xerneas & Yveltal (Life and Destruction)
 Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.
 
-### Zapdos
+### Zapdos (The Arbiter's Downfall)
 Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.
-
