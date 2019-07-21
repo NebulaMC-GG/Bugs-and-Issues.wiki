@@ -51,48 +51,39 @@ Alias: /r
 Replies to your most recent message.
 
 ## **Grief Prevention**
-* /abandonclaim
+* /unclaim
 
-Abandons the claim you are standing in, if owned by you. The claim blocks it contains will be returned to you.
-* /abandonallclaims
+Abandons the claim chunk you are standing in, if owned by you. The chunk claim will be returned to your total.
+* /claim
 
-Abandons all claims you currently own. All claim blocks are returned to you, however, the changes you have made to the land will stay, you will just not own them.
-* /basicclaims
-
-Allows you to start the process to claim land by right clicking the corners with a golden shovel then doing /claim.
-* /claimgreeting
-
-Sets a greeting players will receive when venturing into your claim.
-* /claimfarewell
-
-Sets a farewell message players will see when leaving your claim.
-* /claimsubdivide
-
-Subdivides your claim.
-* /claimname
-
-Names your claim.
-* /accesstrust
-
-Grants a player access to your claim and use of your bed.
-* /permissiontrust \<username\>
-
-Trusts a player to be able to manage the permissions of others, but not higher than their own level of trust, on your claim.
-* /containertrust
-
-Grants a player access to your claim containers, crops, animals, bed, buttons, and levers.
+Claims the chunk you are currently standing in. You can press F3 + G to outline chunk borders.
 * /trust \<username\>
 
-Allows a player to be able to build on your claim and access the items placed there. 
+Trusts a player to be able to build and interact within that claim.
 * /trustlist
 
 Shows who you have trusted.
 * /untrust \<username\>
 
 Disallows a player to be able to build on your claim or access the items placed there.
-* /untrustall
+* /outpost create \<name\>
 
-Disallows all players to your claim permissions.
+Creates an outpost away from your claim.
+* /outpost rename \<name\>
+
+Rename's the current outpost you are standing in
+* /outpost sethome
+
+Set the warp location when teleporting to the outpost you are standing in.
+* /outpost list
+
+Brings up a list of all your outposts. You can also click on the outpost name in the book to be teleported there.
+* /outpost delete \<name\>
+
+Deletes your outpost with that name.
+* /outpost home \<name\>
+
+Teleport to the outpost with that name.
 
 ## **Features**
 * /wondertrade \<slot\> 
