@@ -62,10 +62,10 @@ Claims the chunk you are currently standing in. You can press F3 + G to outline 
 Trusts a player to be able to build and interact within that claim.
 * /trustlist
 
-Shows who you have trusted.
+Shows who you have trusted in the claim you are standing in.
 * /untrust \<username\>
 
-Disallows a player to be able to build on your claim or access the items placed there.
+Removes a player's trust permissions in the claim you are standing in.
 * /outpost create \<name\>
 
 Creates an outpost away from your claim.
