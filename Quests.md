@@ -11,6 +11,7 @@ The following quests start in or around Nyr.
 |A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-185 63 -258|0|None|
+|Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|None|
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
@@ -53,6 +54,8 @@ The following quests start in or around Nogrod.
 |Punk Problems|Dennis|-687 77 -713|10|None|
 |The Electric Demon|Simon|-684 95 -727|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
+|To Do Good|Xuman|-599 121 -775|40|Has completed A Vigilante's Tale|
+|Vengeance at it's Finest|Xuman|-599 121 -775|50|Has completed To Do Good|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
 
 ***
@@ -174,6 +177,7 @@ The following quests do not start in any town.
 |Rough Kangaskhan|Helen|-389 127 28|5|None|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe|Cat Village|692 69 50|25|None|
+|The Fool and the Nuzleaf|Cruiser|-1309, 79, -287|50|Has completed Pick your Potion, has completed Riddle me This|
 ***
 
 ### Legendary Quests
