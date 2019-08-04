@@ -7,10 +7,14 @@ Good and evil, a battle fueled by strength of will. An adept hand in training, a
 ### Celebi (A Blank Mind)
 A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
 
-### Deoxys
+### Cobalion (For the Greater Good)
+A man past his prime, fixing the injustice of this world.
+A man past his time, transfixed on righting the wrongs.
+
+### Deoxys (The Helix Foundation)
 The mysteries of the sky, the salt of the earth. Within the confines of the Helix the outsider lurks. Stop the doctors, the liars, they who style themselves as creators. Lest the people of Vanha finally meet their makers.
 
-### Diancie
+### Diancie (A Sparkling Mutation)
 The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.
 
 ### Giratina (The Betrayer's Oubliette)
