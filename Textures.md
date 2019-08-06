@@ -508,7 +508,7 @@
 * [Starmie-Voh](https://i.imgur.com/uWGCfhj.png)
 
 ## Stufful
-* [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png
+* [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png)
 
 ## Swampert
 * [Swampert-Voh](https://i.imgur.com/rb7G44s.png)
