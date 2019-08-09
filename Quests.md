@@ -125,7 +125,7 @@ The following quests start in or around Tesla.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Vigilante's Tale|Officer Jenny|31 96 529|30|Has completed Teleportal|
-|Magnets|Yzma|129 71 530|35|None|
+|Magnets|Yzma|-129 71 530|35|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Static|Quincy|-7 122 435|30|None|
