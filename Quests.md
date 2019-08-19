@@ -176,6 +176,7 @@ The following quests do not start in any town.
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect|Cat Village|668 68 25|15|None|
 |Rough Kangaskhan|Helen|-389 127 28|5|None|
+|Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe|Cat Village|692 69 50|25|None|
 |The Fool and the Nuzleaf|Cruiser|-1309, 79, -287|50|Has completed Pick your Potion, has completed Riddle me This|
@@ -205,5 +206,5 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Helix Foundation_|Deoxys|140|Has completed _Fallen But Not Forgotten_, and _The Sunbrite Conspiracy_|
 |_The Monarch's Labyrinth_|Articuno|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
-
+|_Withering Knowledge_|Uxie|150|Has completed _For the Greater Good_|
 ***
