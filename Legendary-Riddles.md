@@ -48,6 +48,9 @@ In ruins of long past lays the monster of wars long cast. Follow the footprints 
 ### Shaymin (A Pure Heart)
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 
+### Uxie (Withering Knowledge)
+A blessing or a curse, Choose a side. For the greater good, You will decide.
+
 ### Xerneas & Yveltal (Life and Destruction)
 Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.
 
