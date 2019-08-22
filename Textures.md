@@ -27,7 +27,7 @@
 
 ## Azumarill
 * [Azumarill-Voh](https://i.imgur.com/Zop3kYS.png)
-* [Azumarill-Mcconnel](https://i.imgur.com/LDzJlpF.png)
+* [Azumarill-Mcconnell](https://i.imgur.com/LDzJlpF.png)
 
 ## Basculin
 * [Basculin-Blue-Voh](https://i.imgur.com/lhRHAKu.png)
@@ -151,7 +151,7 @@
 
 ## Electivire
 * [Electivire-Voh](https://i.imgur.com/NJFb8Nv.png)
-* [Electivire-Mcconnel](https://i.imgur.com/0PfI9tm.png)
+* [Electivire-Mcconnell](https://i.imgur.com/0PfI9tm.png)
 
 ## Entei
 * [Entei-Voh](https://i.imgur.com/CQNHaE8.png)
