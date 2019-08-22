@@ -48,6 +48,7 @@ The following quests start in or around Nogrod.
 |Anniversary Surprise||-664 107 -691|10|None|
 |As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, has completed Iron Maiden|
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
+|Bugs in the System|Sparky|-785 61 -681|5|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry|-647 118 -710|10|None|
@@ -127,6 +128,7 @@ The following quests start in or around Tesla.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Vigilante's Tale|Officer Jenny|31 96 529|30|Has completed Teleportal|
 |Magnets|Yzma|-129 71 530|35|None|
+|Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
 |Static|Quincy|-7 122 435|30|None|
@@ -172,6 +174,7 @@ The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect|Cat Village|668 68 25|15|None|
