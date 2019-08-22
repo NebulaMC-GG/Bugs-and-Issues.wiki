@@ -25,10 +25,15 @@
 
 ## Azumarill
 * [Azumarill-Voh](https://i.imgur.com/Zop3kYS.png)
+* [Azumarill-Mcconnel](https://i.imgur.com/LDzJlpF.png)
 
 ## Basculin
 * [Basculin-Blue-Voh](https://i.imgur.com/lhRHAKu.png)
 * [Basculin-Red-Voh](https://i.imgur.com/szAbES0.png)
+
+## Beedrill
+* [Beedrill-Denraiden](https://i.imgur.com/gB4cQrv.png)
+* [Basculin-Mega-Denraiden](https://i.imgur.com/B4Qvkqw.png)
 
 ## Bewear
 * [Bewear-Shap](https://i.imgur.com/UpAhOvx.png)
@@ -87,6 +92,7 @@
 ## Crawdaunt
 * [Crawdaunt-Voh](https://i.imgur.com/6nBdeOo.png)
 * [Crawdaunt-Shap](https://i.imgur.com/Dmm0hKd.png)
+* [Crawdaunt-Blitz](https://i.imgur.com/CQvSRVe.png)
 
 ## Cresselia
 * [Cresselia-Voh](https://i.imgur.com/l91WXCR.png)
@@ -115,6 +121,7 @@
 * [Diancie-Blitz](https://i.imgur.com/0Nc18dP.png)
 * [Diancie-Mega-Blitz](https://i.imgur.com/nwrd5TE.png)
 * [Diancie-Denraiden](https://i.imgur.com/SwrzUxK.png)
+* [Diancie-Mega-Denraiden](https://i.imgur.com/bBagS9q.png)
 
 ## Doublade
 * [Doublade-Blitz](https://i.imgur.com/zdoLKUP.png)
@@ -142,6 +149,7 @@
 
 ## Electivire
 * [Electivire-Voh](https://i.imgur.com/NJFb8Nv.png)
+* [Electivire-Mcconnel](https://i.imgur.com/0PfI9tm.png)
 
 ## Entei
 * [Entei-Voh](https://i.imgur.com/CQNHaE8.png)
@@ -153,12 +161,16 @@
 ## Espeon
 * [Espeon-Star](https://i.imgur.com/DFaARp7.png)
 * [Espeon-Voh](https://i.imgur.com/ieVn3ud.png)
+* [Espeon-Skilv](https://i.imgur.com/BDhNZxF.png)
 
 ## Excadrill
 * [Excadrill-Voh](https://i.imgur.com/MjAVeh9.png)
 
 ## Feraligatr
 * [Feraligatr-Voh](https://i.imgur.com/hvxXCo5.png)
+
+## Flygon
+* [Flygon-Blitz](https://i.imgur.com/8883Jmh.png)
 
 ## Foongus
 * [Foongus-Star](https://i.imgur.com/F2snztO.png)
@@ -184,6 +196,7 @@
 
 ## Gardevoir
 * [Gardevoir-Shap](https://i.imgur.com/8OFoqfQ.png)
+* [Gardevoir-Lone](https://i.imgur.com/0m2KWiK.png)
 * [Gardevoir-Dshan](https://i.imgur.com/BIx6VMl.png)
 * [Gardevoir-Mega-Dshan](https://i.imgur.com/6qsTmKw.png)
 
@@ -274,6 +287,9 @@
 ## Kingler
 * [Kingler-Voh](https://i.imgur.com/J5I0GCr.png)
 
+## Kirlia
+* [Kirlia-Lone](https://i.imgur.com/fg6vjD1.png)
+
 ## Klefki
 * [Klefki-Shap](https://i.imgur.com/TGiyY0W.png)
 
@@ -331,6 +347,9 @@
 ## Mamoswine
 * [Mamoswine-Voh](https://i.imgur.com/qYeKGqx.png)
 
+## Manaphy
+* [Manaphy-Primal](https://i.imgur.com/unLydnH.png)
+
 ## Mantine
 * [Mantine-Voh](https://i.imgur.com/9Z3CFQt.png)
 
@@ -343,6 +362,9 @@
 ## Metagross
 * [Metagross-Voh](https://i.imgur.com/jDcJzi9.png)
 * [Metagross-Mega-Voh](https://i.imgur.com/jctSB84.png)
+
+## Mew
+* [Mew-Primal](https://i.imgur.com/OnrScAY.png)
 
 ## Mewtwo
 * [Mewtwo-Mega-X-Shap](https://i.imgur.com/PaIrZl4.png)
@@ -425,6 +447,9 @@
 ## Raichu
 * [Raichu-Alolan-Shap](https://i.imgur.com/ngu3AHJ.png)
 
+## Ralts
+* [Ralts-Lone](https://i.imgur.com/wWtlrF3.png)
+
 ## Rapidash
 * [Rapidash-Voh](https://i.imgur.com/D7hM48t.png)
 
@@ -436,6 +461,9 @@
 
 ## Registeel
 * [Registeel-Voh](https://i.imgur.com/Y75ZEQw.png)
+
+## Reshiram
+* [Reshiram-Denraiden](https://i.imgur.com/tEWudq6.png)
 
 ## Ribombee
 * [Ribombee-Shap](https://i.imgur.com/K1gijD3.png)
@@ -480,6 +508,9 @@
 
 ## Shiinotic
 * [Shiinotic-Voh](https://i.imgur.com/ORkJYBb.png)
+
+## Shuppet
+* [Shuppet-Mcconnell](https://i.imgur.com/wCzx0UY.png)
 
 ## Sigilyph
 * [Sigilyph-Voh](https://i.imgur.com/z7Fw3eF.png)
@@ -571,6 +602,7 @@
 
 ## Umbreon
 * [Umbreon-Shap](https://i.imgur.com/JLgL2hL.png)
+* [Umbreon-Skilv](https://i.imgur.com/RrHgUbY.png)
 
 ## Ursaring
 * [Ursaring-Voh](https://i.imgur.com/hFQ3Rjr.png)
