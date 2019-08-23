@@ -35,7 +35,7 @@
 
 ## Beedrill
 * [Beedrill-Denraiden](https://i.imgur.com/gB4cQrv.png)
-* [Basculin-Mega-Denraiden](https://i.imgur.com/B4Qvkqw.png)
+* [Beedrill-Mega-Denraiden](https://i.imgur.com/B4Qvkqw.png)
 
 ## Bewear
 * [Bewear-Shap](https://i.imgur.com/UpAhOvx.png)
