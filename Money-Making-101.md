@@ -254,7 +254,7 @@ You'll notice that there's... quite a lot of Poke Loot on the server as well! Pl
 * Twisted Spoon - 100
 * Upgrade - 250
 * Water Memory - 250
-* Water Stone - 250
+* Water Stone - 50
 * Wave Incense - 100
 * Weakness Policy - 100
 * Whipped Dream - 250
