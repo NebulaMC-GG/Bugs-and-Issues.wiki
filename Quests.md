@@ -86,6 +86,7 @@ The following quests start in or around Ione.
 |Keen Eye|Chester|139 97 -625|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|20|Has completed The Mindless Traveler Ch2|
+|Toxic Crooks|Agostino|172 88 -560|20|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|20|None|
 
 ***
@@ -127,6 +128,7 @@ The following quests start in or around Tesla.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Vigilante's Tale|Officer Jenny|31 96 529|30|Has completed Teleportal|
+|A Gold Experience|Jolyn|-73 105 462|30|None|
 |Magnets|Yzma|-129 71 530|35|None|
 |Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
