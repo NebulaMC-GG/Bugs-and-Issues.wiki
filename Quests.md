@@ -97,7 +97,7 @@ The following quests start in or around Skadi.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Avalanche|Ursaring Grylls|513 84 -1035|25|Has completed Rough Kangaskhan|
-|Cold Company|Soon(tm)||25|None|
+|Cold Company|Harry|164 67 -843|25|None|
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
