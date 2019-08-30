@@ -18,7 +18,7 @@ The following quests start in or around Nyr.
 |Riddle Me This|Gardevoir Statue|-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
-|Under The Sea|Donald|-274 67 -307|0|Has completed The Pirate's Treasure|
+|Under The Sea|Donald|-274 67 -307|0|Completed The Pirate's Treasure|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
 
@@ -46,9 +46,8 @@ The following quests start in or around Nogrod.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Anniversary Surprise||-664 107 -691|10|None|
-|As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, has completed Iron Maiden|
+|As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, Completed Iron Maiden|
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
-|Bugs in the System|Sparky|-785 61 -681|5|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dimtry|-647 118 -710|10|None|
@@ -56,8 +55,8 @@ The following quests start in or around Nogrod.
 |The Electric Demon|Simon|-684 95 -727|10|None|
 |The Fountain of Youth|Leia|-673 84 -741|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
-|To Do Good|Xuman|-599 121 -775|40|Has completed A Vigilante's Tale|
-|Vengeance at it's Finest|Xuman|-599 121 -775|50|Has completed To Do Good|
+|To Do Good|Xuman|-599 121 -775|40|Completed A Vigilante's Tale|
+|Vengeance at it's Finest|Xuman|-599 121 -775|50|Completed To Do Good|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
 
 ***
@@ -86,8 +85,8 @@ The following quests start in or around Ione.
 |Icy Reception|Reynard|156 77 -531|20|None|
 |Keen Eye|Chester|139 97 -625|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
-|The Mindless Traveler Ch3|Zoey|132 80 -647|20|Has completed The Mindless Traveler Ch2|
-|Toxic Crooks|Agostino|172 88 -560|20|
+|The Mindless Traveler Ch3|Zoey|132 80 -647|20|Completed The Mindless Traveler Ch2|
+|Toxic Crooks|Agostino|172 88 -560|20|Level 20 Fishing, Completed The Pirate's Treasure|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|20|None|
 
 ***
@@ -97,14 +96,14 @@ The following quests start in or around Skadi.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|25|Has completed Rough Kangaskhan|
+|Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rough Kangaskhan|
 |Cold Company|Harry|164 67 -843|25|None|
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
 |That's Not My Doll|Annie|492 72 -1003|25|None|
 |The Forgotten Witch|None|406 73 -927|25|None|
-|Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Has completed Where the Grass is Greener Ch1|
+|Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|25|None|
 
 ***
@@ -119,7 +118,7 @@ The following quests start in or around Arvandor.
 |Bound By blood|Mads Mann|898 77 654|30|None|
 |Lost in The Woods|Mr Mire|869 77 658|30|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
-|The Mindless Traveler Ch3|Inspector Kenny|818 95 595|30|Has completed The Mindless Traveler Ch. 2|
+|The Mindless Traveler Ch3|Inspector Kenny|818 95 595|30|Completed The Mindless Traveler Ch. 2|
 
 ***
 
@@ -128,7 +127,7 @@ The following quests start in or around Tesla.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|A Vigilante's Tale|Officer Jenny|31 96 529|30|Has completed Teleportal|
+|A Vigilante's Tale|Officer Jenny|31 96 529|30|Completed Teleportal|
 |A Gold Experience|Jolyn|-73 105 462|30|None|
 |Magnets|Yzma|-129 71 530|35|None|
 |Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
@@ -149,7 +148,7 @@ The following quests start in or around Highrift.
 |Floral Attraction|Lillian|203 78 1116|30|None|
 |Shattered Dreams|Andrea|168 95 930|30|None|
 |The Mailman|Mailman Italo|Starts in Nyr|30|None|
-|Where the Grass is Greener Ch3|Wilda|150 91 961|30|Has completed Where the Grass is Greener Ch2|
+|Where the Grass is Greener Ch3|Wilda|150 91 961|30|Completed Where the Grass is Greener Ch2|
 
 ***
 
@@ -185,7 +184,7 @@ The following quests do not start in any town.
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe|Cat Village|692 69 50|25|None|
-|The Fool and the Nuzleaf|Cruiser|-1309, 79, -287|50|Has completed Pick your Potion, has completed Riddle me This|
+|The Fool and the Nuzleaf|Cruiser|-1309, 79, -287|50|Completed Pick your Potion, Completed Riddle Me This|
 ***
 
 ### Legendary Quests
@@ -193,24 +192,24 @@ Here is a list of the legendary quests available on the server. Locations are in
 
 | **Quest**                   | **Legendary Pokemon** | **Required Quest Points**  | **Requirements**                    |
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
-|_A Blank Mind_|Celebi|90|Has completed _Passion is Key_|
-|_A Pure Heart_|Shaymin|120|Has completed _Life and Destruction_ and Help at the Pokecenter|
-|_A Sparkling Mutation_|Diancie|60|Has completed Anniversary Surprise|
-|_As the Ground Quakes_|Groudon|120|Has completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
-|_As the Ocean Roars_|Kyogre|140|Has completed _As the Ground Quakes_|
-|_Avenging Flames_|Moltres|30|Has completed Cheery Trainer and Sand Must Flow|
+|_A Blank Mind_|Celebi|90|Completed _Passion is Key_|
+|_A Pure Heart_|Shaymin|120|Completed _Life and Destruction_ and Help at the Pokecenter|
+|_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
+|_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
+|_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
+|_Avenging Flames_|Moltres|30|Completed Cheery Trainer and Sand Must Flow|
 |Enter the Dojo|Azelf|45|None|
 |_Fallen but Not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
-|_For the Greater Good_|Cobalion|150|Has completed Vengeance at its Finest|
+|_For the Greater Good_|Cobalion|150|Completed Vengeance at its Finest|
 |_Human Nature_|Mew and Mewtwo|100|None|
 |_Imprisoned_|Hoopa|120|None|
-|_Life and Destruction_|Xerneus & Yveltal|100|Has completed _A Blank Mind_|
+|_Life and Destruction_|Xerneus & Yveltal|100|Completed _A Blank Mind_|
 |_Passion is Key_|Mespirit|60|None|
-|_The Arbiter's Downfall_|Zapdos|80|Has completed _The Monarch's Labyrinth_|
-|_The Betrayer's Oubliette_|Giratina|140|Has completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
-|_The Helix Foundation_|Deoxys|140|Has completed _Fallen But Not Forgotten_, and _The Sunbrite Conspiracy_|
-|_The Monarch's Labyrinth_|Articuno|45|Has completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
+|_The Arbiter's Downfall_|Zapdos|80|Completed _The Monarch's Labyrinth_|
+|_The Betrayer's Oubliette_|Giratina|140|Completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
+|_The Helix Foundation_|Deoxys|140|Completed _Fallen But Not Forgotten_, and _The Sunbrite Conspiracy_|
+|_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
-|_Withering Knowledge_|Uxie|150|Has completed _For the Greater Good_|
+|_Withering Knowledge_|Uxie|150|Completed _For the Greater Good_|
 ***
