@@ -54,6 +54,7 @@ The following quests start in or around Nogrod.
 |New in Town|Dimtry|-647 118 -710|10|None|
 |Punk Problems|Dennis|-687 77 -713|10|None|
 |The Electric Demon|Simon|-684 95 -727|10|None|
+|The Fountain of Youth|Leia|-673 84 -741|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
 |To Do Good|Xuman|-599 121 -775|40|Has completed A Vigilante's Tale|
 |Vengeance at it's Finest|Xuman|-599 121 -775|50|Has completed To Do Good|
