@@ -86,7 +86,7 @@ The following quests start in or around Ione.
 |Keen Eye|Chester|139 97 -625|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|20|Completed The Mindless Traveler Ch2|
-|Toxic Crooks|Agostino|172 88 -560|20|Level 20 Fishing, Completed The Pirate's Treasure|
+|Toxic Crooks|Agostino|172 88 -560|20|Completed The Pirate's Treasure|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|20|None|
 
 ***
