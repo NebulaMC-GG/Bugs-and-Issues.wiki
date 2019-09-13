@@ -68,7 +68,7 @@ The following quests start in or around Kuan-Ti.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Cherry Blossoms|Usagi|-386 82 -1226|15|None|
 |Gone with the Wind|Deedee Derman|-407 129 -1148|15|None|
-|Lost at Sea|Pelipper Statue|-353 62 -1250|15|None|
+|Lost at Sea||-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
 |Stardust Poachers|Samuel|-409 78 -1247|15|None|
 |The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
@@ -171,7 +171,7 @@ The following quests start in or around Ner-Gal.
 
 ***
 
-### Dissociated
+### No Town Quests
 The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
@@ -179,12 +179,12 @@ The following quests do not start in any town.
 |Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
-|Practice Makes Perfect|Cat Village|668 68 25|15|None|
+|Practice Makes Perfect||668 68 25|15|None|
 |Rough Kangaskhan|Helen|-389 127 28|5|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
-|The CATastrophe|Cat Village|692 69 50|25|None|
-|The Fool and the Nuzleaf|Cruiser|-1309, 79, -287|50|Completed Pick your Potion, Completed Riddle Me This|
+|The CATastrophe||692 69 50|25|None|
+|The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion, Completed Riddle Me This|
 ***
 
 ### Legendary Quests
