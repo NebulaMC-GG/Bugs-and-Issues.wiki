@@ -32,10 +32,10 @@ The following quests start in or around Agni.
 |Breath of a Dragon|Marv|-643 46 -189|5|None|
 |Icy Delights|Paul|-597 39 -57|5|None|
 |Just Keep Smithing|Marek|-568 39 -107|5|None|
-|Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Cheery Trainer|Grace|-570 43 -162|5|None|
 |The Jewel Thief||-578 46 -150|5|None|
 |The Mindless Traveler Ch1|Adam|-552 48 -48|5|None|
+|The Sand Must Flow|Storekeeper Justin|-561 42 -125|5|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
 
 ***
