@@ -199,7 +199,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
 |Enter the Dojo|Azelf|45|None|
-|_Fallen but Not Forgotten_|Rayquaza|100|None|
+|_Fallen but not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
 |_For the Greater Good_|Cobalion|150|Completed Vengeance at its Finest|
 |_Human Nature_|Mew and Mewtwo|100|None|
@@ -208,7 +208,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_Passion is Key_|Mespirit|60|None|
 |_The Arbiter's Downfall_|Zapdos|80|Completed _The Monarch's Labyrinth_|
 |_The Betrayer's Oubliette_|Giratina|140|Completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
-|_The Helix Foundation_|Deoxys|140|Completed _Fallen But Not Forgotten_, and _The Sunbrite Conspiracy_|
+|_The Helix Foundation_|Deoxys|140|Completed _Fallen but not Forgotten_, and _The Sunbrite Conspiracy_|
 |_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
 |_Withering Knowledge_|Uxie|150|Completed _For the Greater Good_|
