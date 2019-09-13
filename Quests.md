@@ -127,8 +127,9 @@ The following quests start in or around Tesla.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|A Vigilante's Tale|Officer Jenny|31 96 529|30|Completed Teleportal|
+|A Little Touch of Color|Alfred|47 122 503|30|None|
 |A Gold Experience|Jolyn|-73 105 462|30|None|
+|A Vigilante's Tale|Officer Jenny|31 96 529|30|Completed Teleportal|
 |Magnets|Yzma|-129 71 530|35|None|
 |Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
