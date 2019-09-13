@@ -56,7 +56,7 @@ The following quests start in or around Nogrod.
 |The Fountain of Youth|Leia|-673 84 -741|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
 |To Do Good|Xuman|-599 121 -775|40|Completed A Vigilante's Tale|
-|Vengeance at it's Finest|Xuman|-599 121 -775|50|Completed To Do Good|
+|Vengeance at its Finest|Xuman|-599 121 -775|50|Completed To Do Good|
 |Where the Grass is Greener Ch1|Ulbrek|-688 76 -721|10|None|
 
 ***
