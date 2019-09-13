@@ -147,7 +147,6 @@ The following quests start in or around Highrift.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Floral Attraction|Lillian|203 78 1116|30|None|
 |Shattered Dreams|Andrea|168 95 930|30|None|
-|The Mailman|Mailman Italo|Starts in Nyr|30|None|
 |Where the Grass is Greener Ch3|Wilda|150 91 961|30|Completed Where the Grass is Greener Ch2|
 
 ***
