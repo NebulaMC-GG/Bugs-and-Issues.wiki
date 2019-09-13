@@ -171,11 +171,12 @@ The following quests start in or around Ner-Gal.
 
 ***
 
-### No Town Quests
+### Outskirt Quests
 The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Beneath the Sands|Worker Jones|-886 75 -450|5|None|
 |Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
@@ -197,7 +198,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
-|_Avenging Flames_|Moltres|30|Completed Cheery Trainer and Sand Must Flow|
+|_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
 |Enter the Dojo|Azelf|45|None|
 |_Fallen but Not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
