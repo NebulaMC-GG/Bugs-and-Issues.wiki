@@ -50,7 +50,7 @@ The following quests start in or around Nogrod.
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
-|New in Town|Dimtry|-647 118 -710|10|None|
+|New in Town|Dmitry|-647 118 -710|10|None|
 |Punk Problems|Dennis|-687 77 -713|10|None|
 |The Electric Demon|Simon|-684 95 -727|10|None|
 |The Fountain of Youth|Leia|-673 84 -741|10|None|
@@ -102,7 +102,7 @@ The following quests start in or around Skadi.
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|25|None|
 |That's Not My Doll|Annie|492 72 -1003|25|None|
-|The Forgotten Witch|None|406 73 -927|25|None|
+|The Forgotten Witch||406 73 -927|25|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|25|Completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|25|None|
 
