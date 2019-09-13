@@ -119,6 +119,7 @@ The following quests start in or around Arvandor.
 |Lost in the Woods|Mr Mire|869 77 658|30|None|
 |Much Needed Supplies|Melfie|851 80 566|30|None|
 |The Mindless Traveler Ch3|Inspector Kenny|818 95 595|30|Completed The Mindless Traveler Ch. 2|
+|Wildfire|Aster|983 71 502|30|None|
 
 ***
 
