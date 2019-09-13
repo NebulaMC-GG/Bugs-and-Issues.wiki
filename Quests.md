@@ -15,7 +15,7 @@ The following quests start in or around Nyr.
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
-|Riddle Me This|Gardevoir Statue|-151 73 -277|35|None|
+|Riddle Me This||-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |Under The Sea|Donald|-274 67 -307|0|Completed The Pirate's Treasure|
