@@ -1,0 +1,51 @@
+Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play. The gyms have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
+
+**RULES**
+1. Players may refight a gym once every 24 hours, excluding Ground normal which has a 12 hour cooldown between fights.
+2. Borrowed Pokemon will result in an instant disqualification. 
+3. Players must show the normal badge to challenge advanced.
+4. Selling of gym badges is forbidden.
+5. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon.
+6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
+7. Mega Evolution is banned in the normal gyms.
+8. Using the bag option is banned.
+9. Legendary Pokemon and Ultra Beasts are banned in all gym fights.
+10. Z-Moves are only allowed in advanced. Attacking Z-moves only. Kommonium Z is banned. 
+11. Causing an infinite battle is banned.
+12. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
+
+**CLAUSES AND BANNED MOVES/ABILITIES**
+
+NORMAL
+1. Belly Drum
+
+NORMAL & ADVANCED
+1. OHKO Moves
+2. Double Team/Minimize
+3. F.E.A.R. of any form
+4. Species Clause (Players can't have 2 or more of the same Pokemon. **Example:** A player can have a Slowbro & Slowking but can't have 2 Rotoms, regardless of form.)
+
+**BANNED POKEMON**
+1. Aegislash
+2. Gengar-Mega
+3. Blaziken (includes mega)
+4. Kangaskhan-Mega
+5. Lucario-Mega
+6. Metagross-Mega
+7. Salamence-Mega
+8. Medicham-Mega
+9. Mawile-Mega
+
+**COMPETITIVE TIPS**
+
+You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
+1. HP - Marill (Ione: 143, 97, -558)
+2. Attack - Arbok (Agni: -608, 38, -152)
+3. Defence - Sandslash (Agni: -641, 38, -126)
+4. Special Attack - Sunflora (Arvandor: 875, 70, 657)
+5. Special Defence - Hitmontop (Nogrod: -674, 107, -689)
+6. Speed - Basculin - (-620, 36, -50)
+
+[Smogon](https://www.smogon.com/dex/sm/pokemon/) is an amazing site to learn about competitive play. You can use it to search up sets and EV spreads for any Pokemon in the game.
+[Pokemon Showdown](https://play.pokemonshowdown.com/) is a battling simulator where you can practice battling. You can utilize it to hone your battling skills.
+
