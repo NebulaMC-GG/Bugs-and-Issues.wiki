@@ -32,9 +32,9 @@
 * [Gym Rules](https://github.com/ObliqueNET/Terra/wiki/Terra-Gym-Rules)
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Electric - Challenger's max level: 35
-- Kuan-Ti: Fire - Challenger's max level: 45
+- Kuan-Ti: Dark - Challenger's max level: 45
 - Ione: Water - Challenger's max level: 55
 - Skadi: Ghost/Normal - Challenger's max level: 65
-- Arvandor: Dark/Fairy - Challenger's max level: 75
+- Arvandor: Bug/Rock - Challenger's max level: 75
 - Tesla: Poison/Flying - Challenger's max level: 85
 - Highrift: Dragon/Steel - Challenger's max level: 95
