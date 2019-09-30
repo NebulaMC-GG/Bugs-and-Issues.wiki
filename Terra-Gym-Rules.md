@@ -23,7 +23,8 @@ NORMAL & ADVANCED
 1. OHKO Moves
 2. Double Team/Minimize
 3. F.E.A.R. of any form
-4. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
+4. Baton Pass
+5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 **BANNED POKEMON**
 1. Aegislash
 2. Gengar-Mega
