@@ -44,6 +44,7 @@ You should EV train all your Pokemon. EV training can be summed up as defeating 
 4. Special Attack - Sunflora (Arvandor: 875, 70, 657)
 5. Special Defence - Hitmontop (Nogrod: -674, 107, -689)
 6. Speed - Basculin - (-620, 36, -50)
+
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
 
 [Smogon](https://www.smogon.com/dex/sm/pokemon/) is an amazing site to learn about competitive play. You can use it to search up sets and EV spreads for any Pokemon in the game.
