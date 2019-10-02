@@ -177,6 +177,7 @@ The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Oxus Guild, Completed Rough Kangaskhan and The Jewel Thief|
 |Beneath the Sands|Worker Jones|-886 75 -450|5|None|
 |Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
@@ -186,7 +187,7 @@ The following quests do not start in any town.
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe||692 69 50|25|None|
-|The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion, Completed Riddle Me This|
+|The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion and Riddle Me This|
 ***
 
 ### Legendary Quests
