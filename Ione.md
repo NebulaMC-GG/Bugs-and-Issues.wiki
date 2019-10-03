@@ -2,12 +2,13 @@
 Before the Night of the Torn Veil, Ione was the home of the rich and prosperous, having the most costly house designs throughout Vanha. Made from the finest quartz, ivory, and stained glass, it seems more a work of art than a town. However, after the destruction of their old town, they had to move to a new location and rebuild. The town is governed by a council of family heads.
 On the outside, Ione is perfection. However, that ‘perfection’ covers up a rotten core. The main families are always at war with one another. Making and breaking deals at the drop of a hat, doing anything they can to get over on their rivals. The true power of Ione is cloaked in shadows and drenched in blood.
 Fun fact: "Kuan-Ti is under the impression we have a rivalry between our towns. This is silly as we could crush those low born muck dwellers in mere seconds. That being said I hate those guys…" -Head of the Nikolaeyna family
-##### Coordinates: 820, 70, -110
+##### Coordinates: 152 97 -603
 
 ### Unique Areas
-The breathtaking blue and white structures of Ione sit upon a deep blue ocean lapping at its shores. The things you can spot from its shoreline include but are not limited to: lush islands of giant trees surrounding it, sandy beaches on the shores of the ocean, a large quartz structure dominating the town, and water that pours into the town’s gym.
+With a central water pump in the middle of the town, flowing all the way down from the top and downwards through the main canal system, and all unused water flowing back into the ocean, or the sewers, which is then filtered back up and through the system again.
 
 ## Notable Features
+Formerly sitting atop the gleaming ocean, the council of Ione have decided on a more defensive formation for their new location. Built based on the stairs, connecting stairways were built between each level to ensure that the stairways may be removed to segregate the threat based on height.
 
 ### Water Gym
 Ione is home to the water type gym, located at the top edge of town. The gym's Pokemon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Normal Gym in Skadi.
