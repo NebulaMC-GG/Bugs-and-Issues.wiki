@@ -9,10 +9,10 @@ KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture 
 
 ## Notable Features
 
-### Fire Gym
-Kuan-Ti is home to the Fire type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Mine Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Water Gym in Ione.
+### Dark Gym
+Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Blank Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Water Gym in Ione.
 
-Fire type Pokemon are weak against Water, Rock, and Ground attacks. Keep this in mind when building a team to take on the gym.
+Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
