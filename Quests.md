@@ -8,7 +8,6 @@ The following quests start in or around Nyr.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
 |Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|None|
@@ -177,6 +176,7 @@ The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Oxus Guild, Completed Rough Kangaskhan and The Jewel Thief|
 |Beneath the Sands|Worker Jones|-886 75 -450|5|None|
 |Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
