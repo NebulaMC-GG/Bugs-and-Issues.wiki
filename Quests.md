@@ -45,7 +45,7 @@ The following quests start in or around Nogrod.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Anniversary Surprise||-664 107 -691|10|None|
+|Anniversary Surprise|Bernard|-664 107 -691|10|None|
 |As Iron Sharpens Iron|Seymour|-668 106 -712|45|Level 40 Swordsmanship, Completed Iron Maiden|
 |Bothersome Boldore|Head Miner|-785 44 -701|10|None|
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
