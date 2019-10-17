@@ -13,7 +13,6 @@ The following quests start in or around Nyr.
 |Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|None|
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
-|Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
 |Riddle Me This||-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
@@ -183,6 +182,7 @@ The following quests do not start in any town.
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect||668 68 25|15|None|
+|Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
 |Rough Kangaskhan|Helen|-389 127 28|5|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
