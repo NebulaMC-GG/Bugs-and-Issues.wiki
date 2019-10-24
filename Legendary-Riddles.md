@@ -5,7 +5,7 @@ Riddle needed.
 Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill. Does your spirit possess the balance and beauty of the lotus flower? The Master of Kuan-Ti shall test your willpower.
 
 ### Celebi (A Blank Mind)
-A man and woman questionably insane. When a fairy was sighted in the greens of Arvandor.
+A woman driven from Arvandor, her husband now filled with rage. A fairy sighting is the cause, but can the husband change?
 
 ### Cobalion (For the Greater Good)
 A man past his prime, fixing the injustice of this world.
