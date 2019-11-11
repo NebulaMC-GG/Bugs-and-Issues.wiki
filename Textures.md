@@ -1,4 +1,4 @@
-## Textures are available through use of a Texture Voucher. You can obtain these vouchers in the Store Crate or through the in game command of /buyvoucher texture (username). Vouchers purchased using this command cost $75,000.
+## Textures are available through use of a Texture Voucher. You can obtain these vouchers in the Store Crate or through the in game command of /buyvoucher texture (username). Vouchers purchased using this command cost $30,000.
 
 
 ## Aegislash
