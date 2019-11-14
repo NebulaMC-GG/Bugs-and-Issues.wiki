@@ -94,7 +94,7 @@ The following quests start in or around Skadi.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rough Kangaskhan|
+|Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rogue Kangaskhan|
 |Cold Company|Harry|164 67 -843|25|None|
 |Heartfelt Gift|Bale|411 70 -867|25|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|25|None|
@@ -176,14 +176,14 @@ The following quests do not start in any town.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Gathering on Ships|Argus|90 64 -263|0|None|
-|An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Oxus Guild, Completed Rough Kangaskhan and The Jewel Thief|
+|An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Oxus Guild, Completed Rogue Kangaskhan and The Jewel Thief|
 |Beneath the Sands|Worker Jones|-886 75 -450|5|None|
 |Music under the Mountain|755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect||668 68 25|15|None|
 |Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
-|Rough Kangaskhan|Helen|-389 127 28|5|None|
+|Rogue Kangaskhan|Helen|-389 127 28|5|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe||692 69 50|25|None|
