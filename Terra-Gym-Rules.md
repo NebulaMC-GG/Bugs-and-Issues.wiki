@@ -37,6 +37,7 @@ NORMAL & ADVANCED
 7. Salamence-Mega
 8. Medicham-Mega
 9. Mawile-Mega
+
 **LEGENDARY POKEMON BANNED IN ADVANCED**
 1. Arceus
 2. Darkrai
