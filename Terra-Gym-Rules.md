@@ -13,6 +13,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 10. Z-Moves are only allowed in advanced. Attacking Z-moves only. Kommonium Z is banned. 
 11. Causing an infinite battle is banned.
 12. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
+13. Players may use 1 legendary/mythical/ultra beast on their team when fighting advanced gyms. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
@@ -25,6 +26,7 @@ NORMAL & ADVANCED
 3. F.E.A.R. of any form
 4. Baton Pass
 5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
+6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 **BANNED POKEMON**
 1. Aegislash
 2. Gengar-Mega
@@ -35,6 +37,34 @@ NORMAL & ADVANCED
 7. Salamence-Mega
 8. Medicham-Mega
 9. Mawile-Mega
+**LEGENDARY POKEMON BANNED IN ADVANCED**
+1. Arceus
+2. Darkrai
+3. Deoxys
+5. Genesect
+6. Giratina
+7. Groudon
+8. Ho-Oh
+9. Hoopa-Unbound
+10. Kartana
+11. Kyogre
+12. Kyurem-White
+13. Lugia
+14. Lunala
+15. Magearna
+16. Marshadow
+17. Mewtwo
+18. Naganadel
+19. Necrozma Dawn Wings/Dusk Mane
+20. Palkia
+21. Pheromosa
+22. Reshiram
+23. Shaymin-Sky
+24. Solgaleo
+25. Tapu Lele
+26. Xerneas
+27. Yveltal
+28. All Zygarde Forms
 
 **COMPETITIVE TIPS**
 
