@@ -27,6 +27,7 @@ NORMAL & ADVANCED
 4. Baton Pass
 5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
+
 **BANNED POKEMON**
 1. Aegislash
 2. Gengar-Mega
