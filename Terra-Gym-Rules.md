@@ -44,6 +44,7 @@ NORMAL & ADVANCED
 1. Arceus
 2. Darkrai
 3. Deoxys
+4. Dialga
 5. Genesect
 6. Giratina
 7. Groudon
