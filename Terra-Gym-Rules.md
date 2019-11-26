@@ -67,7 +67,8 @@ NORMAL & ADVANCED
 25. Tapu Lele
 26. Xerneas
 27. Yveltal
-28. All Zygarde Forms
+28. Zekrom
+29. All Zygarde Forms
 
 **COMPETITIVE TIPS**
 
