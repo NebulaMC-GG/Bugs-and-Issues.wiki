@@ -70,7 +70,7 @@ NORMAL & ADVANCED
 27. Yveltal
 28. Zekrom
 29. All Zygarde Forms
-30. Raquayza (yes this includes mega)
+30. Rayquaza (yes this includes mega)
 
 **COMPETITIVE TIPS**
 
