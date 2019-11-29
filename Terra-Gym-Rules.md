@@ -9,7 +9,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
 7. Mega Evolution is banned in the normal gyms.
 8. Using the bag option is banned.
-9. Legendary Pokemon and Ultra Beasts are banned in all gym fights.
+9. Legendary Pokemon and Ultra Beasts are banned in all normal gym fights.
 10. Z-Moves are only allowed in advanced. Attacking Z-moves only. Kommonium Z is banned. 
 11. Causing an infinite battle is banned.
 12. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
