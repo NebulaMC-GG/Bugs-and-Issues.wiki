@@ -42,6 +42,9 @@ Where they meet, Humanity will pay the price.
 ### Moltres (Avenging Flames)
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
 
+### Phione (A Soul for a Soul)
+Where beginnings start, a disaster brews. To get to the heart, question the crews.
+
 ### Rayquaza (Fallen but not Forgotten)
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
 
