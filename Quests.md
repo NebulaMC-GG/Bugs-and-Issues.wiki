@@ -198,6 +198,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_A Blank Mind_|Celebi|90|Completed _Passion is Key_|
 |_A Pure Heart_|Shaymin|120|Completed _Life and Destruction_ and Help at the Pokecenter|
 |_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
+|_A Whale of a Tale_|Lugia|120|Level 20 fishing, completed Toxic Crooks and The Arbiter's Downfall|
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
