@@ -32,6 +32,9 @@ Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be free
 ### Kyogre (As the Ocean Roars)
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 
+### Lugia (A Whale of a Tale)
+A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.
+
 ### Mespirit (Passion is Key)
 Riddle needed.
 
