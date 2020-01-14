@@ -526,6 +526,10 @@
 * [Nidoran-Voh](https://imgur.com/LdoWeXG)
 * [Nidoran-Voh2](https://i.imgur.com/oKp8zGT.png)
 
+## Nidorino
+* [Nidorino-Voh](https://imgur.com/PrfvcpM)
+* [Nidorino-Voh2](https://imgur.com/bR3zVs7)
+
 ## Nihilego
 * [Nihilego-Denraiden](https://i.imgur.com/4U4zHum.png)
 
@@ -548,12 +552,21 @@
 ## Parasect
 * [Parasect-Star](https://i.imgur.com/oajWxeo.png)
 
+## Pawniard
+* [Pawniard-Voh](https://imgur.com/wtFRsi5)
+
 ## Phantump
 * [Phantump-Shap](https://i.imgur.com/I7cPNIQ.png)
 
 ## Pidgeot
 * [Pidgeot-Shap](https://i.imgur.com/SzLVPEC.png)
 * [Pidgeot-Mega-Shap](https://i.imgur.com/ysdLNgl.png)
+
+## Piloswine
+* [Piloswine-Voh](https://imgur.com/kOVflow)
+
+## Pineco
+* [Pineco-Voh](https://imgur.com/jXL4JTq)
 
 ## Pinsir
 * [Pinsir-Voh](https://i.imgur.com/kROJRmb.png)
@@ -563,11 +576,17 @@
 * [Poliwrath-Voh](https://i.imgur.com/nWY8A4o.png)
 * [Poliwrath-Voh2](https://i.imgur.com/WlkNLbh.png)
 
+## Ponyta
+* [Ponyta-Voh](https://imgur.com/L0P0lVN)
+
 ## Porygon-Z
 * [Porygon-Z-Blitz](https://i.imgur.com/Stz37nq.png)
 
 ## Primarina
 * [Primarina-Shap](https://i.imgur.com/lTjFWRc.png)
+
+## Primeape
+* [Primeape-Primalcynd](https://imgur.com/GfnPP87)
 
 ## Qwilfish
 * [Qwilfish-Voh](https://i.imgur.com/lPi0NLR.png)
@@ -586,6 +605,7 @@
 
 ## Regice
 * [Regice-Voh](https://i.imgur.com/1wYj4Cx.png)
+* [Regice-Voh2](https://imgur.com/NoMQNaQ)
 
 ## Regirock
 * [Regirock-Shap](https://i.imgur.com/YxAk8QE.png)
@@ -602,8 +622,15 @@
 ## Ribombee
 * [Ribombee-Shap](https://i.imgur.com/K1gijD3.png)
 
+## Riolu
+* [Riolu-Voh](https://imgur.com/K9i5Ty2)
+
+## Roselia
+* [Roselia-Voh](https://imgur.com/ulbEvKz)
+
 ## Roserade
 * [Roserade-Voh](https://i.imgur.com/J6OzTlX.png)
+* [Roserade-Primalcynd](https://imgur.com/UryCyGu)
 
 ## Rotom
 * [Rotom-Mow-Shap](https://i.imgur.com/qCSyYK8.png)
@@ -633,6 +660,9 @@
 * [Scolipede-Denraiden](https://i.imgur.com/2PE9Bf6.png)
 * [Scolipede-Denraiden2](https://i.imgur.com/u1yte8N.png)
 
+## Scyther
+* [Scyther-Voh](https://imgur.com/5I9G6Fq)
+
 ## Shaymin
 * [Shaymin-Land-Shap](https://i.imgur.com/NRxHAeG.png)
 * [Shaymin-Sky-Shap](https://i.imgur.com/Fa42qA5.png)
@@ -661,6 +691,9 @@
 ## Slaking
 * [Slaking-Voh](https://i.imgur.com/ps5sFRV.png)
 
+## Sliggoo
+* [Sliggoo-Voh](https://imgur.com/ff0nzXr)
+
 ## Slurpuff
 * [Slurpuff-Shap](https://i.imgur.com/jKvC4A2.png)
 
@@ -669,6 +702,12 @@
 
 ## Snorlax
 * [Snorlax-Mcconnell](https://i.imgur.com/owBgnXk.png)
+
+## Solgaleo
+* [Solgaleo-Primalcynd](https://imgur.com/viVPDvo)
+
+## Solrock
+* [Solrock-Primalcynd](https://imgur.com/qHdaTog)
 
 ## Stakataka
 * [Stakataka-Rhodri](https://i.imgur.com/cnWKrWo.png)
@@ -680,9 +719,15 @@
 ## Stufful
 * [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png)
 
+## Swablu
+* [Swablu-Voh](https://imgur.com/e4uzMRy)
+
 ## Swampert
 * [Swampert-Voh](https://i.imgur.com/rb7G44s.png)
 * [Swampert-Mega-Voh](https://i.imgur.com/ozPcUHF.png)
+
+## Swinub
+* [Swinub-Voh](https://imgur.com/KD4Y31x)
 
 ## Sylveon
 * [Sylveon-Voh](https://i.imgur.com/3GC0xhn.png)
@@ -703,6 +748,9 @@
 ## Tauros
 * [Tauros-Voh](https://i.imgur.com/HhkwtrZ.png)
 
+## Teddiursa
+* [Teddiursa-Voh](https://imgur.com/qOrRMOc)
+
 ## Terrakion
 * [Terrakion-Voh](https://i.imgur.com/kSqRnH4.png)
 
@@ -711,6 +759,9 @@
 
 ## Torterra
 * [Torterra-Voh](https://i.imgur.com/VsVoI3p.png)
+
+## Totodile
+* [Totodile-Voh](https://imgur.com/nBhdyNt)
 
 ## Toxapex
 * [Toxapex-Voh](https://i.imgur.com/UHVYXxC.png)
@@ -730,6 +781,9 @@
 ## Type Null
 * [Type Null-Denraiden](https://i.imgur.com/d0bFyQx.png)
 
+## Typhlosion
+* [Typhlosion-PrimalCynd](https://imgur.com/AdQx9Yu)
+
 ## Tyranitar
 * [Tyranitar-Voh](https://i.imgur.com/DERyRWJ.png)
 * [Tyranitar-Shap](https://i.imgur.com/zbEMuKv.png)
@@ -738,6 +792,9 @@
 ## Tyrantrum
 * [Tyrantrum-Voh](https://i.imgur.com/KA3rP4T.png)
 * [Tyrantrum-Shap](https://i.imgur.com/kZsd27u.png)
+
+## Tyrunt
+* [Tyrunt-Voh](https://imgur.com/2CeUJ75)
 
 ## Umbreon
 * [Umbreon-Shap](https://i.imgur.com/JLgL2hL.png)
@@ -774,6 +831,7 @@
 
 ## Vulpix
 * [Vulpix-Alolan-Shap](https://i.imgur.com/1hyefyT.png)
+* [Vulpix-Voh](https://imgur.com/G4II1PL)
 
 ## Weavile
 * [Weavile-Voh](https://i.imgur.com/4Drw4ij.png)
