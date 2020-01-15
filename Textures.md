@@ -4,6 +4,10 @@
 ## Aegislash
 * [Aegislash-Star](https://i.imgur.com/EqIHtbS.png)
 
+## Aerodactyl
+* [Aerodactyl-Primalcynd](https://imgur.com/b1afIwZ)
+* [Aerodactyl-Mega-Primalcynd](https://imgur.com/CBm93oo)
+
 ## Aggron
 * [Aggron-Blitz](https://i.imgur.com/r6t3Drq.png)
 * [Aggron-Mega-Blitz](https://i.imgur.com/gdDgxd1.png)
@@ -30,6 +34,10 @@
 
 ## Articuno
 * [Articuno-Voh](https://i.imgur.com/40HOQW9.png)
+
+## Audino
+* [Audino-Primalcynd](https://imgur.com/o0g4uCa)
+* [Audino-Mega-Primalcynd](https://imgur.com/4qAZ8Nc)
 
 ## Azumarill
 * [Azumarill-Voh](https://i.imgur.com/Zop3kYS.png)
@@ -80,6 +88,9 @@
 ## Budew
 * [Budew-Voh](https://i.imgur.com/Ngl0e6a.png)
 
+## Bulbasaur
+* [Bulbasaur-Primalcynd](https://i.imgur.com/pMn178j.png)
+
 ## Buneary
 * [Buneary-Voh](https://i.imgur.com/Wi0owKs.png)
 
@@ -91,6 +102,9 @@
 * [Camerupt-Mega-Voh](https://i.imgur.com/5QE3rDG.png)
 * [Camerupt-Shap](https://i.imgur.com/25wKeoT.png)
 * [Camerupt-Mega-Shap](https://i.imgur.com/Rg6SQZh.png)
+
+## Carracosta
+* [Carracosta-Primalcynd](https://imgur.com/wiqNlTN)
 
 ## Celesteela
 * [Celesteela-Primalcynd](https://i.imgur.com/LYrwxe7.png)
@@ -279,6 +293,10 @@
 * [Glaceon-Skil](https://i.imgur.com/3DRH0GQ.png)
 * [Glaceon-Primalcynd](https://i.imgur.com/jGDEFGp.png)
 
+## Glalie
+* [Glalie-Primalcynd](https://imgur.com/bgowN21)
+* [Glalie-Mega-Primalcynd](https://imgur.com/LGVcBzF)
+
 ## Gogoat
 * [Gogoat-Blitz](https://i.imgur.com/hdaLUIV.png)
 
@@ -290,9 +308,11 @@
 
 ## Goodra
 * [Goodra-Voh](https://i.imgur.com/aki1huj.png)
+* [Goodra-Primalcynd](https://imgur.com/bviEZrh)
 
 ## Goomy
 * [Goomy-Voh](https://imgur.com/jALIOYW)
+* [Goomy-Primalcynd](https://imgur.com/KEjpsKX)
 
 ## Greninja
 * [Greninja-Blitz](https://i.imgur.com/IDR1j2k.png)
@@ -333,6 +353,9 @@
 
 ## Infernape
 * [Infernape-Voh](https://i.imgur.com/zNqSm4s.png)
+
+## Ivysaur
+* [Ivysaur-Primalcynd](https://imgur.com/pMn178j)
 
 ## Jigglypuff
 * [Jigglypuff-Voh](https://imgur.com/ARtssMe)
@@ -503,6 +526,7 @@
 
 ## Morelull
 * [Morelull-Voh](https://imgur.com/1eGuoiM)
+* [Morelull-Primalcynd](https://imgur.com/knl1D6m)
 
 ## Mothim
 * [Mothim-Shap](https://i.imgur.com/1L0dOTx.png)
@@ -548,6 +572,9 @@
 
 ## Palkia
 * [Palkia-Voh](https://i.imgur.com/AujPEwl.png)
+
+## Palossand
+* [Palossand-Star](https://imgur.com/c7L8jzl)
 
 ## Parasect
 * [Parasect-Star](https://i.imgur.com/oajWxeo.png)
@@ -625,6 +652,9 @@
 ## Riolu
 * [Riolu-Voh](https://imgur.com/K9i5Ty2)
 
+## Roggenrola
+* [Roggenrola-Star](https://imgur.com/dkpRLRL)
+
 ## Roselia
 * [Roselia-Voh](https://imgur.com/ulbEvKz)
 
@@ -651,6 +681,9 @@
 ## Sandslash
 * [Sandslash-Alolan-Shap](https://i.imgur.com/1p531qo.png)
 
+## Sandygast
+* [Sandygast-Star](https://imgur.com/h2DSbZn)
+
 ## Scizor
 * [Scizor-Voh](https://i.imgur.com/rD6xFqC.png)
 * [Scizor-Mega-Voh](https://i.imgur.com/G8bzhl9.png)
@@ -676,6 +709,7 @@
 
 ## Shiinotic
 * [Shiinotic-Voh](https://i.imgur.com/ORkJYBb.png)
+* [Shiinotic-Primalcynd](https://imgur.com/QbYIfG7)
 
 ## Shuppet
 * [Shuppet-Mcconnell](https://i.imgur.com/wCzx0UY.png)
@@ -693,6 +727,7 @@
 
 ## Sliggoo
 * [Sliggoo-Voh](https://imgur.com/ff0nzXr)
+* [Sliggoo-Primalcynd](https://imgur.com/rGDrVsh)
 
 ## Slurpuff
 * [Slurpuff-Shap](https://i.imgur.com/jKvC4A2.png)
@@ -715,6 +750,9 @@
 ## Starmie
 * [Starmie-Star](https://i.imgur.com/nqmOSA4.png)
 * [Starmie-Voh](https://i.imgur.com/uWGCfhj.png)
+
+## Staryu
+* [Staryu-Star](https://imgur.com/uYWtOQ3)
 
 ## Stufful
 * [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png)
@@ -756,6 +794,9 @@
 
 ## Timbur
 * [Timbur-Shap](https://i.imgur.com/g1LwzS7.png)
+
+## Tirtouga
+* [Tirtouga-Primalcynd](https://imgur.com/Eoc6nnp)
 
 ## Torterra
 * [Torterra-Voh](https://i.imgur.com/VsVoI3p.png)
@@ -809,12 +850,18 @@
 
 ## Vanillite
 * [Vanillite-Shap](https://i.imgur.com/w4Y9NNE.png)
+* [Vanillite-Star](https://imgur.com/tR2LIPc)
 
 ## Vanilluxe
 * [Vanilluxe-Shap](https://i.imgur.com/spoKqcr.png)
+* [Vanilluxe-Star](https://imgur.com/cfLoNtT)
 
 ## Vaporeon
 * [Vaporeon-Denraiden](https://i.imgur.com/0UjG7EO.png)
+
+## Venusaur
+* [Venusaur-Primalcynd](https://imgur.com/7hCTaft)
+* [Venusaur-Mega-Primalcynd](https://imgur.com/cBHcdTs)
 
 ## Virizion
 * [Virizion-Voh](https://i.imgur.com/uoYqSSg.png)
