@@ -355,6 +355,9 @@
 * [Gyarados-Voh](https://i.imgur.com/JtexSyH.png)
 * [Gyarados-Mega-Voh](https://i.imgur.com/ThGiEus.png)
 
+## Haxorus
+* [Haxorus-Voh](https://imgur.com/i0YPkUv)
+
 ## Heracross
 * [Heracross-Voh](https://i.imgur.com/ND3zRuR.png)
 * [Heracross-Mega-Voh](https://i.imgur.com/kPx5eQY.png)
