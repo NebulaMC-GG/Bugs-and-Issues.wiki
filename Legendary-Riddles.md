@@ -4,62 +4,82 @@ Riddle needed.
 
 ### Azelf (Enter the Dojo)
 Good and evil, a battle fueled by strength of will. An adept hand in training, and the art of the kill. Does your spirit possess the balance and beauty of the lotus flower? The Master of Kuan-Ti shall test your willpower.
+***
 
 ### Celebi (A Blank Mind)
 A woman driven from Arvandor, her husband now filled with rage. A fairy sighting is the cause, but can the husband change?
+***
 
 ### Cobalion (For the Greater Good)
 A man past his prime, fixing the injustice of this world.
 A man past his time, transfixed on righting the wrongs.
+***
 
 ### Deoxys (The Helix Foundation)
 The mysteries of the sky, the salt of the earth. Within the confines of the Helix the outsider lurks. Stop the doctors, the liars, they who style themselves as creators. Lest the people of Vanha finally meet their makers.
+***
 
 ### Diancie (A Sparkling Mutation)
 The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.
+***
 
 ### Giratina (The Betrayer's Oubliette)
 In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
+***
 
 ### Groudon (As the Ground Quakes)
 Old towns fall, new towns arise. When the dragons awake, the grounds they quake.
+***
 
 ### Heatran (Trials of a Magma Storm)
 On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.
+***
 
 ### Hoopa (Imprisoned)
 Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed, with the power to clench any mans greed.
+***
 
 ### Kyogre (As the Ocean Roars)
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
+***
 
 ### Lugia (A Whale of a Tale)
 A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.
+***
 
 ### Mespirit (Passion is Key)
 Riddle needed.
+***
 
 ### Mew & Mewtwo (Human Nature)
 Peace at right, Frozen in the flow of time,
 Where they meet, Humanity will pay the price.
+***
 
 ### Moltres (Avenging Flames)
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
+***
 
 ### Phione (A Soul for a Soul)
 Where beginnings start, a disaster brews. To get to the heart, question the crews.
+***
 
 ### Rayquaza (Fallen but not Forgotten)
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
+***
 
 ### Shaymin (A Pure Heart)
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
+***
 
 ### Uxie (Withering Knowledge)
 A blessing or a curse, Choose a side. For the greater good, You will decide.
+***
 
 ### Xerneas & Yveltal (Life and Destruction)
 Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.
+***
 
 ### Zapdos (The Arbiter's Downfall)
 Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.
+***
