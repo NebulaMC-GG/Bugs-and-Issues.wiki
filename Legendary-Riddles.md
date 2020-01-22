@@ -1,5 +1,6 @@
 ### Articuno (The Monarch's Labyrinth)
-Riddle needed.
+The windmill seldom turns, with blades all frozen. Lush land, forever bound in ice, leaves souls shattered and broken.
+The Jungle is gone, its green terrain stolen, the bird of frost will bow to the one who is chosen.
 ***
 
 ### Azelf (Enter the Dojo)
@@ -39,6 +40,10 @@ On the path of the champions, a trial sits in the dark. The town in ruin and des
 Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed, with the power to clench any mans greed.
 ***
 
+### Jirachi (Flute of the Pure Note)
+Riddle Needed.
+***
+
 ### Kyogre (As the Ocean Roars)
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 ***
@@ -48,7 +53,7 @@ A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirate
 ***
 
 ### Mespirit (Passion is Key)
-Riddle needed.
+Riddle Needed.
 ***
 
 ### Mew & Mewtwo (Human Nature)
@@ -73,7 +78,7 @@ A sleeping creature in the flowery woods. But back in Arvandor, they are being s
 ***
 
 ### Uxie (Withering Knowledge)
-A blessing or a curse, Choose a side. For the greater good, You will decide.
+A blessing or a curse, choose a side. For the greater good, you will decide.
 ***
 
 ### Xerneas & Yveltal (Life and Destruction)
