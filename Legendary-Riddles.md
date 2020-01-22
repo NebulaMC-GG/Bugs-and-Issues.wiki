@@ -41,7 +41,7 @@ Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be free
 ***
 
 ### Jirachi (Flute of the Pure Note)
-Riddle Needed.
+In a music shop, a special item was stolen. Save the crystal before the thief strolls in.
 ***
 
 ### Kyogre (As the Ocean Roars)
