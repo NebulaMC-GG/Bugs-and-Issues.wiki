@@ -16,9 +16,9 @@ The following quests start in or around Nyr.
 |Riddle Me This||-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
-|Under The Sea|Donald|-274 67 -307|0|Completed The Pirate's Treasure|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
+|Under The Sea|Donald|-274 67 -307|0|Completed The Pirate's Treasure|
 
 ***
 
