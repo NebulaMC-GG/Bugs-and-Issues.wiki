@@ -403,10 +403,10 @@
 * [Jynx-Voh](https://i.imgur.com/4wRwcga.png)
 
 ## Kabuto
-* [Kabuto-Voh](https://i.imgur.com/ZuR3yaq.png)
+* [Kabuto-Voh](https://imgur.com/OloBhyK)
 
 ## Kabutops
-* [Kabutops-Voh](https://imgur.com/OloBhyK)
+* [Kabutops-Voh](https://i.imgur.com/ZuR3yaq.png)
 
 ## Kartana
 * [Kartana-Blitz](https://i.imgur.com/2rV0vvl.png)
