@@ -158,6 +158,7 @@ The following quests start in or around Bastion.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Iron Maiden|Jean-Claude|-23 95 -25|0|None|
 |War Effort|Captain Angin|-19 113 -15|0|None|
+|Witch Hunt|Ranger John|50 77 83|5|None|
 
 ***
 
@@ -188,6 +189,7 @@ The following quests do not start in any town.
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |The CATastrophe||692 69 50|25|None|
 |The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion and Riddle Me This|
+
 ***
 
 ### Legendary Quests
@@ -216,4 +218,5 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
 |_Withering Knowledge_|Uxie|150|Completed _For the Greater Good_|
+
 ***
