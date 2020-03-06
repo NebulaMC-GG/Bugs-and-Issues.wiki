@@ -37,10 +37,10 @@
 * [Arcanine-Textures](https://i.imgur.com/uyJMrO4.png)
 
 ## Aron
-* [Aron-Voh](https://i.imgur.com/uyJMrO4.png)
+* [Articuno-Voh](https://i.imgur.com/40HOQW9.png)
 
 ## Articuno
-* [Articuno-Voh](https://i.imgur.com/40HOQW9.png)
+* [Articuno-Voh](https://imgur.com/VakXXvx)
 
 ## Audino
 * [Audino-Primalcynd](https://imgur.com/o0g4uCa)
