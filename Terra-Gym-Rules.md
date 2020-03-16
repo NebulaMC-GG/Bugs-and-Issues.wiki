@@ -1,4 +1,4 @@
-Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play. The gyms have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started. g
+Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play. The gyms have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
 1. Players may refight a gym once every 12 hours, excluding Ground normal which has a 8 hour cooldown between fights. Gym Leaders are allowed to accept fights before the cooldown expires however this is up to them. Please do not hound them. 
