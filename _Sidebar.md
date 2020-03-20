@@ -29,7 +29,7 @@
 * [**Vulpe Brotherhood**](https://github.com/ObliqueNET/Terra/wiki/Vulpe-Brotherhood)
 
 ## Gym Info
-* [Gym Rules](https://github.com/ObliqueNET/Terra/wiki/Terra-Gym-Rules)
+* [Gym Rules](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules)
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Electric - Challenger's max level: 35
 - Kuan-Ti: Dark - Challenger's max level: 45
