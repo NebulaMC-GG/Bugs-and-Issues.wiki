@@ -6,6 +6,7 @@
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 * [**Guilds**](https://github.com/ObliqueNET/Terra/wiki/Guilds)
+* [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 * [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
