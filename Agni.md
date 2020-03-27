@@ -76,7 +76,7 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |   Blaze Rod|₽100|
 
 ### Bakery
-A bakery is located in the back section of the southern Pokemart.
+A bakery is located in the back section of the eastern Pokemart.
 
 #### Bakery Stock
 | **Item** |**Price**|
