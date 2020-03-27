@@ -66,7 +66,9 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 |   Full Heal|₽100|
 |   Revive|₽250|
 |   Stone|₽5|
-|   Stone Variants|₽5|
+|   Andesite|₽5|
+|   Diorite|₽5|
+|   Granite|₽5|
 |   Aluminum Ingot|₽15|
 |   Iron Ingot|₽25|
 |   Gold Ingot|₽30|
