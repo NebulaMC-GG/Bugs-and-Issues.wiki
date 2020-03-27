@@ -21,6 +21,7 @@ These will not be the only wild Pokemon you will see in Agni, but the following 
 * Basculin - 2 SPEED EV
 * Sandslash - 2 DEFENSE EV
 * Aipom - 1 SPEED EV
+* Smeargle - 1 SPEED EV
 * Mudbray - 1 ATTACK EV
 * Numel - 1 SPECIAL ATTACK EV
 
