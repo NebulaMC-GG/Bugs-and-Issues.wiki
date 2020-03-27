@@ -18,7 +18,7 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 
 * Arbok - 2 ATTACK EV
-* Floatzel - 2 SPEED EV
+* Basculin - 2 SPEED EV
 * Sandslash - 2 DEFENSE EV
 * Aipom - 1 SPEED EV
 * Mudbray - 1 ATTACK EV
