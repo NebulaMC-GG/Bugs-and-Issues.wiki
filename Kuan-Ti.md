@@ -20,6 +20,7 @@ These will not be the only wild Pokemon you will see in Kuan-Ti, but the followi
 * Machop - 1 ATTACK EV
 * Makuhita - 1 HP EV
 * Golduck - 2 SPECIAL ATTACK EV
+* Ariados - 2 ATTACK EV
 
 ### NPCs 
 
@@ -57,6 +58,8 @@ Like other towns, Kuan-ti has more than one Pokemart each with an identical stoc
 |   Revive|₽250|
 |   Acacia Logs|₽10|
 |   Stone Bricks|₽5|
-|   Stone Brick Variants|₽10|
-|   Brick|₽15|
+|   Mossy Stone Brick |₽10|
+|   Cracked Stone Brick |₽10|
+|   Chiseled Stone Brick |₽10|
+|   Bricks|₽15|
 
