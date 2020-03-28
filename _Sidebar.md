@@ -9,6 +9,7 @@
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
+* [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Terra-Legend-Spawning)
 * [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
 
 ## Towns
