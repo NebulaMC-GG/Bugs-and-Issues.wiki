@@ -126,7 +126,7 @@ Homes set: 21<br />
 |Event Tutor Voucher| 1 |
 |Silver Bottlecap| 3 |
 
-## Master - 675 Pokemon
+## Master - 809 Pokemon
 ₽25000<br />
 Homes set: 21<br />
 
