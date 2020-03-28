@@ -25,3 +25,42 @@
 |Landorus|Mesa Plateau|Night|Land||
 |Latias|Ocean|Day|Air||
 |Latios|Ocean|Day|Air||
+|Lugia|Deep Ocean|Night||
+|Magearna|Mushroom Island|Day|Land||
+|Manaphy|Ocean|Dawn/Dusk|Water|Clear Weather|
+|Marshadow|Swampland/M|Night|Land||
+|Meloetta|Flower Forest|Night|Land||
+|Meltan|All|Night|Underground|Max Y=24|
+|Mesprit|Birch Forest/M|Day|Surface Water||
+|Mew|Jungle Hills|Night|Land||
+|Mewtwo|Jungle M|Night|Land||
+|Moltres|Desert Hills|Night|Air||
+|Necrozma|Swampland/M|Day|Land||
+|Palkia|Taiga|Night|Land||
+|Raikou|Savanna|Day|Land||
+|Rayquaza|Sunflower Plains|Day|Air||
+|Regice|Ice Plains Spikes|Day|Underground|Max Y=50|
+|Regigigas|Savanna M|Day|Underground|Max Y=50|
+|Regirock|Mesa|Night|Underground|Max Y=50|
+|Registeel|Extreme Hills - All|Night|Underground|Max Y=50|
+|Reshiram|Mega Taiga|Day|Land||
+|Shaymin|Flower Forest|Day|Land||
+|Suicune|Beach/Stone/Cold Beach|Night|Land||
+|Tapu Bulu|Jungle Hills|Day|Land||
+|Tapu Fini|Jungle|Dawn/Dusk|Land|Near Water|
+|Tapu Koko|Jungle|Day|Land||
+|Tapu Lele|Jungle|Night|Land||
+|Terrakion|Forest Hills|Night|Land||
+|Thundurus|Plains|Day|Land|Stormy|
+|Tornadus|Plains|Day|Land|Rain|
+|Type:Null|Jungle M|Day|Land||
+|Uxie|Roofed Forest|Night|Water||
+|Victini|Doesn't Spawn||||||
+|Virizion|Forest Hills|Day|Land||
+|Volcanion|Desert Hills|Day|Land||
+|Xerneas|Roofed Forest|Day|Land||
+|Yveltal|Cold Taiga/M|Night|Air||
+|Zapdos|Savanna M|Night|Air||
+|Zekrom|Mega Taiga|Night|Land||
+|Zeraora|Savanna|Day|Land||
+|Zygarde|Extreme Hills - All|Day|Land|
