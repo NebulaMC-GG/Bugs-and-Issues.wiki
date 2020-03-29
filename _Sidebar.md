@@ -25,6 +25,8 @@
 * [**E4 Town**](https://github.com/ObliqueNetwork/Terra/wiki/E4-Town)
 * [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
 
+## Heill
+
 ## Teams
 * [**Oxus Guild**](https://github.com/ObliqueNET/Terra/wiki/Oxus-Guild)
 * [**Erudi Covenant**](https://github.com/ObliqueNET/Terra/wiki/Erudi-Covenant)
