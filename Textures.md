@@ -1,5 +1,32 @@
 ## Textures are available through use of a Texture Voucher. You can obtain these vouchers in the Store Crate or through the in game command of /buyvoucher texture (username). Vouchers purchased using this command cost $30,000.
 
+## Quick Search
+* [A](https://github.com/ObliqueNET/Terra/wiki/Textures#abra)
+* [B](https://github.com/ObliqueNET/Terra/wiki/Textures#bagon)
+* [C](https://github.com/ObliqueNET/Terra/wiki/Textures#camerupt)
+* [D](https://github.com/ObliqueNET/Terra/wiki/Textures#delcatty)
+* [E](https://github.com/ObliqueNET/Terra/wiki/Textures#eelektross)
+* [F](https://github.com/ObliqueNET/Terra/wiki/Textures#feebas)
+* [G](https://github.com/ObliqueNET/Terra/wiki/Textures#gabite)
+* [H](https://github.com/ObliqueNET/Terra/wiki/Textures#haxorus)
+* [I](https://github.com/ObliqueNET/Terra/wiki/Textures#igglybuff)
+* [J](https://github.com/ObliqueNET/Terra/wiki/Textures#jigglypuff)
+* [K](https://github.com/ObliqueNET/Terra/wiki/Textures#kabuto)
+* [L](https://github.com/ObliqueNET/Terra/wiki/Textures#lairon)
+* [M](https://github.com/ObliqueNET/Terra/wiki/Textures#machamp)
+* [N](https://github.com/ObliqueNET/Terra/wiki/Textures#necrozma)
+* [O](https://github.com/ObliqueNET/Terra/wiki/Textures#octillery)
+* [P](https://github.com/ObliqueNET/Terra/wiki/Textures#palkia)
+* [Q](https://github.com/ObliqueNET/Terra/wiki/Textures#qwilfish)
+* [R](https://github.com/ObliqueNET/Terra/wiki/Textures#raichu)
+* [S](https://github.com/ObliqueNET/Terra/wiki/Textures#sableye)
+* [T](https://github.com/ObliqueNET/Terra/wiki/Textures#tapu-bulu)
+* [U](https://github.com/ObliqueNET/Terra/wiki/Textures#umbreon)
+* [V](https://github.com/ObliqueNET/Terra/wiki/Textures#vanillish)
+* [W](https://github.com/ObliqueNET/Terra/wiki/Textures#weavile)
+* [Y](https://github.com/ObliqueNET/Terra/wiki/Textures#yamask)
+* [Z](https://github.com/ObliqueNET/Terra/wiki/Textures#zangoose)
+
 
 ## Abra
 * [Abra-Primalcynd](https://imgur.com/arFAZfK)
