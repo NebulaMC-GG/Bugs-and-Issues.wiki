@@ -56,6 +56,9 @@ Replies to your most recent message.
 Abandons the claim chunk you are standing in, if owned by you. The chunk claim will be returned to your total.
 * /claim
 
+View the claims of the immediate chunks around you.
+* /map
+
 Claims the chunk you are currently standing in. You can press F3 + G to outline chunk borders.
 * /trust \<username\>
 
