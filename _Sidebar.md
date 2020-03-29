@@ -30,7 +30,7 @@
 * [**Erudi Covenant**](https://github.com/ObliqueNET/Terra/wiki/Erudi-Covenant)
 * [**Vulpe Brotherhood**](https://github.com/ObliqueNET/Terra/wiki/Vulpe-Brotherhood)
 
-## Gym Info
+## Vanha Gym Info
 * [Gym Rules](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules)
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Electric - Challenger's max level: 35
