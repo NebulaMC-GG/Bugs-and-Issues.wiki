@@ -1,4 +1,4 @@
-## Oblique Terra
+## Oblique
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/dexrank-Rewards)
 * [**Money Making 101**](https://github.com/ObliqueNET/Terra/wiki/Money-Making-101)
