@@ -63,4 +63,4 @@
 |Zapdos|Savanna M|Night|Air||
 |Zekrom|Mega Taiga|Night|Land||
 |Zeraora|Savanna|Day|Land||
-|Zygarde|Extreme Hills - All|Day|Land|
+|Zygarde|Extreme Hills - All|Day|Land||
