@@ -40,3 +40,5 @@
 - Arvandor: Bug/Rock - Challenger's max level: 75
 - Tesla: Poison/Flying - Challenger's max level: 85
 - Highrift: Dragon/Steel - Challenger's max level: 95
+
+## Heill Gym Info
