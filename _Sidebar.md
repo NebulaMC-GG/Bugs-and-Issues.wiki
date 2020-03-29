@@ -42,3 +42,11 @@
 - Highrift: Dragon/Steel - Challenger's max level: 95
 
 ## Heill Gym Info
+- Ice - Challenger's max level: 40
+- Ground - Challenger's max level: 50
+- Poison - Challenger's max level: 60
+- Dark - Challenger's max level: 70
+- Grass/Water - Challenger's max level: 75
+- Bug/Steel - Challenger's max level: 85
+- Fairy/Fighting - Challenger's max level: 95
+- Electric/Flying - Challenger's max level: 100
