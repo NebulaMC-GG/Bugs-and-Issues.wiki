@@ -45,11 +45,11 @@
 - Highrift: Dragon/Steel - Challenger's max level: 95
 
 ## Heill Gym Info
-- Ice - Challenger's max level: 40
-- Ground - Challenger's max level: 50
-- Poison - Challenger's max level: 60
-- Dark - Challenger's max level: 70
-- Grass/Water - Challenger's max level: 75
-- Bug/Steel - Challenger's max level: 85
-- Fairy/Fighting - Challenger's max level: 95
-- Electric/Flying - Challenger's max level: 100
+- Coldest Stone: Ice - Challenger's max level: 40
+- Resonating Terra: Ground - Challenger's max level: 50
+- Sleeping Sting: Poison - Challenger's max level: 60
+- Endless Night: Dark - Challenger's max level: 70
+- Time Lost: Grass/Water - Challenger's max level: 75
+- War: Bug/Steel - Challenger's max level: 85
+- Snapping Dragon Dojo: Fairy/Fighting - Challenger's max level: 95
+- Final Flight: Electric/Flying - Challenger's max level: 100
