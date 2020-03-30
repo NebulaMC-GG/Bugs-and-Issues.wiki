@@ -1,6 +1,6 @@
 ## Textures are available through use of a Texture Voucher. You can obtain these vouchers in the Store Crate or through the in game command of /buyvoucher texture (username). Vouchers purchased using this command cost $30,000.
 
-### [Latest standalone download for the Oblique Texture Pack](https://www.dropbox.com/s/c87z31mml9ey5nf/Oblique_Pack3.0.zip?dl=0)
+### <a href="https://cdn.discordapp.com/attachments/184691649778155521/676122909013573640/Oblique_Pack3.0.zip">Latest standalone download for the Oblique Texture Pack</a>
 
 ## Quick Search
 * [A](https://github.com/ObliqueNET/Terra/wiki/Textures#abra)
