@@ -172,6 +172,10 @@ ___
 * /list
 
 See who is online and what rank/staff position they are while doing it.
+___
+* /marry [player]
+
+Sends a marriage proposal to someone. Other /marry commands: /marry cancel;gift;help;teleport(tp);decline;divorce;list;accept;home:player
 
 ## **Gyms**
 * /gyms
