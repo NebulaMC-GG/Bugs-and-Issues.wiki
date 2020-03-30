@@ -17,7 +17,6 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 |Ally Switch|Status|Psychic|--|--|The user teleports using a strange power and switches places with one of its allies.|1 MB|
 |Bind|Physical|Normal|15|85%|Things such as long bodies or tentacles are used to bind and squeeze the target for four to five turns.|1 MB|
 |Block|Status|Normal|--|--|The user blocks the target's way with arms spread wide to prevent escape.|1 MB|
-|Bug Bite|Physical|Bug|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.|2 MB|
 |Covet|Physical|Normal|60|100%|The user endearingly approaches the target, then steals the target's held item.|1 MB|
 |Endeavor|Physical|Normal|--|100%|This attack move cuts down the target's HP to equal the user's HP.|2 MB|
 |Gravity|Status|Psychic|--|--|Gravity is intensified for five turns, making moves involving flying unusable and negating Levitate.|2 MB|
@@ -32,7 +31,6 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 |Recycle|Normal|Status|--|--|The user recycles a held item that has been used in battle so it can be used again.|1 MB|
 |Relic Song|Normal|Status|--|--|The user sings an ancient song and attacks by appealing to the hearts of the listening opposing Pokémon. This may also induce sleep.|4 MB|
 |Role Play|Status|Psychic|--|--|The user mimics the target completely, copying the target's natural Ability.|1 MB|
-|Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
 |Skill Swap|Status|Psychic|--|--|The user employs its psychic power to exchange Abilities with the target.|2 MB|
 |Snore|Normal|Special|50|100|This attack can be used only if the user is asleep. The harsh noise may also make the target flinch.|1 MB|
 |Super Fang|Physical|Normal|--|90%|The user chomps hard on the target with its sharp front fangs. This cuts the target's HP in half.|2 MB|
