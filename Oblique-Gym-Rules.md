@@ -7,17 +7,17 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 4. Selling of gym badges is forbidden.
 5. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon.
 6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
-7. Mega Evolution is banned in the normal gyms.
+7. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
 8. Using the bag option is banned.
 9. Legendary Pokemon and Ultra Beasts are banned in all normal gym fights.
-10. Z-Moves are only allowed in advanced. Attacking Z-moves only. Kommonium Z is banned. 
+10. Z-Moves are only allowed in advanced Vhanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
 11. Causing an infinite battle is banned.
 12. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 13. Players may use 1 legendary/mythical/ultra beast on their team when fighting advanced gyms. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
-NORMAL
+NORMAL 
 1. Belly Drum
 
 NORMAL & ADVANCED
@@ -25,7 +25,7 @@ NORMAL & ADVANCED
 2. Double Team/Minimize
 3. F.E.A.R. of any form
 4. Baton Pass
-5. Battle Bond Greninja
+5. Battle Bond Greninja may only be used in Heill gyms starting from the 5th one
 6. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 7. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 
