@@ -25,10 +25,12 @@ Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokem
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
+|Bug Bite|Physical|Bug|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.|2 MB|
 |Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 MB|
 |Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 MB|
 |Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 MB|
 |Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 MB|
+|Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
 |Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
 |Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
 
