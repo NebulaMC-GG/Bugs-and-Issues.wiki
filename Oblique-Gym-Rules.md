@@ -18,7 +18,6 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
 
-NORMAL & ADVANCED
 1. OHKO Moves
 2. Double Team/Minimize
 3. F.E.A.R. of any form
