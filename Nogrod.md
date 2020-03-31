@@ -14,6 +14,12 @@ Nogrod is home to the Electric type gym, located on the north wall of the large,
 
 Electric type Pokemon are only weak to Ground attacks. Keep this in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|MaliciousMe|Crofto|
+|Doughnutchicken|Katadreme|
+
 ### NPCs 
 
 #### Move Tutor
