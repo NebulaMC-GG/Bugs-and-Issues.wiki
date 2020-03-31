@@ -13,6 +13,12 @@ Highrift is home to the Dragon/Steel type gym, located in the giant building in 
 
 Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokemon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|ElementalMP|AdmiralCrunch|
+|KingAcidx|
+
 ### NPCs 
 
 #### Move Tutor
