@@ -20,6 +20,19 @@ Electric type Pokemon are only weak to Ground attacks. Keep this in mind when bu
 |MaliciousMe|Crofto|
 |Doughnutchicken|Katadreme|
 
+### Normal Rewards (Level Limit 25)
+* Voltage Badge
+* ₽10,000
+* TM24 Thunderbolt
+* Assult Vest
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM72 Volt Switch
+* Rocky Helmet
+* Manectite
+___
+
 ### NPCs 
 
 #### Move Tutor
@@ -33,6 +46,7 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 |Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|3 MB|
 |Iron Tail|Physical| Steel| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 MB|
 |Stealth Rock|Status|Rock|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 MB|
+___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Nogrod, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
@@ -52,6 +66,7 @@ If you venture into the mine shafts beneath the city you will find more Pokemon.
 * Larvitar- 1 Attack EV
 * Boldore - 1 Attack EV, 1 DEFENSE EV
 * Diglett - 1 Speed EV
+___
 
 ## Economy
 
