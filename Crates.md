@@ -43,7 +43,8 @@
 * 1x Random Shiny Pokemon
 * 1x IV Voucher
 
-### Gold Crate - $5000
+### Gold Crate - $5000 
+**[/buykey gold ign]**
 * 5x Fossil Block
 * 8x Cherish Ball
 * 32x Dusk Ball
@@ -97,6 +98,7 @@
 * 7x Mind Badge
 
 ### Diamond Crate - $10000
+**[/buykey diamond ign]**
 * 10x Fossil Block
 * 16x Cherish Ball
 * 64x Dusk Ball
@@ -172,6 +174,7 @@
 * 1x TM Package (Dark Pulse, Psychic)
 
 ### Heads Crate - $1000
+**[/buykey heads ign]**
 This crate contains only decorative heads to spruce up your building!
 
 * 1x Recycling Bin
