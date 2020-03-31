@@ -53,8 +53,8 @@ Crates can be found in Nyr using **/warp crates**. Crazy Crates can be found nea
 * 1x Random Shiny Pokemon
 * 1x IV Voucher
 
-### Gold Crate - $5000 
-**[/buykey gold ign]**
+### Gold Crate - ₽5,000 
+**[/buykey gold username]**
 * 5x Fossil Block
 * 8x Cherish Ball
 * 32x Dusk Ball
@@ -107,8 +107,8 @@ Crates can be found in Nyr using **/warp crates**. Crazy Crates can be found nea
 * 1x Super Rod
 * 7x Mind Badge
 
-### Diamond Crate - $10000
-**[/buykey diamond ign]**
+### Diamond Crate - ₽10,000
+**[/buykey diamond username]**
 * 10x Fossil Block
 * 16x Cherish Ball
 * 64x Dusk Ball
@@ -183,8 +183,8 @@ Crates can be found in Nyr using **/warp crates**. Crazy Crates can be found nea
 * 1x TM Package (Solarbeam, Giga Drain)
 * 1x TM Package (Dark Pulse, Psychic)
 
-### Heads Crate - $1000
-**[/buykey heads ign]**
+### Heads Crate - ₽1,000
+**[/buykey heads username]**
 
 This crate contains only decorative heads to spruce up your building!
 
@@ -302,3 +302,6 @@ This crate contains only decorative heads to spruce up your building!
 * 1x Player Portal Voucher
 * 1x Custom NPC (Custom talking NPC to put in your bases)
 * 1x Statue Pack (Comes with 5 Pokemon Statues that you can move as you please.)
+
+### Crazy Crates - ₽2,500
+
