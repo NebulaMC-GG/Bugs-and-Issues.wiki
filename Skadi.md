@@ -19,11 +19,25 @@ Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon 
 |Katadreme|Shade_Drezin|
 |McConnell2111|
 
+### Normal Rewards (Level Limit 65)
+* Relic Badge
+* ₽10,000
+* TM30 Shadow Ball
+* Choice Scarf
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM61 Will-o-Wisp
+* Weakness Policy
+* Sablenite
+___
+
 ### Ice Rock
 Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glaceon. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
 
 ### Enchantment Table
 Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
+___
 
 ### NPCs 
 
@@ -40,6 +54,7 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 |Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 MB|
 |Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 MB|
 |Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 MB|
+___
 
 ### Pokémon Spawning
 * Mareep - 1 SPECIAL ATTACK EV
@@ -47,6 +62,7 @@ Skadi is one of the few places in the adventure map to offer an enchantment tabl
 * Spheal - 1 HEALTH POINT EV
 * Zubat - 1 SPEED EV
 * Golbat - 2 SPEED EVS
+___
 ## Economy
 
 #### Skadi's Pokemart stock
