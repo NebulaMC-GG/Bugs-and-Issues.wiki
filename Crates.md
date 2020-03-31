@@ -304,4 +304,17 @@ This crate contains only decorative heads to spruce up your building!
 * 1x Statue Pack (Comes with 5 Pokemon Statues that you can move as you please.)
 
 ### Crazy Crates - ₽2,500
+Crazy Crate Pokémon are special competitive pokémon with perfect IV's and custom move sets. Crazy Pokémon comes with particles and a colored name. You can find each months set of Crazy Pokémon here.
 
+* Golden Matrix
+* Pokepoop (Flint)
+* Taxi*
+* Ambulance*
+* Firetruck*
+* VW Van*
+* Bus*
+* Van*
+* Jurassic Park Car*
+* Police Car*
+
+`* Decoration block.`
