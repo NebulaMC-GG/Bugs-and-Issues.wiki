@@ -14,6 +14,12 @@ Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the ci
 
 Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|Owski2002|McConnell2111|
+|Ikaro72|
+
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 * Phanpy - 1 HEALTH POINT EV
