@@ -1,4 +1,5 @@
-### Vote Crate ([Vote Here](https://pixelmonservers.com/server/zEkxCpVX/vote))
+### Vote Crate
+([Click here to vote!](https://pixelmonservers.com/server/zEkxCpVX/vote))
 * 1x Fossil Block
 * 1x Beast Ball
 * 1x Cherish Ball
