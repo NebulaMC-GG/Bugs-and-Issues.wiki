@@ -13,3 +13,10 @@
 |[Druddigon](https://pixelmonmod.com/wiki/index.php?title=Druddigon)|[Intimidate](https://pixelmonmod.com/wiki/index.php?title=Intimidate)|Impish|252 HP, 252 DEF, 4 SP.DEF|[Glare](https://pixelmonmod.com/wiki/index.php?title=Glare), [Stealth Rock](https://pixelmonmod.com/wiki/index.php?title=Stealth_Rock), [Dragon Tail](https://pixelmonmod.com/wiki/index.php?title=Dragon_Tail), [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)|5 Matrices|
 |[Aromatisse](https://pixelmonmod.com/wiki/index.php?title=Aromatisse)|[Prankster](https://pixelmonmod.com/wiki/index.php?title=Prankster)|Bold|252 HP, 252 DEF, 4 SP.DEF|[Glare](https://pixelmonmod.com/wiki/index.php?title=Glare), [Moonblast](https://pixelmonmod.com/wiki/index.php?title=Moonblast), [Wish](https://pixelmonmod.com/wiki/index.php?title=Wish), [Calm Mind](https://pixelmonmod.com/wiki/index.php?title=Calm_Mind)|6 Matrices|
 |[Golisopod](https://pixelmonmod.com/wiki/index.php?title=Golisopod)|[Regenerator](https://pixelmonmod.com/wiki/index.php?title=Regenerator)|Adamant|252 HP, 252 ATK, 4 DEF|[U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn), [Aqua Jet](https://pixelmonmod.com/wiki/index.php?title=Aqua_Jet), [Superpower](https://pixelmonmod.com/wiki/index.php?title=Superpower), [First Impression](https://pixelmonmod.com/wiki/index.php?title=First_Impression)|7 Matrices|
+
+### Tier 3 Pokémon
+
+| **Pokémon** | **Ability** | **Nature** | **EV's** | **Moves** | **Cost** |
+| ------------- | ------------- |--|--|--|--|
+|Torterra|Unburden|Adamant|76 HP, 252 ATK, 180 SPEED|Shell Smash, Stone Edge, Earthquake, Wood Hammer| 8 Matrices|
+|Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF|4 SPEED|Recover, Spikes, Knock Off, Wil-o-Wisp|8 Matrices|
