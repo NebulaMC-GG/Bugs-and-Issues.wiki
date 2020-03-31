@@ -20,7 +20,7 @@ Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in
 |Owski2002|McConnell2111|
 |Ikaro72|
 
-### Normal Rewards (Level Limit 25)
+### Normal Rewards (Level Limit 45)
 * Fog Badge
 * ₽10,000
 * TM164 Dark Pulse
