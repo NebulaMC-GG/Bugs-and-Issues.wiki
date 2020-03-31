@@ -1,3 +1,5 @@
+**🡄 Back**
+
 ### Tier 1 Pokémon
 
 | **Pokémon** | **Ability** | **Nature** | **EV's** | **Moves** | **Cost** |
