@@ -1,3 +1,10 @@
+### Quick Search
+* [Vote Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#vote-crate)
+* [Gold Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#gold-crate---5000)
+* [Diamond Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#diamond-crate---10000)
+* [Heads Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#heads-crate---1000)
+* [Store Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#store-key-voucher-available-on-the-store)
+
 ### Vote Crate
 ([Click here to vote!](https://pixelmonservers.com/server/zEkxCpVX/vote))
 * 1x Fossil Block
