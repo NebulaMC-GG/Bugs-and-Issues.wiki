@@ -10,6 +10,6 @@
 
 | **Pokémon** | **Ability** | **Nature** | **EV's** | **Moves** | **Cost** |
 | ------------- | ------------- |--|--|--|--|
-|[Druddigon](https://pixelmonmod.com/wiki/index.php?title=Druddigon)|Intimidate|Impish|252 HP, 252 DEF, 4 SP.DEF|Glare, Stealth Rock, Dragon Tail, Earthquake|5 Matrices|
-|[Aromatisse](https://pixelmonmod.com/wiki/index.php?title=Aromatisse)|Prankster|Bold|252 HP, 252 DEF, 4 SP.DEF|Glare, Moonblast, Wish, Calm Mind|6 Matrices|
-|[Golisopod](https://pixelmonmod.com/wiki/index.php?title=Golisopod)|Regenerator|Adamant|252 HP, 252 ATK, 4 DEF|U-Turn, Aqua Jet, Superpower, First Impression|7 Matrices|
+|[Druddigon](https://pixelmonmod.com/wiki/index.php?title=Druddigon)|[Intimidate](https://pixelmonmod.com/wiki/index.php?title=Intimidate)|Impish|252 HP, 252 DEF, 4 SP.DEF|Glare, Stealth Rock, Dragon Tail, Earthquake|5 Matrices|
+|[Aromatisse](https://pixelmonmod.com/wiki/index.php?title=Aromatisse)|[Prankster](https://pixelmonmod.com/wiki/index.php?title=Prankster)|Bold|252 HP, 252 DEF, 4 SP.DEF|Glare, Moonblast, Wish, Calm Mind|6 Matrices|
+|[Golisopod](https://pixelmonmod.com/wiki/index.php?title=Golisopod)|[Regenerator](https://pixelmonmod.com/wiki/index.php?title=Regenerator)|Adamant|252 HP, 252 ATK, 4 DEF|U-Turn, Aqua Jet, Superpower, First Impression|7 Matrices|
