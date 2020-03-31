@@ -13,6 +13,12 @@ Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of
 
 Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|Katadreme|Shade_Drezin|
+|McConnell2111|
+
 ### Ice Rock
 Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glaceon. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
 
