@@ -20,3 +20,4 @@
 | ------------- | ------------- |--|--|--|--|
 |Torterra|Unburden|Adamant|76 HP, 252 ATK, 180 SPEED|Shell Smash, Stone Edge, Earthquake, Wood Hammer| 8 Matrices|
 |Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF, 4 SPEED|Recover, Spikes, Knock Off, Wil-o-Wisp|8 Matrices|
+|Archeops|Sand Force|Jolly|252 ATK, 252 SPEED, 4 SP.ATK|Stone Edge, Heat Wave, U-Turn, Earthquake|8 Matrices|
