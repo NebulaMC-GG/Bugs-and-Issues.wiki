@@ -23,14 +23,14 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 
 ### Normal Rewards (Level Limit 25)
 * Quake Badge
-* $10,000
+* ₽10,000
 * TM87 Bulldoze
 * Choice Scarf
 * Choice Band
 * Choice Specs
 
 ### Advanced Rewards (Level Limit 100)
-* $25,000
+* ₽25,000
 * TM26 Earthquake
 * Smooth Rock
 * Garchompite
