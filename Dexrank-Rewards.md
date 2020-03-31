@@ -13,7 +13,7 @@ Homes set: 3<br />
 
 ## Poke - 25 Pokemon
 ₽1000<br />
-Homes set:6<br />
+Homes set: 6<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
