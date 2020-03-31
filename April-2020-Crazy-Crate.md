@@ -18,6 +18,6 @@
 
 | **Pokémon** | **Ability** | **Nature** | **EV's** | **Moves** | **Cost** |
 | ------------- | ------------- |--|--|--|--|
-|Torterra|Unburden|Adamant|76 HP, 252 ATK, 180 SPEED|Shell Smash, Stone Edge, Earthquake, Wood Hammer| 8 Matrices|
-|Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF, 4 SPEED|Recover, Spikes, Knock Off, Wil-o-Wisp|8 Matrices|
-|Archeops|Sand Force|Jolly|252 ATK, 252 SPEED, 4 SP.ATK|Stone Edge, Heat Wave, U-Turn, Earthquake|8 Matrices|
+|[Torterra](https://pixelmonmod.com/wiki/index.php?title=Torterra)|[Unburden](https://pixelmonmod.com/wiki/index.php?title=Unburden)|Adamant|76 HP, 252 ATK, 180 SPEED|[Shell Smash](https://pixelmonmod.com/wiki/index.php?title=Shell_Smash), [Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge), [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake), [Wood Hammer](https://pixelmonmod.com/wiki/index.php?title=Wood_Hammer_(move))| 8 Matrices|
+|Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF, 4 SPEED|[Recover](https://pixelmonmod.com/wiki/index.php?title=Recover), [Spikes](https://pixelmonmod.com/wiki/index.php?title=Spikes), [Knock Off](https://pixelmonmod.com/wiki/index.php?title=Knock_Off), [Wil-o-Wisp](https://pixelmonmod.com/wiki/index.php?title=Will-O-Wisp)|8 Matrices|
+|Archeops|Sand Force|Jolly|252 ATK, 252 SPEED, 4 SP.ATK|[Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge), [Heat Wave](https://pixelmonmod.com/wiki/index.php?title=Heat_Wave), [U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn), [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)|8 Matrices|
