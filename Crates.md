@@ -282,7 +282,7 @@ This crate contains only decorative heads to spruce up your building!
 * 1x Lantern - Orange
 * 1x Lantern - Purple
 
-### Store Voucher (Available on [THE STORE](https://www.obliquemc.com/store#_))
+### Store Key Voucher (Available on [THE STORE](https://www.obliquemc.com/store#_))
 * 1x Poke Ball Edit Voucher
 * 1x Size Edit Voucher
 * 1x Particle Voucher
