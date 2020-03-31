@@ -34,6 +34,7 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 * TM26 Earthquake
 * Smooth Rock
 * Garchompite
+___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
