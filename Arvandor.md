@@ -17,6 +17,12 @@ Arvandor is home to the combo Bug and Rock type Gym, located towards the left si
 
 Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokemon are weak to Fighting, Ground, Steel, Grass and Water attacks. Keep that in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|P1TT|Rasseaxa|
+|miningmonk|
+
 ### NPCs 
 
 #### Move Tutor
