@@ -46,6 +46,7 @@ These will not be the only wild Pokemon you will see in Agni, but the following 
 * Smeargle - 1 SPEED EV
 * Mudbray - 1 ATTACK EV
 * Numel - 1 SPECIAL ATTACK EV
+___
 
 ### NPCs 
 
@@ -62,6 +63,7 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 |Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
 |Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
 |Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
+___
 
 ## Economy
 
