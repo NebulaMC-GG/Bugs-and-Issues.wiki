@@ -13,6 +13,12 @@ Tesla is home to the Poison/Flying type gym, located in the building with smoke 
 
 Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pokemon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
 
+### Gym Leaders
+|||
+|:--------:|:-------:|
+|OrangeSodaPop|TheDovahkiin74|
+|MaliciousMe|
+
 ## NPCs
 
 #### Move Tutor
