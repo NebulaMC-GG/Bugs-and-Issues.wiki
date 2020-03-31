@@ -1,3 +1,5 @@
+# Crates can be found in Nyr using **/warp crates**
+
 ### Quick Search
 * [Vote Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#vote-crate)
 * [Gold Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#gold-crate---5000)
