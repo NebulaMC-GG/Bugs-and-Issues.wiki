@@ -19,6 +19,19 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 |OrangeSodaPop|TheDovahkiin74|
 |MaliciousMe|
 
+### Normal Rewards (Level Limit 85)
+* Toxic Badge
+* ₽10,000
+* TM34 Sludge Wave
+* Air Balloon
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM62 Acrobatics
+* Power Herb
+* Charizardite Y
+___
+
 ## NPCs
 
 #### Move Tutor
@@ -33,6 +46,7 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 |Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 MB|
 |Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 MB|
 |Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 MB|
+___
 
 ### Pokémon Spawning
 * Growlithe - 1 ATTACK EV
@@ -40,6 +54,8 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 * Grimer - 1 HEALTH POINT EV
 * Pikachu - 1 SPEED EV
 * Raichu - 2 SPEED EV
+___
+
 ## Economy
 
 #### Tesla's Pokemart stock
