@@ -5,6 +5,7 @@
 * [**Installation Guide**](https://github.com/ObliqueNET/Terra/wiki/Pixelmon-Installation)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
+* [**Landlord Commands**](https://github.com/ObliqueNET/Terra/wiki/Landlord-Commands)
 * [**Guilds**](https://github.com/ObliqueNET/Terra/wiki/Guilds)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
 * [**Monthly Crazy Crates**](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates)
