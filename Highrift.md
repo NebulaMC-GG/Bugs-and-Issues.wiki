@@ -19,6 +19,20 @@ Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type 
 |ElementalMP|AdmiralCrunch|
 |KingAcidx|
 
+### Normal Rewards (Level Limit 95)
+* Legend Badge
+* ₽10,000
+* TM91 Flash Cannon
+* Shed Shell
+* Shiny Voucher
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM2 Dragon Claw
+* Red Card
+* Scizorite
+___
+
 ### NPCs 
 
 #### Move Tutor
@@ -36,11 +50,14 @@ Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type 
 |Outrage|Physical|Dragon|120|100%|The user rampages and attacks for two to three turns. The user then becomes confused.|4 MB|
 |Sky Attack|Physical|Flying|200|90%|A second-turn attack move where critical hits land more easily. This may also make the target flinch.|2 MB|
 |Tailwind|Status|Flying|--|--|The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns.|2 MB|
+___
 
 ### Pokémon Spawning
 * Persian - 2 SPEED EV
 * Togetic - 2 SPECIAL DEFENSE EV
 * Pineco - 1 DEFENSE EV
+___
+
 ## Economy
 
 #### Highrift's Pokemart stock
