@@ -26,7 +26,7 @@
 
 ## Heill
 * [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
-* [**Gyms**]
+* [**Gyms**](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms)
 
 ## Teams
 * [**Oxus Guild**](https://github.com/ObliqueNET/Terra/wiki/Oxus-Guild)
