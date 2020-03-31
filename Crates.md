@@ -1,4 +1,4 @@
-## Crates can be found in Nyr using **/warp crates**
+Crates can be found in Nyr using **/warp crates**
 
 ### Quick Search
 * [Vote Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#vote-crate)
