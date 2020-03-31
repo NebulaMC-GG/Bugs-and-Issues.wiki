@@ -6,7 +6,7 @@ Crates can be found in Nyr using **/warp crates**. Crazy Crates can be found nea
 * [Diamond Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#diamond-crate---10000)
 * [Heads Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#heads-crate---1000)
 * [Store Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#store-key-voucher-available-on-the-store)
-* Crazy Crate
+* [Crazy Crates](https://github.com/ObliqueNET/Terra/wiki/Crates#crazy-crates---2500)
 
 ### Vote Crate
 ([Click here to vote!](https://pixelmonservers.com/server/zEkxCpVX/vote))
