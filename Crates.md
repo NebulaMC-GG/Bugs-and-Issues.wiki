@@ -294,7 +294,7 @@ This crate contains only decorative heads to spruce up your building!
 * 1x Lantern - Purple
 
 ### Crazy Crates - ₽2,500
-Crazy Crate Pokémon are special competitive pokémon with perfect IV's and custom move sets. Crazy Pokémon comes with particles and a colored name. You can find each months set of Crazy Pokémon here.
+Crazy Crate Pokémon are special competitive pokémon with perfect IV's, custom move sets, full EV's, and good natures . Crazy Pokémon also come with particles and a colored name. You can find each months set of Crazy Pokémon here.
 
 * Golden Matrix
 * Pokepoop (Flint)
