@@ -12,7 +12,7 @@
 * [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Terra-Legend-Spawning)
 * [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
 
-## Vanha Towns
+## Vanha
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
 * [**Agni**](https://github.com/ObliqueNetwork/Terra/wiki/Agni)
 * [**Nogrod**](https://github.com/ObliqueNetwork/Terra/wiki/Nogrod)
