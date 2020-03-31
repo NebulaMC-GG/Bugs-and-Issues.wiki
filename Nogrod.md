@@ -20,7 +20,7 @@ Electric type Pokemon are only weak to Ground attacks. Keep this in mind when bu
 |MaliciousMe|Crofto|
 |Doughnutchicken|Katadreme|
 
-### Normal Rewards (Level Limit 45)
+### Normal Rewards (Level Limit 35)
 * Voltage Badge
 * ₽10,000
 * TM24 Thunderbolt
