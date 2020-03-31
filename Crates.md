@@ -5,8 +5,9 @@ Crates can be found in Nyr using **/warp crates**. Crazy Crates can be found nea
 * [Gold Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#gold-crate---5000)
 * [Diamond Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#diamond-crate---10000)
 * [Heads Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#heads-crate---1000)
-* [Store Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#store-key-voucher-available-on-the-store)
 * [Crazy Crates](https://github.com/ObliqueNET/Terra/wiki/Crates#crazy-crates---2500)
+* [Store Crate](https://github.com/ObliqueNET/Terra/wiki/Crates#store-key-voucher-available-on-the-store)
+
 
 ### Vote Crate
 ([Click here to vote!](https://pixelmonservers.com/server/zEkxCpVX/vote))
@@ -292,17 +293,6 @@ This crate contains only decorative heads to spruce up your building!
 * 1x Lantern - Orange
 * 1x Lantern - Purple
 
-### Store Key Voucher (Available on [THE STORE](https://www.obliquemc.com/store#_))
-* 1x Poke Ball Edit Voucher
-* 1x Size Edit Voucher
-* 1x Particle Voucher
-* 1x Shiny Up Voucher
-* 1x Poke Edit Pack (Contains all the above vouchers.)
-* 1x Texture Voucher
-* 1x Player Portal Voucher
-* 1x Custom NPC (Custom talking NPC to put in your bases)
-* 1x Statue Pack (Comes with 5 Pokemon Statues that you can move as you please.)
-
 ### Crazy Crates - ₽2,500
 Crazy Crate Pokémon are special competitive pokémon with perfect IV's and custom move sets. Crazy Pokémon comes with particles and a colored name. You can find each months set of Crazy Pokémon here.
 
@@ -318,3 +308,14 @@ Crazy Crate Pokémon are special competitive pokémon with perfect IV's and cust
 * Police Car*
 
 `* Decoration block.`
+
+### Store Key Voucher (Available on [THE STORE](https://www.obliquemc.com/store#_))
+* 1x Poke Ball Edit Voucher
+* 1x Size Edit Voucher
+* 1x Particle Voucher
+* 1x Shiny Up Voucher
+* 1x Poke Edit Pack (Contains all the above vouchers.)
+* 1x Texture Voucher
+* 1x Player Portal Voucher
+* 1x Custom NPC (Custom talking NPC to put in your bases)
+* 1x Statue Pack (Comes with 5 Pokemon Statues that you can move as you please.)
