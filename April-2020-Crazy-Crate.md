@@ -1,4 +1,4 @@
-**🡄 Back**
+**[🡄 Back](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates)**
 
 ### Tier 1 Pokémon
 
