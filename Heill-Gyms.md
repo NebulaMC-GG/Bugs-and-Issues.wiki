@@ -1,5 +1,6 @@
 ## Coldest Stone Gym
 ### Type: Ice
+Badge: Icicle Badge
 | **Gym Leaders** |
 |:--------:|
 |inncusouscoma|
@@ -9,6 +10,7 @@
 
 ## Resonating Terra
 ### Type: Ground
+Badge: Storm Badge
 | **Gym Leaders** |
 |:--------:|
 |BlueSolis|
@@ -20,6 +22,7 @@
 
 ## Sleeping Sting
 ### Type: Poison
+Badge: Toxic Badge
 | **Gym Leaders** |
 |:--------:|
 |BlueSolis|
@@ -29,6 +32,7 @@
 
 ## Endless Night Gym
 ### Type: Dark
+Badge: Mine Badge
 | **Gym Leaders** |
 |:--------:|
 |Dynaster|
@@ -41,6 +45,7 @@
 
 ## Time Lost Gym
 ### Type: Grass/Water
+Badge: Plant Badge
 | **Gym Leaders** |
 |:--------:|
 |BlueSolis|
@@ -51,6 +56,7 @@
 
 ## War Gym
 ### Type: Bug/Steel
+Badge: Bug Badge
 | **Gym Leaders** |
 |:--------:|
 |Notsensitive|
@@ -61,6 +67,7 @@
 
 ## Snapping Dragon Dojo
 ### Type: Fairy/Fighting
+Badge: Soul Badge
 | **Gym Leaders** |
 |:--------:|
 |PrinceLokiii|
@@ -70,6 +77,7 @@
 
 ## Final Flight Gym
 ### Type: Electric/Flying
+Badge: Bolt Badge
 | **Gym Leaders** |
 |:--------:|
 |Dynaster|
