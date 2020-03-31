@@ -21,6 +21,20 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 |Ranger17|miningmonk|
 |ElementalMP|AdmiralCrunch|
 
+### Normal Rewards (Level Limit 25)
+* Quake Badge
+* $10,000
+* TM87 Bulldoze
+* Choice Scarf
+* Choice Band
+* Choice Specs
+
+### Advanced Rewards (Level Limit 100)
+* $25,000
+* TM26 Earthquake
+* Smooth Rock
+* Garchompite
+
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 
