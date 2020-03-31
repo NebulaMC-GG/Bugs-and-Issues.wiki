@@ -20,6 +20,19 @@ Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in
 |Owski2002|McConnell2111|
 |Ikaro72|
 
+### Normal Rewards (Level Limit 25)
+* Fog Badge
+* ₽10,000
+* TM164 Dark Pulse
+* Focus Sash
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM12 Taunt
+* Flame Orb
+* Sharpedoite
+___
+
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 * Phanpy - 1 HEALTH POINT EV
@@ -27,6 +40,7 @@ These will not be the only wild Pokemon you will see in Kuan-Ti, but the followi
 * Makuhita - 1 HP EV
 * Golduck - 2 SPECIAL ATTACK EV
 * Ariados - 2 ATTACK EV
+___
 
 ### NPCs 
 
