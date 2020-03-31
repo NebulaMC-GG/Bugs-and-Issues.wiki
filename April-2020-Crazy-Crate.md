@@ -19,4 +19,4 @@
 | **Pokémon** | **Ability** | **Nature** | **EV's** | **Moves** | **Cost** |
 | ------------- | ------------- |--|--|--|--|
 |Torterra|Unburden|Adamant|76 HP, 252 ATK, 180 SPEED|Shell Smash, Stone Edge, Earthquake, Wood Hammer| 8 Matrices|
-|Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF|4 SPEED|Recover, Spikes, Knock Off, Wil-o-Wisp|8 Matrices|
+|Cofagrigus|Magic Bounce|Sassy|252 HP, 252 SP.DEF, 4 SPEED|Recover, Spikes, Knock Off, Wil-o-Wisp|8 Matrices|
