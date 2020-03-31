@@ -1,3 +1,5 @@
+### Oblique Gym Rules can be found [here](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules).
+
 ## Coldest Stone Gym
 ### Type: Ice
 Badge: Icicle Badge
