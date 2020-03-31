@@ -21,6 +21,19 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 |TheDovahkiin74|FibbiCrunch|
 |Rasgnarok|GundilfTheGreat|
 
+### Normal Rewards (Level Limit 55)
+* Rain Badge
+* ₽10,000
+* TM55 Scald
+* Life Orb
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* HM07 Waterfall
+* Damp Rock
+* Swampertite
+___
+
 ### NPCs 
 #### Move Tutor
 169, 97, -558
@@ -33,6 +46,7 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 |Liquidation|Physical|Water|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 MB|
 |Water Pledge|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 MB|
 |Water Pulse|Special|Water|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 MB|
+___
 
 ### Pokémon Spawning
 * Tentcool - 1 SPECIAL DEFENSE EV
@@ -42,6 +56,7 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 * Pansear - 1 SPEED EV
 * Pansage - 1 SPEED EV
 * Panpour - 1 SPEED EV
+___
 ## Economy
 
 #### Ione's Pokemart stock
