@@ -1,6 +1,14 @@
 # **Player Commands**
     When a player first joins Oblique Terra, they start as the Premier Rank, with it comes the basic commands. Here is a list of the commands, along with a description and shortcut commands.
 
+## Quick Search
+* [Teleportation](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#teleportation)
+* [Economy](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#economy)
+* [Messaging and Mail](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#messaging-and-mail)
+* [Grief Prevention](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#grief-prevention)
+* [Feature](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#features)
+* [Gyms](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#gyms)
+
 ## **Teleportation**
 * /tpa [username]
 
