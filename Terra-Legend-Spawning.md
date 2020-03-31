@@ -1,3 +1,5 @@
+### These spawns are custom to the Oblique Server and do not match the spawn locations on the official wiki.
+
 | **Legend** | **Biome** | **Time** | **Spawn Type** | **Conditions** |
 | ------------- | ------------- |--|--|--|
 |Arceus|Plains|Night|Land||
