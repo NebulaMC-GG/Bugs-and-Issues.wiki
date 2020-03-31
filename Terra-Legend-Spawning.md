@@ -18,7 +18,7 @@
 |[Giratina](https://pixelmonmod.com/wiki/index.php?title=Giratina)|Hell (Nether)|Night|Land||
 |[Groudon](https://pixelmonmod.com/wiki/index.php?title=Groudon)|Desert|Day|Land|Clear Weather|
 |[Heatran](https://pixelmonmod.com/wiki/index.php?title=Heatran)|Mesa|Day|Underground|Near Lava, Max Y=50|
-|[Ho-Oh](https://pixelmonmod.com/wiki/index.php?title=Ho-Oh)Mesa Plateau|Day|Air||
+|[Ho-Oh]|(https://pixelmonmod.com/wiki/index.php?title=Ho-Oh)Mesa Plateau|Day|Air||
 |[Hoopa](https://pixelmonmod.com/wiki/index.php?title=Hoopa)|Desert|Night|Land||
 |[Jirachi](https://pixelmonmod.com/wiki/index.php?title=Jirachi)|Extreme Hills - All|Night|Land||
 |[Keldeo](https://pixelmonmod.com/wiki/index.php?title=Keldeo)|River|Day|Land||
