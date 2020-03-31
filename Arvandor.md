@@ -23,6 +23,19 @@ Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokem
 |P1TT|Rasseaxa|
 |miningmonk|
 
+### Normal Rewards (Level Limit 75)
+* Bug Badge
+* ₽10,000
+* TM89 U-Turn
+* Leftovers
+
+### Advanced Rewards (Level Limit 100)
+* ₽25,000
+* TM71 Stone Edge
+* Sitrus Berry
+* Beedrillite
+___
+
 ### NPCs 
 
 #### Move Tutor
@@ -39,12 +52,14 @@ Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokem
 |Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
 |Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
 |Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
+___
 
 ### Pokémon Spawning
 * Paras - 1 ATTACK EV
 * Skiddo - 1 HEALTH POINT EV
 * Sunflora - 2 SPECIAL ATTACK EV
 * Ponyta - 1 SPEED EV
+___
 
 ## Economy
 
