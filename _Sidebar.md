@@ -7,6 +7,7 @@
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 * [**Guilds**](https://github.com/ObliqueNET/Terra/wiki/Guilds)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
+* [Monthly Crazy Crates](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 * [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Terra-Legend-Spawning)
