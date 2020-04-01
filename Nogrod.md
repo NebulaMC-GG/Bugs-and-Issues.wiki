@@ -27,7 +27,7 @@ Electric type pokémon are only weak to Ground attacks. Keep this in mind when b
 * [Assault Vest](https://pixelmonmod.com/wiki/index.php?title=Assault_Vest)
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * [Volt Switch](https://pixelmonmod.com/wiki/index.php?title=Volt_Switch)
 * [Rocky Helmet](https://pixelmonmod.com/wiki/index.php?title=Rocky_Helmet)
 * Manectite
