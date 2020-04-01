@@ -134,7 +134,7 @@ Homes set: 21<br />
 |:--------:|:-------:|
 |Dragon Skull| 1 |
 |[Elytra](https://pixelmonmod.com/wiki/index.php?title=Elytra)| 1 |
-|https://pixelmonmod.com/wiki/index.php?title=Master_Ball| 3 |
+|[Master Ball](https://pixelmonmod.com/wiki/index.php?title=Master_Ball)| 3 |
 |[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 100 |
 |[Park Ball](https://pixelmonmod.com/wiki/index.php?title=Park_Ball)| 2 |
 |Nether Star| 1 |
