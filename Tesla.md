@@ -21,12 +21,12 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 
 ### Normal Rewards (Level Limit 85)
 * Toxic Badge
-* ₽10,000
+* ₽14,000
 * TM34 Sludge Wave
 * Air Balloon
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * TM62 Acrobatics
 * Power Herb
 * Charizardite Y
