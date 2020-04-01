@@ -28,7 +28,7 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 * Life Orb
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * HM07 Waterfall
 * Damp Rock
 * Gyaradosite
