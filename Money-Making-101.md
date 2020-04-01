@@ -1,9 +1,9 @@
-So you've just joined the server, but now you've already spent all that sweet, sweet starter cash, right? Well, lucky for you this page exists to tell you exactly how to grind up more dosh to fund your server takeover! The server economy is mainly focused around selling Pokemon drops or Pokeloot items, and as such there are several ways to obtain them. The list below details just a few of them.
+So you've just joined the server, but now you've already spent all that sweet, sweet starter cash, right? Well, lucky for you this page exists to tell you exactly how to grind up more dosh to fund your server takeover! The server economy is mainly focused around selling Pokémon drops or Pokéloot items, and as such there are several ways to obtain them. The list below details just a few of them.
 
-### EV Spawners (or wild Pokemon)
-As previously mentioned, Pokemon drops are the prime income source intended for the server. However, not all drops can be easily sold. The server prioritizes items that can't be easily farmed on their own, sorry melon collectors. Several Pokemon spawners have been placed around spawn to aid in EV Training and as components of quests. These can also be used to grind for money, as they all drop items that can be sold directly to the store. While the price might not be as high as for items found from rare Pokemon, the steady flow of Pokemon makes them the best choice to grind out money from drops. 
+### EV Spawners (or wild Pokémon)
+As previously mentioned, Pokémon drops are the prime income source intended for the server. However, not all drops can be easily sold. The server prioritizes items that can't be easily farmed on their own, sorry melon collectors. Several Pokémon spawners have been placed around spawn to aid in EV Training and as components of quests. These can also be used to grind for money, as they all drop items that can be sold directly to the store. While the price might not be as high as for items found from rare Pokémon, the steady flow of Pokémon makes them the best choice to grind out money from drops. 
 
-Pokemon Drop Pricing:
+Pokémon Drop Pricing:
 
 * Amethyst Block - 20
 * Beef - 20
@@ -40,8 +40,8 @@ Pokemon Drop Pricing:
 * Sapphire Block - 20
 * Slimeball - 11
 * Spider Eye - 20
-### Poke Loot
-You'll notice that there's... quite a lot of Poke Loot on the server as well! Players are encouraged to go out and explore, finding those loots in the process. Nearly all undesired items can be sold back to the shop. Here's a list of all the items the shop buys, minus the TMs.
+### Poké Loot
+You'll notice that there's... quite a lot of Poké Loot on the server as well! Players are encouraged to go out and explore, finding those loots in the process. Nearly all undesired items can be sold back to the shop. Here's a list of all the items the shop buys, minus the TMs.
 
 * Ability Capsule - 500
 * Absorb Bulb - 100
@@ -282,7 +282,7 @@ You obtain extra crate key rewards at 7, 14, 21 and 30 votes as well, the reward
 You'll find a wide variety of trainers along the routes of spawn! They vary in level from the weak to the strong, and they all pay out the same amount! You can battle them once per minecraft day, and the amulet coin/luck incense will double the payout of every individual trainer. Additionally, the Battle Frontier has a set of Trainers that may be battled once per day. They pay out an astounding $500 per battle, and you may use amulet coins to increase that to a whopping 1k each. However, beware! Some of these trainers are quite skilled and will take an excellent battler to beat. For information on how to reach the Battle Frontier, please see the EV Training page.
 
 ### Dexranking!
-You'll also receive quite a bit of money for filling up your Pokedex. You can see an exact break down of rewards for this under the Dexrank page.
+You'll also receive quite a bit of money for filling up your Pokédex. You can see an exact break down of rewards for this under the Dexrank page.
 
 ### Gyms
 The Gyms will also pay out a significant amount for beating them. You can see the exact rewards by using /Gyms in game.
