@@ -17,7 +17,7 @@ Poison type Pokemon are weak against Ground and Psychic attacks. Flying type Pok
 |||
 |:--------:|:-------:|
 |OrangeSodaPop|TheDovahkiin74|
-|MaliciousMe|
+|MaliciousMe|Ranger17|
 
 ### Normal Rewards (Level Limit 85)
 * Toxic Badge
