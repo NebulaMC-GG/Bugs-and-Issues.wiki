@@ -21,15 +21,15 @@ Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon 
 
 ### Normal Rewards (Level Limit 65)
 * Relic Badge
-* ₽10,000
+* ₽12,000
 * TM30 Shadow Ball
 * Choice Scarf
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * TM61 Will-o-Wisp
 * Weakness Policy
-* Sablenite
+* Banettite
 ___
 
 ### Ice Rock
