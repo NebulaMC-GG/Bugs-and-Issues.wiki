@@ -25,14 +25,14 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 ***
 
 ### Pokémon Spawning
-* Slowpoke - 1 HEALTH POINT EV
-* Yanma - 1 SPEED EV
-* Magikarp - 1 SPEED EV
-* Ratatta - 1 SPEED EV
-* Oddish - 1 SPECIAL ATTACK EV
-* Caterpie - 1 HEALTH POINT EV
-* Weedle - 1 SPEED EV
-* Murkrow - 1 SPEED EV
+* [Slowpoke](https://pixelmonmod.com/wiki/index.php?title=Slowpoke) - 1 HEALTH POINT EV
+* [Yanma](https://pixelmonmod.com/wiki/index.php?title=Yanma) - 1 SPEED EV
+* [Magikarp](https://pixelmonmod.com/wiki/index.php?title=Magikarp) - 1 SPEED EV
+* [Rattata](https://pixelmonmod.com/wiki/index.php?title=Rattata) - 1 SPEED EV
+* [Oddish](https://pixelmonmod.com/wiki/index.php?title=Oddish) - 1 SPECIAL ATTACK EV
+* [Caterpie](https://pixelmonmod.com/wiki/index.php?title=Caterpie) - 1 HEALTH POINT EV
+* [Weedle](https://pixelmonmod.com/wiki/index.php?title=Weedle) - 1 SPEED EV
+* [Murkrow](https://pixelmonmod.com/wiki/index.php?title=Murkrow) - 1 SPEED EV
 
 ***
 
@@ -48,15 +48,15 @@ The shop's five vendors are a General Pokemart, a TM shop, a machines shop, an e
 #### Nyr's General Pokemart Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
-|Great Ball| ₽100    |
-|Ultra Ball| ₽175    |
-| Nest Ball| ₽100    |
-|   Potion | ₽25     |
-|Super Potion| ₽50 |
-|   Hyper Potion|₽100|
-|   Full Heal|₽100|
-|   Revive|₽250|
+| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
+| [Nest Ball](https://pixelmonmod.com/wiki/index.php?title=Nest_Ball)| ₽100    |
+|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
+|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
+|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
+|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
+|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
 |   Jungle Logs|₽10|
 |   Nametag|₽100|
 |   Soul Badge|₽750|
@@ -70,18 +70,18 @@ The Machines Vendor sells of of the basic machines players might want for their 
 #### Nyr's Machines Shop Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Healer| ₽750     |
-|PC| ₽750    |
-|Trade Machine| ₽750|
-| Mechanical Anvil| ₽1000|
-| Movement Plate| ₽500|
-|   Fossil Cleaner| ₽500|
-|Fossil Machine| ₽1000|
-|   Washing Machine|₽1500|
-|   Fan|₽1500|
-|   Mower|₽1500|
-|   Fridge|₽1500|
-|   Ranch|₽2000|
+| [Healer](https://pixelmonmod.com/wiki/index.php?title=Healer)| ₽750     |
+|[PC](https://pixelmonmod.com/wiki/index.php?title=PC)| ₽750    |
+|[Trade Machine](https://pixelmonmod.com/wiki/index.php?title=Trade_Machine)| ₽750|
+| [Mechanical Anvil](https://pixelmonmod.com/wiki/index.php?title=Mechanical_Anvil)| ₽1000|
+| [Movement Plate](https://pixelmonmod.com/wiki/index.php?title=Movement_Plate)| ₽500|
+|   [Fossil Cleaner](https://pixelmonmod.com/wiki/index.php?title=Fossil_Cleaner)| ₽500|
+|[Fossil Machine](https://pixelmonmod.com/wiki/index.php?title=Fossil_Machine)| ₽1000|
+|   [Washing Machine](https://pixelmonmod.com/wiki/index.php?title=Washing_Machine)|₽1500|
+|   [Fan](https://pixelmonmod.com/wiki/index.php?title=Fan)|₽1500|
+|   [Mower](https://pixelmonmod.com/wiki/index.php?title=Mower)|₽1500|
+|   [Fridge](https://pixelmonmod.com/wiki/index.php?title=Fridge)|₽1500|
+|   [Ranch Block](https://pixelmonmod.com/wiki/index.php?title=Ranch_Block)|₽2000|
 
 #### Evolution Vendor
 
