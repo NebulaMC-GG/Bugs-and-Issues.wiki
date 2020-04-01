@@ -72,8 +72,8 @@ Arvandor's Pokémart resides in the first floor of one of the stilted buildings 
 | [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
 |[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
 |[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| Moon Ball| ₽100  |
-| Love Ball| ₽100    |
+| [Moon Ball](https://pixelmonmod.com/wiki/index.php?title=Moon_Ball)| ₽100  |
+| [Love Ball](https://pixelmonmod.com/wiki/index.php?title=Love_Ball)| ₽100    |
 |   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
 |[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
 |   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
