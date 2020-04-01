@@ -1,5 +1,15 @@
 ### Oblique Gym Rules can be found [here](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules).
 
+### Quick Search
+* [Coldest Stone Gym (Ice)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#coldest-stone-gym)
+* [Resonating Terra (Ground)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#resonating-terra)
+* [Sleeping Sting (Poison)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#sleeping-sting)
+* [Endless Night Gym (Dark)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#endless-night-gym)
+* [Time Lost Gym (Grass/Water)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#time-lost-gym)
+* [War Gym (Bug/Steel)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#war-gym)
+* [Snapping Dragon Dojo (Fairy/Fighting)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#snapping-dragon-dojo)
+* [Final Flight Gym (Electric/Flying)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#final-flight-gym)
+
 ## Coldest Stone Gym
 ### Type: Ice
 Location: Southeast of Bastion; 194, 149, 18
