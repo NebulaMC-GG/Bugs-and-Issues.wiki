@@ -13,9 +13,9 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 ## Notable Features
 
 ### Bug/Rock Gym
-Arvandor is home to the combo Bug and Rock type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokemon will all be level 70. Challenger's Pokemon may be up to level 75. A player must also have the Rain Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Poison/Flying Gym in Tesla.
+Arvandor is home to the combo Bug and Rock type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Rain Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Poison/Flying Gym in Tesla.
 
-Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokemon are weak to Fighting, Ground, Steel, Grass and Water attacks. Keep that in mind when building a team to take on the gym.
+Bug type Pokémon are weak against Flying, Fire and Rock attacks. Rock type Pokémon are weak to Fighting, Ground, Steel, Grass and Water attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -26,13 +26,13 @@ Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokem
 ### Normal Rewards (Level Limit 75)
 * Bug Badge
 * ₽13,000
-* TM89 U-Turn
-* Leftovers
+* [U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn)
+* [Leftovers](https://pixelmonmod.com/wiki/index.php?title=Leftovers)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* TM71 Stone Edge
-* Sitrus Berry
+* [Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge)
+* [Sitrus Berry](https://pixelmonmod.com/wiki/index.php?title=Sitrus_Berry)
 * Beedrillite
 ___
 
@@ -55,21 +55,21 @@ ___
 ___
 
 ### Pokémon Spawning
-* Paras - 1 ATTACK EV
-* Skiddo - 1 HEALTH POINT EV
-* Sunflora - 2 SPECIAL ATTACK EV
-* Ponyta - 1 SPEED EV
+* [Paras](https://pixelmonmod.com/wiki/index.php?title=Paras) - 1 ATTACK EV
+* [Skiddo](https://pixelmonmod.com/wiki/index.php?title=Skiddo) - 1 HEALTH POINT EV
+* [Sunflora](https://pixelmonmod.com/wiki/index.php?title=Sunflora) - 2 SPECIAL ATTACK EV
+* [Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta) - 1 SPEED EV
 ___
 
 ## Economy
 
-### Arvandor's Pokemart
-Arvandor's Pokemart resides in the first floor of one of the stilted buildings near the giant chasm at the center of Arvandor.
+### Arvandor's Pokémart
+Arvandor's Pokémart resides in the first floor of one of the stilted buildings near the giant chasm at the center of Arvandor.
 
-#### Arvandor's Pokemart stock
+#### Arvandor's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+| Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Moon Ball| ₽100  |
@@ -106,7 +106,7 @@ A small florist has opened up directly off the main road of Arvandor.
 |   Podzol|₽25|
 
 ### Arvandor Farmer
-A local farmer has entered a deal with the local Pokemart, selling his produce out of the same building as the standard wares.
+A local farmer has entered a deal with the local Pokémart, selling his produce out of the same building as the standard wares.
 
 #### Farmer's Stock
 | **Item** |**Price**|
