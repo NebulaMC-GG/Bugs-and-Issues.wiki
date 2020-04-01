@@ -297,7 +297,7 @@ This crate contains only decorative heads to spruce up your building!
 Crazy Crate Pokémon are special competitive pokémon with perfect IV's, custom move sets, full EV's, and good natures . Crazy Pokémon also come with particles and a colored name. You can find each months set of Crazy Pokémon [here](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates).
 
 * Golden Matrix
-* Pokepoop (Flint)
+* Poképoop (Flint)
 * Taxi*
 * Ambulance*
 * Firetruck*
