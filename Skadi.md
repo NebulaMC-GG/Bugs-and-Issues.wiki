@@ -1,5 +1,5 @@
 # Lore
-This small town is all that’s left of the once proud Kingdom of Skadara. The Skadarians, lead by their soon to be King, Menisis the Founder, established their town around a lake in the far north. At the time this lake sat between iron rich mountains and lush fields. For years the town prospered, and later grew into a small but powerful city state. It’s Trainers, who they dubbed Knights, roamed the lands removing threats be they Human or Pokemon in nature.
+This small town is all that’s left of the once proud Kingdom of Skadara. The Skadarians, lead by their soon to be King, Menisis the Founder, established their town around a lake in the far north. At the time this lake sat between iron rich mountains and lush fields. For years the town prospered, and later grew into a small but powerful city state. It’s Trainers, who they dubbed Knights, roamed the lands removing threats be they Human or Pokémon in nature.
 Then came the war of the three birds. Skadara took the brunt of this war as the majority of it’s destructive fighting was fought on their land. Nearly all vegetation was burnt to cinders and ground became crusted with ice. The war had an awful impact on the land and people, it changed the climate of the region forever. In their most desperate hour their current King, King Menius the Noble, sacrificed himself and a legion of loyal knights to trap Articuno. Thus scaring off the other two bird and ending the war. However, the cost was great. Without their king, land, or knights, the city state fell into ruin. Today it is a former shell of itself.
 ##### Coordinates: 460, 72, -960
 
@@ -9,9 +9,9 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ## Notable Features
 
 ### Ghost Gym
-Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of the northern lake. The gym's Pokemon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Bug/Rock Gym in Arvandor.
+Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Bug/Rock Gym in Arvandor.
 
-Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
+Ghost type Pokémon are weak against Dark and Ghost attacks. Normal type Pokémon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -22,13 +22,13 @@ Ghost type Pokemon are weak against Dark and Ghost attacks. Normal type Pokemon 
 ### Normal Rewards (Level Limit 65)
 * Relic Badge
 * ₽12,000
-* TM30 Shadow Ball
-* Choice Scarf
+* [TM30 Shadow Ball](https://pixelmonmod.com/wiki/index.php?title=Shadow_Ball)
+* [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* TM61 Will-o-Wisp
-* Weakness Policy
+* [Will-o-Wisp](https://pixelmonmod.com/wiki/index.php?title=Will-O-Wisp)
+* [Weakness Policy](https://pixelmonmod.com/wiki/index.php?title=Weakness_Policy)
 * Banettite
 ___
 
@@ -57,18 +57,18 @@ ___
 ___
 
 ### Pokémon Spawning
-* Mareep - 1 SPECIAL ATTACK EV
-* Swinub - 1 ATTACK EV
-* Spheal - 1 HEALTH POINT EV
-* Zubat - 1 SPEED EV
-* Golbat - 2 SPEED EVS
+* [Mareep](https://pixelmonmod.com/wiki/index.php?title=Mareep) - 1 SPECIAL ATTACK EV
+* [Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub) - 1 ATTACK EV
+* [Spheal](https://pixelmonmod.com/wiki/index.php?title=Spheal) - 1 HEALTH POINT EV
+* [Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat) - 1 SPEED EV
+* [Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat) - 2 SPEED EVS
 ___
 ## Economy
 
-#### Skadi's Pokemart stock
+#### Skadi's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+| Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Dusk Ball| ₽200|
