@@ -48,26 +48,26 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 #### E4's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poké Ball| ₽50     |
-|Great Ball| ₽100    |
-|Ultra Ball| ₽175    |
-|   Potion | ₽25     |
-|Super Potion| ₽50 |
-|   Hyper Potion|₽100|
-|   Full Heal|₽100|
-|   Revive|₽250|
-|   TM78: Bulldoze|₽3000|
-|   TM26: Earthquake|₽7500|
-|   TM80: Rock Slide|₽5000|
-|   TM71: Stone Edge|₽5000|
-|   TM158: Drain Punch|₽5000|
-|   TM52: Focus Blast|₽7500|
-|   TM75: Swords Dance|₽3000|
-|   TM55: Scald|₽7500|
-|   TM30: Shadow Ball|₽5000|
-|   TM169: Dazzling Gleam|₽7500|
-|   TM164: Dark Pulse|₽5000|
-|   TM34: Sludge Wave|₽7500|
-|   TM62: Acrobatics|₽5000|
-|   TM91: Flash Cannon|₽7500|
-|   TM169: Dragon Claw|₽7500|
+| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
+|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
+|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
+|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
+|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
+|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
+|   [Bulldoze](https://pixelmonmod.com/wiki/index.php?title=Bulldoze)|₽3000|
+|   [TM26 Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)|₽7500|
+|   [TM80 Rock Slide](https://pixelmonmod.com/wiki/index.php?title=Rock_Slide)|₽5000|
+|   [TM71 Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge)|₽5000|
+|   [TM158 Drain Punch](https://pixelmonmod.com/wiki/index.php?title=Drain_Punch)|₽5000|
+|   [TM52 Focus Blast](https://pixelmonmod.com/wiki/index.php?title=Focus_Blast)|₽7500|
+|   [TM75 Swords Dance](https://pixelmonmod.com/wiki/index.php?title=Swords_Dance)|₽3000|
+|   [TM55 Scald](https://pixelmonmod.com/wiki/index.php?title=Scald)|₽7500|
+|   [TM30 Shadow Ball](https://pixelmonmod.com/wiki/index.php?title=Shadow_Ball)|₽5000|
+|   [TM169 Dazzling Gleam](https://pixelmonmod.com/wiki/index.php?title=Dazzling_Gleam)|₽7500|
+|   [TM164 Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)|₽5000|
+|   [TM34 Sludge Wave](https://pixelmonmod.com/wiki/index.php?title=Sludge_Wave)|₽7500|
+|   [TM62 Acrobatics](https://pixelmonmod.com/wiki/index.php?title=Acrobatics)|₽5000|
+|   [TM91 Flash Cannon](https://pixelmonmod.com/wiki/index.php?title=Flash_Cannon)|₽7500|
+|   [TM02 Dragon Claw](https://pixelmonmod.com/wiki/index.php?title=Dragon_Claw)|₽7500|
