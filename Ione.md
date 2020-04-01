@@ -10,9 +10,9 @@ With a central water pump in the middle of the town, flowing all the way down fr
 Formerly sitting atop the gleaming ocean, the council of Ione have decided on a more defensive formation for their new location. Built based on the stairs, connecting stairways were built between each level to ensure that the stairways may be removed to segregate the threat based on height.
 
 ### Water Gym
-Ione is home to the water type gym, located at the top edge of town. The gym's Pokemon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Normal Gym in Skadi.
+Ione is home to the water type gym, located at the top edge of town. The gym's Pokémon will all be level 60. Challenger's Pokémon may be up to level 65. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Normal Gym in Skadi.
 
-Water type Pokemon are weak against Grass and Electric attacks. Keep that in mind when building a team to take on the gym.
+Water type Pokémon are weak against Grass and Electric attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -24,13 +24,13 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
 * ₽11,000
-* TM55 Scald
-* Life Orb
+* [TM55 Scald](https://pixelmonmod.com/wiki/index.php?title=Scald)
+* [Life Orb](https://pixelmonmod.com/wiki/index.php?title=Life_Orb)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* HM07 Waterfall
-* Damp Rock
+* [HM07 Waterfall](https://pixelmonmod.com/wiki/index.php?title=Waterfall)
+* [Damp Rock](https://pixelmonmod.com/wiki/index.php?title=Damp_Rock)
 * Gyaradosite
 ___
 
@@ -49,20 +49,20 @@ ___
 ___
 
 ### Pokémon Spawning
-* Tentcool - 1 SPECIAL DEFENSE EV
-* Marill - 2 HEALTH POINT EV
-* Poliwag - 1 SPEED EV
-* Lotad - 1 SPECIAL DEFENSE EV
-* Pansear - 1 SPEED EV
-* Pansage - 1 SPEED EV
-* Panpour - 1 SPEED EV
+* [Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool) - 1 SPECIAL DEFENSE EV
+* [Marill](https://pixelmonmod.com/wiki/index.php?title=Marill) - 2 HEALTH POINT EV
+* [Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag) - 1 SPEED EV
+* [Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad) - 1 SPECIAL DEFENSE EV
+* [Pansear](https://pixelmonmod.com/wiki/index.php?title=Pansear) - 1 SPEED EV
+* [Pansage](https://pixelmonmod.com/wiki/index.php?title=Pansage) - 1 SPEED EV
+* [Panpour](https://pixelmonmod.com/wiki/index.php?title=Panpour) - 1 SPEED EV
 ___
 ## Economy
 
-#### Ione's Pokemart stock
+#### Ione's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+| Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Dive Ball| ₽100  |
