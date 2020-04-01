@@ -23,13 +23,13 @@ Electric type Pokemon are only weak to Ground attacks. Keep this in mind when bu
 ### Normal Rewards (Level Limit 35)
 * Voltage Badge
 * ₽10,000
-* TM24 Thunderbolt
-* Assult Vest
+* [TM24 Thunderbolt](https://pixelmonmod.com/wiki/index.php?title=Thunderbolt)
+* [Assault Vest](https://pixelmonmod.com/wiki/index.php?title=Assault_Vest)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽25,000
-* TM72 Volt Switch
-* Rocky Helmet
+* [Volt Switch](https://pixelmonmod.com/wiki/index.php?title=Volt_Switch)
+* [Rocky Helmet](https://pixelmonmod.com/wiki/index.php?title=Rocky_Helmet)
 * Manectite
 ___
 
@@ -53,19 +53,19 @@ These will not be the only wild Pokemon you will see in Nogrod, but the followin
 
 On the surface you can expect to encounter the following Pokemon:
 
-* Hitmontop - 2 SPECIAL DEFENSE EV
-* Solrock - 2 ATTACK EV
-* Sentret- 1 ATTACK EV
+* [Hitmontop](https://pixelmonmod.com/wiki/index.php?title=Hitmontop) - 2 SPECIAL DEFENSE EV
+* [Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock) - 2 ATTACK EV
+* [Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)- 1 ATTACK EV
 
 If you venture into the mine shafts beneath the city you will find more Pokemon. The mines can be accessed from the cave side of the city. The following Pokemon inhabit the mines:
 
-* Aron  - 1 DEFENSE EV
-* Lairon - 2 DEFENSE EV
-* Whismur- 1 HP EV
-* Lunatone - 2 SPECIAL ATTACK EV
-* Larvitar- 1 Attack EV
-* Boldore - 1 Attack EV, 1 DEFENSE EV
-* Diglett - 1 Speed EV
+* [Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)  - 1 DEFENSE EV
+* [Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon) - 2 DEFENSE EV
+* [Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)- 1 HP EV
+* [Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone) - 2 SPECIAL ATTACK EV
+* [Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)- 1 Attack EV
+* [Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore) - 1 Attack EV, 1 DEFENSE EV
+* [Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett) - 1 Speed EV
 ___
 
 ## Economy
@@ -76,7 +76,7 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 #### Nogrod's Pokemart Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+|Poke Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Heavy Ball| ₽100|
