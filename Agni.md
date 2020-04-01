@@ -1,6 +1,6 @@
 # Lore
-Once a simple oasis used as a camping site for ore hauling caravans, this ‘Jewel of the Desert’ has grown into a sprawling town. Traditionally, it is the first gym town trainers encounter on their journey, making the gym leaders here to be the busiest of their kind. However, they are also known for their words of wisdom and helpful tips that last throughout a trainer’s career. Formerly, the Gym was based around Fire type Pokemon. This has changed recently, however, the old tradition of guarding the Everlasting Flame beneath the gym is still carried out by former Fire gym leaders.
-Centered on the oasis waters, the town consists of an Inn and several stores. The Gym is located on the North edge of town near the PokeCenter. Recently, there has been a discovery of ruins within the town. As of this writing they are still being excavated and studied.
+Once a simple oasis used as a camping site for ore hauling caravans, this ‘Jewel of the Desert’ has grown into a sprawling town. Traditionally, it is the first gym town trainers encounter on their journey, making the gym leaders here to be the busiest of their kind. However, they are also known for their words of wisdom and helpful tips that last throughout a trainer’s career. Formerly, the Gym was based around Fire type pokémon. This has changed recently, however, the old tradition of guarding the Everlasting Flame beneath the gym is still carried out by former Fire gym leaders.
+Centered on the oasis waters, the town consists of an Inn and several stores. The Gym is located on the North edge of town near the PokéCenter. Recently, there has been a discovery of ruins within the town. As of this writing they are still being excavated and studied.
 ##### Coordinates: -625, 40, -50
 
 ### Unique Areas
@@ -10,9 +10,9 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ## Notable Features
 
 ### Ground Gym
-Agni is home to the ground type Gym, located in the north of the town. The gym's Pokemon will all be level 20. Challenger's pokemon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Electric Gym in Nogrod.
+Agni is home to the ground type Gym, located in the north of the town. The gym's pokémon will all be level 20. Challenger's pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Electric Gym in Nogrod.
 
-Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind when building a team to take on the gym.
+Ground pokémon are weak against Ice, Water, and Grass attacks. Keep that in mind when building a team to take on the gym.
 ### Gym Leaders:
 
 |||
@@ -37,7 +37,7 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 ___
 
 ### Pokémon Spawning
-These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
+These will not be the only wild pokémon you will see in Agni, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of. 
 
 * [Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok) - 2 ATTACK EV
 * [Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin) - 2 SPEED EV
@@ -68,10 +68,10 @@ ___
 ## Economy
 
 
-### Agni Pokemart
-Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone. This shop's specialty Poke'balls are the Repeat Ball and the Fast Ball.
+### Agni Pokémart
+Agni's Pokémart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone. This shop's specialty Poké Balls are the Repeat Ball and the Fast Ball.
 
-#### Agni's Pokemart stock
+#### Agni's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
 | Poke Ball| ₽50     |
@@ -100,7 +100,7 @@ Agni's Pokemart is located on the east side of the town. The 'Agni Inn' is locat
 |   Blaze Rod|₽100|
 
 ### Bakery
-A bakery is located in the back section of the eastern Pokemart.
+A bakery is located in the back section of the eastern Pokémart.
 
 #### Bakery Stock
 | **Item** |**Price**|
