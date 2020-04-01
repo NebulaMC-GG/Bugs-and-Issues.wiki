@@ -9,15 +9,15 @@ Homes set: 3<br />
 |Enchanted Stone Axe| 1    |
 |Enchanted Stone Shovel| 1    |
 |Potion| 10  |
-|Pokeball| 25     |
+|Poké ball| 25     |
 
-## Poke - 25 Pokemon
+## Poké - 25 Pokemon
 ₽1000<br />
 Homes set: 6<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Pokeball| 16 |
+|Poké ball| 16 |
 |Rare Candy| 3 |
 |Exp Share| 1 |
 |Badge Case| 1 |
@@ -33,7 +33,7 @@ Homes set: 9<br />
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Great Ball| 16 |
-|Poke Ball| 16 |
+|Poké Ball| 16 |
 |Net Ball| 16 |
 |New Running Shoes| 1 |
 |Exp. Share| 2 |
@@ -147,11 +147,11 @@ ___
 # Recurring Kits
 These kits can be redeemed once per week. They aren't intended to be a huge reward, but a little extra something to help you out on the way. You are able to redeem the one that matches your current Dexrank.
 
-## PokeWeekly
+## PokéWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Poke Ball|8|
+|Poké Ball|8|
 |Rare Candy|1|
 
 ## GreatWeekly
