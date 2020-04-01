@@ -19,7 +19,6 @@ Electric type pokémon are only weak to Ground attacks. Keep this in mind when b
 |:--------:|:-------:|
 |MaliciousMe|Crofto|
 |Doughnutchicken|Katadreme|
-|OrangeSodaPop||
 
 ### Normal Rewards (Level Limit 35)
 * Voltage Badge
