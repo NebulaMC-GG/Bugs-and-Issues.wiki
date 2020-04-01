@@ -1,5 +1,5 @@
 # Lore
-Located in the Iron rich mountains, Nogrod was founded as a mining operation to fill the needs of warriors still fighting monsters in Heill, a function it still fulfills today. This town sports the second gym that a trainer encounters on their journey. After swapping between rock and steel typing, they finally decided on electric type while moving towards a cleaner future for their town. The majority of the town is underground in a vast cavern left behind by the former miners in search for precious resources. Along with the Gym, Nogrod houses a lively pub within its cavernous depths. Most of the town’s shops and Pokecenter are topside for the convenience of passing travelers.
+Located in the Iron rich mountains, Nogrod was founded as a mining operation to fill the needs of warriors still fighting monsters in Heill, a function it still fulfills today. This town sports the second gym that a trainer encounters on their journey. After swapping between rock and steel typing, they finally decided on electric type while moving towards a cleaner future for their town. The majority of the town is underground in a vast cavern left behind by the former miners in search for precious resources. Along with the Gym, Nogrod houses a lively pub within its cavernous depths. Most of the town’s shops and Pokécenter are topside for the convenience of passing travelers.
 ##### Coordinates: -660, 110, -710
 
 ### Unique Areas
@@ -10,9 +10,9 @@ A mountainous town dictated by a large series of underground caves. The cavernou
 ## Notable Features
  
 ### Electric Gym
-Nogrod is home to the Electric type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokemon will all be level 30. Challenger's Pokemon may be up to level 35. A player must also have the Quake Badge from Agni's gym to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will receive the blank Badge, which is needed to challenge the Dark Gym in Kuan-Ti.
+Nogrod is home to the Electric type gym, located on the north wall of the large, open cave on the east side of the city. The gym's pokémon will all be level 30. Challenger's pokémon may be up to level 35. A player must also have the Quake Badge from Agni's gym to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will receive the blank Badge, which is needed to challenge the Dark Gym in Kuan-Ti.
 
-Electric type Pokemon are only weak to Ground attacks. Keep this in mind when building a team to take on the gym.
+Electric type pokémon are only weak to Ground attacks. Keep this in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -49,15 +49,15 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 ___
 
 ### Pokémon Spawning
-These will not be the only wild Pokemon you will see in Nogrod, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
+These will not be the only wild pokémon you will see in Nogrod, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of.
 
-On the surface you can expect to encounter the following Pokemon:
+On the surface you can expect to encounter the following pokémon:
 
 * [Hitmontop](https://pixelmonmod.com/wiki/index.php?title=Hitmontop) - 2 SPECIAL DEFENSE EV
 * [Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock) - 2 ATTACK EV
 * [Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)- 1 ATTACK EV
 
-If you venture into the mine shafts beneath the city you will find more Pokemon. The mines can be accessed from the cave side of the city. The following Pokemon inhabit the mines:
+If you venture into the mine shafts beneath the city you will find more pokémon. The mines can be accessed from the cave side of the city. The following pokémon inhabit the mines:
 
 * [Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)  - 1 DEFENSE EV
 * [Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon) - 2 DEFENSE EV
@@ -71,12 +71,12 @@ ___
 ## Economy
 
 
-### Nogrod Pokemart
-Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart in Nogrod, however, has an identical selection of items. The Pokemart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
-#### Nogrod's Pokemart Stock
+### Nogrod Pokémart
+Nogrod has several Pokémarts dotted around its vast cave systems. Each Pokémart in Nogrod, however, has an identical selection of items. The Pokémart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
+#### Nogrod's Pokémart Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-|Poke Ball| ₽50     |
+|Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Heavy Ball| ₽100|
@@ -96,7 +96,7 @@ Nogrod has several pokemarts dotted around its vast cave systems. Each Pokemart 
 |   Coal|₽5|
 
 ### Gem Seller
-A miner has taken up residence in the surface Pokemart, selling various gems and sparkly things mined from the city.
+A miner has taken up residence in the surface Pokémart, selling various gems and sparkly things mined from the city.
 
 #### Gem Seller's Stock
 | **Item** |**Price**|
