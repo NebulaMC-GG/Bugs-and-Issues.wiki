@@ -2,7 +2,7 @@
 
 ## Coldest Stone Gym
 ### Type: Ice
-Badge: Icicle Badge
+Location: East of Bastion; 194, 149, 18
 
 Level Limit: 40
 | **Gym Leaders** |
