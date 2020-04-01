@@ -11,7 +11,7 @@ Homes set: 3<br />
 |Potion| 10  |
 |Poké ball| 25     |
 
-## Poké - 25 Pokemon
+## Poké - 25 Pokémon
 ₽1000<br />
 Homes set: 6<br />
 
@@ -26,7 +26,7 @@ Homes set: 6<br />
 |Healer| 1 |
 |Apricorns| 16 of each |
 
-## Great - 75 Pokemon
+## Great - 75 Pokémon
 ₽2500<br />
 Homes set: 9<br />
 
@@ -44,7 +44,7 @@ Homes set: 9<br />
 |Old Amber| 1 |
 |Mechanical Anvil| 3 |
 
-## Ultra - 150 Pokemon
+## Ultra - 150 Pokémon
 ₽5000<br />
 Homes set: 12<br />
 
@@ -64,7 +64,7 @@ Homes set: 12<br />
 |Good Rod| 1 |
 |Ranch Block| 3 |
 
-## Dusk- 275 Pokemon
+## Dusk- 275 Pokémon
 ₽7500<br />
 Homes set: 15<br />
 
@@ -84,7 +84,7 @@ Homes set: 15<br />
 
 
 
-## Dream - 425 Pokemon
+## Dream - 425 Pokémon
 ₽10000<br />
 Homes set: 18<br />
 
@@ -103,7 +103,7 @@ Homes set: 18<br />
 |Dawn Stone| 1 |
 |Silver Bottlecap| 1 |
 
-## Beast - 600 Pokemon
+## Beast - 600 Pokémon
 ₽ 15000<br />
 Homes set: 21<br />
 
@@ -126,7 +126,7 @@ Homes set: 21<br />
 |Event Tutor Voucher| 1 |
 |Silver Bottlecap| 3 |
 
-## Master - 809 Pokemon
+## Master - 809 Pokémon
 ₽25000<br />
 Homes set: 21<br />
 
@@ -159,7 +159,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Great Ball|8|
-|Poke Ball|4|
+|Poké Ball|4|
 |Rare Candy|2|
 
 ## UltraWeekly
