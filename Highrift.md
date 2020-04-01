@@ -21,16 +21,16 @@ Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type 
 
 ### Normal Rewards (Level Limit 95)
 * Legend Badge
-* ₽10,000
+* ₽15,000
 * TM91 Flash Cannon
 * Shed Shell
 * Shiny Voucher
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * TM2 Dragon Claw
 * Red Card
-* Scizorite
+* Charizardite X
 ___
 
 ### NPCs 
