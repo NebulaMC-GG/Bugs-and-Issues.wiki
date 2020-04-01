@@ -43,12 +43,12 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 ## Economy
 
 
-### E4 Pokemart
+### E4 Pokémart
 
-#### E4's Pokemart stock
+#### E4's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+| Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 |   Potion | ₽25     |
