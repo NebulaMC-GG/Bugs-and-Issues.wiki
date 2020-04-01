@@ -150,73 +150,70 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Poke Ball|8|
+|Rare Candy|1|
 
 ## GreatWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Great Ball|8|
+|Poke Ball|4|
+|Rare Candy|2|
 
 ## UltraWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Ultra Ball|8|
+|Great Ball|4|
+|Rare Candy|4|
+|Shiny Lure|1|
+|HA Lure|1|
 
 ## DuskWeekly
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Dusk Ball|8|
+|Ultra Ball|4|
+|Rare Candy|8|
+|Shiny Lure|1|
+|HA Lure|1|
+|Silver Hourglass|3|
 
 ## DreamWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Ultra Ball|8|
+|Dusk Ball|8|
+|Level Ball|8|
+|Rare Candy|8|
+|Shiny Lure|1|
+|HA Lure|1|
+|Silver Hourglass|5|
 
 ## BeastWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
+|Ultra Ball|16|
+|Dusk Ball|16|
+|Level Ball|16|
+|Rare Candy|12|
+|Strong Shiny Lure|1|
+|Strong HA Lure|1|
+|Gold Hourglass|3|
 
 ## MasterWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|||
-|||
-|||
-|||
-|||
-|||
+|Ultra Ball|32|
+|Dusk Ball|32|
+|Level Ball|16|
+|Quick Ball|16|
+|Rare Candy|16|
+|Strong Shiny Lure|1|
+|Strong HA Lure|1|
+|Gold Hourglass|5|
