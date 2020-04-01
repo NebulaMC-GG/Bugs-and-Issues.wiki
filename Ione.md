@@ -23,7 +23,7 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
-* ₽10,000
+* ₽11,000
 * TM55 Scald
 * Life Orb
 
@@ -31,7 +31,7 @@ Water type Pokemon are weak against Grass and Electric attacks. Keep that in min
 * ₽25,000
 * HM07 Waterfall
 * Damp Rock
-* Swampertite
+* Gyaradosite
 ___
 
 ### NPCs 
