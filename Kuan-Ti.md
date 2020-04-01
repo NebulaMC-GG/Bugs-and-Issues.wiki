@@ -66,16 +66,16 @@ Like other towns, Kuan-ti has more than one Pokémart each with an identical sto
 #### Kuan-Ti's Pokemart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
-|Great Ball| ₽100    |
-|Ultra Ball| ₽175    |
-| Safari Ball| ₽100  |
-| Premier Ball| ₽50   |
-|   Potion | ₽25     |
-|Super Potion| ₽50 |
-|   Hyper Potion|₽100|
-|   Full Heal|₽100|
-|   Revive|₽250|
+| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
+| [Safari Ball](https://pixelmonmod.com/wiki/index.php?title=Safari_Ball)| ₽100  |
+| [Premier Ball](https://pixelmonmod.com/wiki/index.php?title=Premier_Ball)| ₽50   |
+|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
+|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
+|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
+|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
+|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
 |   Acacia Logs|₽10|
 |   Stone Bricks|₽5|
 |   Mossy Stone Brick |₽10|
