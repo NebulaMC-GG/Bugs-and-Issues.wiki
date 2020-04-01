@@ -14,6 +14,9 @@ Level Limit: 40
 
 ### Rewards
 * Icicle Badge
+* ₽3,000
+* [TM14 Blizzard](https://pixelmonmod.com/wiki/index.php?title=Blizzard)
+* [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 ___
 
 ## Resonating Terra
@@ -32,6 +35,9 @@ Level Limit: 50
 
 ### Rewards
 * Storm Badge
+* ₽5,000
+* [TM26 Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
+* [Air Balloon](https://pixelmonmod.com/wiki/index.php?title=Air_Balloon)
 ___
 
 ## Sleeping Sting
@@ -48,6 +54,9 @@ Level Limit: 60
 
 ### Rewards
 * Toxic Badge
+* ₽8,000
+* [TM06 Toxic](https://pixelmonmod.com/wiki/index.php?title=Toxic)
+* [Black Sludge](https://pixelmonmod.com/wiki/index.php?title=Black_Sludge)
 ___
 
 ## Endless Night Gym
@@ -67,6 +76,9 @@ Level Limit: 70
 
 ### Rewards
 * Mine Badge
+* ₽10,000
+* [Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
+* [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
 ___
 
 ## Time Lost Gym
@@ -84,6 +96,9 @@ Level Limit: 75
 
 ### Rewards
 * Plant Badge
+* ₽12,000
+* [TM18 Rain Dance](https://pixelmonmod.com/wiki/index.php?title=Rain_Dance)
+* [Damp Rock](https://pixelmonmod.com/wiki/index.php?title=Damp_Rock)
 ___
 
 ## War Gym
@@ -101,6 +116,9 @@ Level Limit: 85
 
 ### Rewards
 * Bug Badge
+* ₽15,000
+* [X-Scissor](https://pixelmonmod.com/wiki/index.php?title=X-Scissor)
+* [Leftovers](https://pixelmonmod.com/wiki/index.php?title=Leftovers)
 ___
 
 ## Snapping Dragon Dojo
@@ -117,6 +135,9 @@ Level Limit: 95
 
 ### Rewards
 * Soul Badge
+* ₽18,000
+* [TM158 Drain Punch](https://pixelmonmod.com/wiki/index.php?title=Drain_Punch)
+* [Life Orb](https://pixelmonmod.com/wiki/index.php?title=Life_Orb)
 ___
 
 ## Final Flight Gym
@@ -134,3 +155,9 @@ Level Limit: 100
 
 ### Rewards
 * Bolt Badge
+* ₽20,000
+* [Thunderbolt](https://pixelmonmod.com/wiki/index.php?title=Thunderbolt)
+* [Rocky Helmet](https://pixelmonmod.com/wiki/index.php?title=Rocky_Helmet)
+* Shiny Voucher
+* Size Voucher
+* Particle Voucher
