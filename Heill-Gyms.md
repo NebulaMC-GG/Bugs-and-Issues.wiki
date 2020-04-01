@@ -54,7 +54,7 @@ ___
 
 ## Sleeping Sting
 ### Type: Poison
-Location: South of Bastion; -57, 30, 30
+Location: South of Bastion; -84, 45, 88
 
 Level Limit: 60
 | **Gym Leaders** |
