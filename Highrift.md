@@ -63,16 +63,16 @@ ___
 #### Highrift's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poké Ball| ₽50     |
-|Great Ball| ₽100    |
-|Ultra Ball| ₽175    |
-| Heal Ball| ₽100  |
-| Luxury Ball| ₽50    |
-|   Potion | ₽25     |
-|Super Potion| ₽50 |
-|   Hyper Potion|₽100|
-|   Full Heal|₽100|
-|   Revive|₽250|
+| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
+| [Heal Ball](https://pixelmonmod.com/wiki/index.php?title=Heal_Ball)| ₽100  |
+| [Luxury Ball](https://pixelmonmod.com/wiki/index.php?title=Luxury_Ball)| ₽50    |
+|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
+|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
+|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
+|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
+|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
 |   White Wool|₽10|
 |   Glowstone|₽50|
 |   Bookshelves|₽40|
