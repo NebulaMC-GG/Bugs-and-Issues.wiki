@@ -30,7 +30,7 @@ Ground pokémon are weak against Ice, Water, and Grass attacks. Keep that in min
 * [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
 * [Smooth Rock](https://pixelmonmod.com/wiki/index.php?title=Smooth_Rock)
 * Garchompite
