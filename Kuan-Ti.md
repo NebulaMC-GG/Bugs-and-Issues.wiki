@@ -22,15 +22,15 @@ Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this i
 
 ### Normal Rewards (Level Limit 45)
 * Fog Badge
-* ₽10,000
+* ₽9,000
 * [Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
 * [Focus Sash](https://pixelmonmod.com/wiki/index.php?title=Focus_Sash)
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * [Taunt](https://pixelmonmod.com/wiki/index.php?title=Taunt)
 * [Flame Orb](https://pixelmonmod.com/wiki/index.php?title=Flame_Orb)
-* Sharpedoite
+* Sablenite
 ___
 
 ### Pokémon Spawning
