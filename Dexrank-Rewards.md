@@ -180,7 +180,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|8|
 |Shiny Lure|1|
 |HA Lure|1|
-|Silver Hourglass|3|
+|[Silver Hourglass](https://pixelmonmod.com/wiki/index.php?title=Isi%27s_Silver_Hourglass)|3|
 
 ## DreamWeekly
 
