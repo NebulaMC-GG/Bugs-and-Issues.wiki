@@ -23,7 +23,7 @@ Ground pokémon are weak against Ice, Water, and Grass attacks. Keep that in min
 
 ### Normal Rewards (Level Limit 25)
 * Quake Badge
-* ₽10,000
+* ₽5,000
 * [TM87 Bulldoze](https://pixelmonmod.com/wiki/index.php?title=Bulldoze)
 * [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 * [Choice Band](https://pixelmonmod.com/wiki/index.php?title=Choice_Band)
