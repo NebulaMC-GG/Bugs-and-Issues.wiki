@@ -83,7 +83,7 @@ The Machines Vendor sells of of the basic machines players might want for their 
 |   [Fridge](https://pixelmonmod.com/wiki/index.php?title=Fridge)|₽1500|
 |   [Ranch Block](https://pixelmonmod.com/wiki/index.php?title=Ranch_Block)|₽2000|
 
-#### Evolution Vendor
+### Evolution Vendor
 
 #### Evolution Vendor's Stock
 | **Item** |**Price**|
@@ -107,7 +107,7 @@ The Machines Vendor sells of of the basic machines players might want for their 
 |Reaper Cloth|₽2500|
 |Megastones|₽7500|
 
-#### Crystal Vendor
+### Crystal Vendor
 
 #### Crystal Vendor's Stock
 | **Item** |**Price**|
