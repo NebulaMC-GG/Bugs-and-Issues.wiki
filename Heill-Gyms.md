@@ -103,7 +103,7 @@ ___
 
 ## War Gym
 ### Type: Bug/Steel
-Location:
+Location: South of Bastion; -21, 153, 75
 
 Level Limit: 85
 | **Gym Leaders** |
