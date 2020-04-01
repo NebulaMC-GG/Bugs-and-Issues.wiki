@@ -74,16 +74,16 @@ Agni's Pokémart is located on the east side of the town. The 'Agni Inn' is loca
 #### Agni's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
-|Great Ball| ₽100    |
-|Ultra Ball| ₽175    |
-| Repeat Ball| ₽175  |
-| Fast Ball| ₽100    |
-|   Potion | ₽25     |
-|Super Potion| ₽50 |
-|   Hyper Potion|₽100|
-|   Full Heal|₽100|
-|   Revive|₽250|
+| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
+| [Repeat Ball](https://pixelmonmod.com/wiki/index.php?title=Repeat_Ball)| ₽175  |
+| [Fast Ball](https://pixelmonmod.com/wiki/index.php?title=Fast_Ball)| ₽100    |
+|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
+|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
+|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
+|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
+|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
 |   Sand|₽15|
 |   Sandstone|₽15|
 |   Chiseled Sandstone|₽15|
