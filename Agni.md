@@ -24,28 +24,28 @@ Ground Pokemon are weak against Ice, Water, and Grass attacks. Keep that in mind
 ### Normal Rewards (Level Limit 25)
 * Quake Badge
 * ₽10,000
-* TM87 Bulldoze
-* Choice Scarf
-* Choice Band
-* Choice Specs
+* [TM87 Bulldoze](https://pixelmonmod.com/wiki/index.php?title=Bulldoze)
+* [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
+* [Choice Band](https://pixelmonmod.com/wiki/index.php?title=Choice_Band)
+* [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽25,000
-* TM26 Earthquake
-* Smooth Rock
+* [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
+* [Smooth Rock](https://pixelmonmod.com/wiki/index.php?title=Smooth_Rock)
 * Garchompite
 ___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Agni, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
 
-* Arbok - 2 ATTACK EV
-* Basculin - 2 SPEED EV
-* Sandslash - 2 DEFENSE EV
-* Aipom - 1 SPEED EV
-* Smeargle - 1 SPEED EV
-* Mudbray - 1 ATTACK EV
-* Numel - 1 SPECIAL ATTACK EV
+* [Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok) - 2 ATTACK EV
+* [Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin) - 2 SPEED EV
+* [Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash) - 2 DEFENSE EV
+* [Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom) - 1 SPEED EV
+* [Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle) - 1 SPEED EV
+* [Mudbray](https://pixelmonmod.com/wiki/index.php?title=Mudbray) - 1 ATTACK EV
+* [Numel](https://pixelmonmod.com/wiki/index.php?title=Numel) - 1 SPECIAL ATTACK EV
 ___
 
 ### NPCs 
