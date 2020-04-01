@@ -5,14 +5,14 @@ Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
 ##### Coordinates: -445, 65, -1275
 
 ### Unique Areas
-KuanTi, sitting on an Extreme Hills biome perched by an ocean, the architecture and bright colors of this town shows off its many features such as, a bright cherry tree in the middle of town, lanterns strung across the town buildings, winding paths leading to the buildings, and relaxing hot springs
+Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture and bright colors of this town shows off its many features such as, a bright cherry tree in the middle of town, lanterns strung across the town buildings, winding paths leading to the buildings, and relaxing hot springs
 
 ## Notable Features
 
 ### Dark Gym
-Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokemon may be up to level 45. A player must also have the Blank Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Water Gym in Ione.
+Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokemon will all be level 40. Challenger's Pokémon may be up to level 45. A player must also have the Blank Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Water Gym in Ione.
 
-Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
+Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -23,23 +23,23 @@ Dark type Pokemon are weak against Bug, Fairy and Fighting attacks. Keep this in
 ### Normal Rewards (Level Limit 45)
 * Fog Badge
 * ₽10,000
-* TM164 Dark Pulse
-* Focus Sash
+* [Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
+* [Focus Sash](https://pixelmonmod.com/wiki/index.php?title=Focus_Sash)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽25,000
-* TM12 Taunt
-* Flame Orb
+* [Taunt](https://pixelmonmod.com/wiki/index.php?title=Taunt)
+* [Flame Orb](https://pixelmonmod.com/wiki/index.php?title=Flame_Orb)
 * Sharpedoite
 ___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
-* Phanpy - 1 HEALTH POINT EV
-* Machop - 1 ATTACK EV
-* Makuhita - 1 HP EV
-* Golduck - 2 SPECIAL ATTACK EV
-* Ariados - 2 ATTACK EV
+* [Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy) - 1 HEALTH POINT EV
+* [Machop](https://pixelmonmod.com/wiki/index.php?title=Machop) - 1 ATTACK EV
+* [Makuhita](https://pixelmonmod.com/wiki/index.php?title=Makuhita) - 1 HP EV
+* [Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck) - 2 SPECIAL ATTACK EV
+* [Ariados](https://pixelmonmod.com/wiki/index.php?title=Ariados) - 2 ATTACK EV
 ___
 
 ### NPCs 
@@ -60,8 +60,8 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 
 ## Economy
 
-### Kuan-ti Pokemart
-Like other towns, Kuan-ti has more than one Pokemart each with an identical stock. These shops are particularly notable for selling the Shiny Stone. This shop's specialty Poke'balls are the Premier Ball and the Safari Ball.
+### Kuan-ti Pokémart
+Like other towns, Kuan-ti has more than one Pokémart each with an identical stock. These shops are particularly notable for selling the Shiny Stone. This shop's specialty Poké Balls are the Premier Ball and the Safari Ball.
 
 #### Kuan-Ti's Pokemart stock
 | **Item** |**Price**|
