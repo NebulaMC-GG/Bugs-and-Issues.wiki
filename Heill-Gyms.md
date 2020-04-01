@@ -2,7 +2,7 @@
 
 ## Coldest Stone Gym
 ### Type: Ice
-Location: East of Bastion; 194, 149, 18
+Location: Southeast of Bastion; 194, 149, 18
 
 Level Limit: 40
 | **Gym Leaders** |
@@ -21,7 +21,7 @@ ___
 
 ## Resonating Terra
 ### Type: Ground
-Location: 
+Location: Southeast of Bastion; 55, 42 52
 
 Level Limit: 50
 | **Gym Leaders** |
@@ -42,7 +42,7 @@ ___
 
 ## Sleeping Sting
 ### Type: Poison
-Location:
+Location: South of Bastion; -57, 30, 30
 
 Level Limit: 60
 | **Gym Leaders** |
@@ -61,7 +61,7 @@ ___
 
 ## Endless Night Gym
 ### Type: Dark
-Location:
+Location: Southeast of Bastion; 149, 96, 176
 
 Level Limit: 70
 | **Gym Leaders** |
@@ -83,7 +83,7 @@ ___
 
 ## Time Lost Gym
 ### Type: Grass/Water
-Location:
+Location: Northwest of Bastion; -62, 58, -175
 
 Level Limit: 75
 | **Gym Leaders** |
@@ -123,7 +123,7 @@ ___
 
 ## Snapping Dragon Dojo
 ### Type: Fairy/Fighting
-Location:
+Location: East of Bastion; 163, 57, -66
 
 Level Limit: 95
 | **Gym Leaders** |
@@ -142,7 +142,7 @@ ___
 
 ## Final Flight Gym
 ### Type: Electric/Flying
-Location:
+Location: Northeast of Bastion; 123, 45, -240
 
 Level Limit: 100
 | **Gym Leaders** |
