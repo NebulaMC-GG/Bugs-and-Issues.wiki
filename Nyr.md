@@ -1,7 +1,7 @@
 # Lore
 Nyr is the home where battle weary humans first crossed over into this realm. Because of this, it is the traditional starting point in most trainer’s careers. Discovered over a century ago by a young woman, the town is named in her honor and name.
-Nyr has grown to encompass all the nearby islands within its grasp. The main island has a large tree in its center. This is known to be where most trainers start on their path. Nearby islands have also been converted to help these new trainers, as they provide the inhabitants with many adventurous tales. With a bustling PokeCenter and Marts dotting the islands, it greets the trainers with open arms.
-Here you will find a wide variety Pokemon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokemon to roam freely, just another reason it is the perfect place for new trainers.
+Nyr has grown to encompass all the nearby islands within its grasp. The main island has a large tree in its center. This is known to be where most trainers start on their path. Nearby islands have also been converted to help these new trainers, as they provide the inhabitants with many adventurous tales. With a bustling PokéCenter and Marts dotting the islands, it greets the trainers with open arms.
+Here you will find a wide variety Pokémon species. The island caretakers tend to chase off any older pokes that want to make the island their home. This has allowed younger and unevolved Pokémon to roam freely, just another reason it is the perfect place for new trainers.
 ##### Coordinates: -130, 95, -300
 
 ### Unique Areas
@@ -9,14 +9,14 @@ A lush series of connected islands dotted with trees and sandy beaches, Nyr is h
 ***
 
 ## Notable Features
-Nyr offers fair mix of low level pokemon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
+Nyr offers fair mix of low level Pokémon, and is possibly the closest warp to a selection of healers, trade machines, and PCs as the command '/spawn' will place you just a few blocks away from these facilities. This makes it a popular area to trade and heal Pokemon.
 
 ***
 
 ### Unique NPCs 
 
 #### Move Relearner
-There is a Move Relearner at the very top of Nyr's Pokecenter, located on an island the the south-east of the main spawn island. This NPC will allow you to teach a pokemon any move from its lean set that it is at or above the appropriate level for, regardless of rather or not that particular pokemon ever had the move.
+There is a Move Relearner at the very top of Nyr's Pokécenter, located on an island the the south-east of the main spawn island. This NPC will allow you to teach a Pokémon any move from its lean set that it is at or above the appropriate level for, regardless of rather or not that particular Pokémon ever had the move.
 
 Using the command '/warp pokecenter' will put you inside the building, on the ground floor, the NPC is located at the top of the spiral staircase.
 
@@ -41,11 +41,11 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 
 
 ### Nyr Shops
-Like all towns Nyr features a Pokemart and several other shops. The majority of these can be found in a small bazaar next to /warp crates.
+Like all towns Nyr features a Pokémart and several other shops. The majority of these can be found in a small bazaar next to /warp crates.
 
-The shop's five vendors are a General Pokemart, a TM shop, a machines shop, an evolution shop, and a z-crystal shop.
+The shop's five vendors are a General Pokémart, a TM shop, a machines shop, an evolution shop, and a z-crystal shop.
 
-#### Nyr's General Pokemart Stock
+#### Nyr's General Pokémart Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
 | [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
@@ -88,29 +88,29 @@ The Machines Vendor sells of of the basic machines players might want for their 
 #### Evolution Vendor's Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-|Sachet| ₽2500|
-|Whipped Dream| ₽2500|
-|Metal Coat| ₽2500|
-|Prism Scale| ₽2500|
-|Dubious Disc| ₽2500|
-|Protector| ₽2500|
-|Electirizer|₽2500|
-|Magmarizer|₽2500|
-|King's Rock|₽2500|
-|Upgrade|₽2500|
-|Razor Fang|₽2500|
-|Razor Claw|₽2500|
-|Dragon Scale|₽2500|
-|Deep Sea Scale|₽2500|
-|Deep Sea Tooth|₽2500|
-|Oval Stone|₽2500|
-|Reaper Cloth|₽2500|
-|Megastones|₽7500|
+|[Sachet](https://pixelmonmod.com/wiki/index.php?title=Sachet)| ₽2500|
+|[Whipped Dream](https://pixelmonmod.com/wiki/index.php?title=Whipped_Dream)| ₽2500|
+|[Metal Coat](https://pixelmonmod.com/wiki/index.php?title=Metal_Coat)| ₽2500|
+|[Prism Scale](https://pixelmonmod.com/wiki/index.php?title=Prism_Scale)| ₽2500|
+|[Dubious Disc](https://pixelmonmod.com/wiki/index.php?title=Dubious_Disc)| ₽2500|
+|[Protector](https://pixelmonmod.com/wiki/index.php?title=Protector)| ₽2500|
+|[Electirizer](https://pixelmonmod.com/wiki/index.php?title=Electirizer)|₽2500|
+|[Magmarizer](https://pixelmonmod.com/wiki/index.php?title=Magmarizer)|₽2500|
+|[King's Rock](https://pixelmonmod.com/wiki/index.php?title=King%27s_Rock)|₽2500|
+|[Up-Grade](https://pixelmonmod.com/wiki/index.php?title=Up-Grade)|₽2500|
+|[Razor Fang](https://pixelmonmod.com/wiki/index.php?title=Razor_Fang)|₽2500|
+|[Razor Claw](https://pixelmonmod.com/wiki/index.php?title=Razor_Claw)|₽2500|
+|[Dragon Scale](https://pixelmonmod.com/wiki/index.php?title=Dragon_Scale)|₽2500|
+|[Deep Sea Scale](https://pixelmonmod.com/wiki/index.php?title=Deep_Sea_Scale)|₽2500|
+|[Deep Sea Tooth](https://pixelmonmod.com/wiki/index.php?title=Deep_Sea_Tooth)|₽2500|
+|[Oval Stone](https://pixelmonmod.com/wiki/index.php?title=Oval_Stone)|₽2500|
+|[Reaper Cloth](https://pixelmonmod.com/wiki/index.php?title=Reaper_Cloth)|₽2500|
+|[Mega Stones](https://pixelmonmod.com/wiki/index.php?title=Mega_Stone)|₽7500|
 
 ### Crystal Vendor
 
 #### Crystal Vendor's Stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-|Type Based Z-Crystal| ₽7500|
-|Pokemon Based Z-Crystal| ₽12500|
+|[Type Based Z-Crystal](https://pixelmonmod.com/wiki/index.php?title=Z-Crystals)| ₽7500|
+|[Pokémon Based Z-Crystal](https://pixelmonmod.com/wiki/index.php?title=Z-Crystals)| ₽12500|
