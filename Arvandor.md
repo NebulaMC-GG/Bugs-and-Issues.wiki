@@ -25,12 +25,12 @@ Bug type Pokemon are weak against Flying, Fire and Rock attacks. Rock type Pokem
 
 ### Normal Rewards (Level Limit 75)
 * Bug Badge
-* ₽10,000
+* ₽13,000
 * TM89 U-Turn
 * Leftovers
 
 ### Advanced Rewards (Level Limit 100)
-* ₽25,000
+* ₽20,000
 * TM71 Stone Edge
 * Sitrus Berry
 * Beedrillite
