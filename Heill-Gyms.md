@@ -18,7 +18,7 @@ ___
 
 ## Resonating Terra
 ### Type: Ground
-Badge: Storm Badge
+Location: 
 
 Level Limit: 50
 | **Gym Leaders** |
@@ -29,11 +29,14 @@ Level Limit: 50
 |ProfAwesome100|
 |RudolfShmitler|
 |lolsikinz|
+
+### Rewards
+* Storm Badge
 ___
 
 ## Sleeping Sting
 ### Type: Poison
-Badge: Toxic Badge
+Location:
 
 Level Limit: 60
 | **Gym Leaders** |
@@ -42,11 +45,14 @@ Level Limit: 60
 |Kirikoz|
 |lolsikinz|
 |pokeman508|
+
+### Rewards
+* Toxic Badge
 ___
 
 ## Endless Night Gym
 ### Type: Dark
-Badge: Mine Badge
+Location:
 
 Level Limit: 70
 | **Gym Leaders** |
@@ -58,11 +64,14 @@ Level Limit: 70
 |PrinceLokiii|
 |McConnel2111|
 |pokeman508|
+
+### Rewards
+* Mine Badge
 ___
 
 ## Time Lost Gym
 ### Type: Grass/Water
-Badge: Plant Badge
+Location:
 
 Level Limit: 75
 | **Gym Leaders** |
@@ -72,11 +81,14 @@ Level Limit: 75
 |OrangeSodaPop|
 |Kirikoz|
 |ShayminBoi|
+
+### Rewards
+* Plant Badge
 ___
 
 ## War Gym
 ### Type: Bug/Steel
-Badge: Bug Badge
+Location:
 
 Level Limit: 85
 | **Gym Leaders** |
@@ -86,11 +98,14 @@ Level Limit: 85
 |OrangeSodaPop|
 |RudolfShmitler|
 |pokeman508|
+
+### Rewards
+* Bug Badge
 ___
 
 ## Snapping Dragon Dojo
 ### Type: Fairy/Fighting
-Badge: Soul Badge
+Location:
 
 Level Limit: 95
 | **Gym Leaders** |
@@ -99,11 +114,14 @@ Level Limit: 95
 |McConnell2111|
 |Notsensitive|
 |Katadreme|
+
+### Rewards
+* Soul Badge
 ___
 
 ## Final Flight Gym
 ### Type: Electric/Flying
-Badge: Bolt Badge
+Location:
 
 Level Limit: 100
 | **Gym Leaders** |
@@ -113,3 +131,6 @@ Level Limit: 100
 |OrangeSodaPop|
 |ShayminBoi|
 |Sudhi|
+
+### Rewards
+* Bolt Badge
