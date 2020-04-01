@@ -142,3 +142,81 @@ Homes set: 21<br />
 |Mind Badge| 32 |
 |Random Shiny!| 1 |
 |Mending Book| 3 |
+
+# Recurring Kits
+These kits can be redeemed once per week. They aren't intended to be a huge reward, but a little extra something to help you out on the way. You are able to redeem the one that matches your current Dexrank.
+
+## PokeWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
+
+## GreatWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
+
+## UltraWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
+
+## DuskWeekly
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
+
+## DreamWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
+
+## BeastWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+
+## MasterWeekly
+
+| **Item** |**Amount**|
+|:--------:|:-------:|
+|||
+|||
+|||
+|||
+|||
+|||
