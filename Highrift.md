@@ -9,9 +9,9 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 ## Notable Features
 
 ### Dragon/Steel Gym
-Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokemon will all be level 90. Challenger's Pokemon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
+Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokémon will all be level 90. Challenger's Pokémon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
 
-Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokemon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
+Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokémon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |||
@@ -22,14 +22,14 @@ Dragon type Pokemon are weak against Dragon, Ice, and Fairy attacks. Steel type 
 ### Normal Rewards (Level Limit 95)
 * Legend Badge
 * ₽15,000
-* TM91 Flash Cannon
-* Shed Shell
+* [TM91 Flash Cannon](https://pixelmonmod.com/wiki/index.php?title=Flash_Cannon)
+* [Shed Shell](https://pixelmonmod.com/wiki/index.php?title=Shed_Shell)
 * Shiny Voucher
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* TM2 Dragon Claw
-* Red Card
+* [Dragon Claw](https://pixelmonmod.com/wiki/index.php?title=Dragon_Claw)
+* [Red Card](https://pixelmonmod.com/wiki/index.php?title=Red_Card)
 * Charizardite X
 ___
 
@@ -53,17 +53,17 @@ ___
 ___
 
 ### Pokémon Spawning
-* Persian - 2 SPEED EV
-* Togetic - 2 SPECIAL DEFENSE EV
-* Pineco - 1 DEFENSE EV
+* [Persian](https://pixelmonmod.com/wiki/index.php?title=Persian) - 2 SPEED EV
+* [Togetic](https://pixelmonmod.com/wiki/index.php?title=Togetic) - 2 SPECIAL DEFENSE EV
+* [Pineco](https://pixelmonmod.com/wiki/index.php?title=Pineco) - 1 DEFENSE EV
 ___
 
 ## Economy
 
-#### Highrift's Pokemart stock
+#### Highrift's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
-| Poke Ball| ₽50     |
+| Poké Ball| ₽50     |
 |Great Ball| ₽100    |
 |Ultra Ball| ₽175    |
 | Heal Ball| ₽100  |
