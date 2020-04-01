@@ -11,6 +11,9 @@ Level Limit: 40
 |Kirikoz|
 |lolsikinz|
 |Dynaster|
+
+### Rewards
+* Icicle Badge
 ___
 
 ## Resonating Terra
