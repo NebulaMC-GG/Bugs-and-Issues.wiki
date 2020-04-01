@@ -8,8 +8,8 @@ Homes set: 3<br />
 |Enchanted Stone Pickaxe| 1    |
 |Enchanted Stone Axe| 1    |
 |Enchanted Stone Shovel| 1    |
-|Potion| 10  |
-|Poké ball| 25     |
+|[Potion](https://pixelmonmod.com/wiki/index.php?title=Potion)| 10  |
+|[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| 25     |
 
 ## Poké - 25 Pokémon
 ₽1000<br />
@@ -17,14 +17,14 @@ Homes set: 6<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Poké ball| 16 |
-|Rare Candy| 3 |
-|Exp Share| 1 |
-|Badge Case| 1 |
-|Old Rod| 1 |
-|PC| 1 |
-|Healer| 1 |
-|Apricorns| 16 of each |
+|[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| 16 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 3 |
+|[Exp. Share](https://pixelmonmod.com/wiki/index.php?title=Exp._Share)| 1 |
+|[Badgecase](https://pixelmonmod.com/wiki/index.php?title=Badgecases)| 1 |
+|[Old Rod](https://pixelmonmod.com/wiki/index.php?title=Old_Rod)| 1 |
+|[PC](https://pixelmonmod.com/wiki/index.php?title=PC)| 1 |
+|[Healer](https://pixelmonmod.com/wiki/index.php?title=Healer)| 1 |
+|[Apricorns](https://pixelmonmod.com/wiki/index.php?title=Apricorns)| 16 of each |
 
 ## Great - 75 Pokémon
 ₽2500<br />
@@ -32,17 +32,17 @@ Homes set: 9<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Great Ball| 16 |
-|Poké Ball| 16 |
-|Net Ball| 16 |
-|New Running Shoes| 1 |
-|Exp. Share| 2 |
-|Rare Candy| 8 |
-|Amulet Coin| 1 |
-|Dome Fossil| 1 |
-|Helix Fossil| 1 |
-|Old Amber| 1 |
-|Mechanical Anvil| 3 |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| 16 |
+|[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| 16 |
+|[Net Ball](https://pixelmonmod.com/wiki/index.php?title=Net_Ball)| 16 |
+|[New Running Boots](https://pixelmonmod.com/wiki/index.php?title=New_Running_Boots)| 1 |
+|[Exp. Share](https://pixelmonmod.com/wiki/index.php?title=Exp._Share)| 2 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 8 |
+|[Amulet Coin](https://pixelmonmod.com/wiki/index.php?title=Amulet_Coin)| 1 |
+|[Dome Fossil](https://pixelmonmod.com/wiki/index.php?title=Dome_Fossil)| 1 |
+|[Helix Fossil](https://pixelmonmod.com/wiki/index.php?title=Helix_Fossil)| 1 |
+|[Old Amber](https://pixelmonmod.com/wiki/index.php?title=Old_Amber)| 1 |
+|[Mechanical Anvil](https://pixelmonmod.com/wiki/index.php?title=Mechanical_Anvil)| 3 |
 
 ## Ultra - 150 Pokémon
 ₽5000<br />
@@ -50,12 +50,12 @@ Homes set: 12<br />
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Fast Ball| 16 |
-|Lure Ball| 16 |
-|Dive Ball| 16 |
-|Great Ball| 16 |
-|Ultra Ball| 16 |
-|Rare Candy| 16 |
+|https://pixelmonmod.com/wiki/index.php?title=Fast_Ball| 16 |
+|[Lure Ball](https://pixelmonmod.com/wiki/index.php?title=Lure_Ball)| 16 |
+|[Dive Ball](https://pixelmonmod.com/wiki/index.php?title=Dive_Ball)| 16 |
+|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| 16 |
+|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| 16 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 16 |
 |Lucky Egg| 1 |
 |Fire Stone| 1 |
 |Water Stone| 1 |
@@ -73,7 +73,7 @@ Homes set: 15<br />
 |Ultra Ball| 32 |
 |Heavy Ball| 16 |
 |Luxury Ball| 16 |
-|Rare Candy| 32 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 32 |
 |Skull Fossil| 1 |
 |Armor Fossil| 1 |
 |EXP All| 1 |
@@ -94,7 +94,7 @@ Homes set: 18<br />
 |Dusk Ball| 16 |
 |Quick Ball| 16 |
 |Timer Ball| 16 |
-|Rare Candy| 64 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 64 |
 |Cover Fossil| 1 |
 |Plume Fossil| 1 |
 |Mind Badge| 7 |
@@ -113,7 +113,7 @@ Homes set: 21<br />
 |Destiny Knot| 1 |
 |Sail Fossil| 1 |
 |Jaw Fossil| 1 |
-|Rare Candy| 64 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 64 |
 |Ultra Ball| 64 |
 |Dusk Ball| 32 |
 |Level Ball| 32 |
@@ -135,7 +135,7 @@ Homes set: 21<br />
 |Dragon Skull| 1 |
 |Elytra| 1 |
 |Master Ball| 3 |
-|Rare Candy| 100 |
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 100 |
 |Park Ball| 2 |
 |Nether Star| 1 |
 |Gold Bottlecap| 1 |
@@ -151,16 +151,16 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
-|Poké Ball|8|
-|Rare Candy|1|
+|[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)|8|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|1|
 
 ## GreatWeekly
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Great Ball|8|
-|Poké Ball|4|
-|Rare Candy|2|
+|[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)|4|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|2|
 
 ## UltraWeekly
 
@@ -168,7 +168,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |:--------:|:-------:|
 |Ultra Ball|8|
 |Great Ball|4|
-|Rare Candy|4|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|4|
 |Shiny Lure|1|
 |HA Lure|1|
 
@@ -177,7 +177,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |:--------:|:-------:|
 |Dusk Ball|8|
 |Ultra Ball|4|
-|Rare Candy|8|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|8|
 |Shiny Lure|1|
 |HA Lure|1|
 |Silver Hourglass|3|
@@ -189,7 +189,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |Ultra Ball|8|
 |Dusk Ball|8|
 |Level Ball|8|
-|Rare Candy|8|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|8|
 |Shiny Lure|1|
 |HA Lure|1|
 |Silver Hourglass|5|
@@ -201,7 +201,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |Ultra Ball|16|
 |Dusk Ball|16|
 |Level Ball|16|
-|Rare Candy|12|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|12|
 |Strong Shiny Lure|1|
 |Strong HA Lure|1|
 |Gold Hourglass|3|
@@ -214,7 +214,7 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |Dusk Ball|32|
 |Level Ball|16|
 |Quick Ball|16|
-|Rare Candy|16|
+|[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|16|
 |Strong Shiny Lure|1|
 |Strong HA Lure|1|
 |Gold Hourglass|5|
