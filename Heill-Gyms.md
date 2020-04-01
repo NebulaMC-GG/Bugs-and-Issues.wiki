@@ -1,4 +1,4 @@
-### Oblique Gym Rules can be found [here](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules).
+## Oblique Gym Rules can be found [here](https://github.com/ObliqueNET/Terra/wiki/Oblique-Gym-Rules).
 
 ### Quick Search
 * [Coldest Stone Gym (Ice)](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms#coldest-stone-gym)
