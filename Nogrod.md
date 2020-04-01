@@ -22,7 +22,7 @@ Electric type pokémon are only weak to Ground attacks. Keep this in mind when b
 
 ### Normal Rewards (Level Limit 35)
 * Voltage Badge
-* ₽10,000
+* ₽7,000
 * [TM24 Thunderbolt](https://pixelmonmod.com/wiki/index.php?title=Thunderbolt)
 * [Assault Vest](https://pixelmonmod.com/wiki/index.php?title=Assault_Vest)
 
