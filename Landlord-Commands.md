@@ -1,7 +1,7 @@
-# Map Commands
+## Map Commands
 - `/map` - Shows a map in chat with claims, use the automap flag to bring up a sidebar that auto-updates the map
 
-# Town Commands
+## Town Commands
 - `/town` (create/new) (name) - Creates the town.
 
 - `/claim` - Claims the entire chunk that you're standing in for your town. If it is the first chunk that your town claims, it also sets the town home there. To buy more chunks for your town, there is an NPC at /warp buyclaims to talk to, cost is $500 per chunk
@@ -34,7 +34,7 @@
 
 - `/town mutiny` - Attempts to start a democratic revolution where a large majority of the players must vote the mayor out of town, if passed, the mayor will be demoted and whoever started the mutiny will become the new mayor. Glorious revolution awaits, comrade.
 
-# Plots commands
+## Plots commands
 - `/plot create (price)` - Creates a plot for the town members to buy/claim. Only the plot owner can edit their own plot. This supports both 2D and 3D modes. If there is no price entered, the plot will be free. Money from bought plots will go into the town bank.
 
 - `/plot create open (price)` - Creates a plot for the anyone, even outsiders from a town, to purchase.
@@ -57,7 +57,7 @@
 
 - `/plot showborder` - Shows the plot border with particle effects
 
-# Outpost Commands
+## Outpost Commands
 ### Note: Only executives and up have permission to create and claim town outposts, and the number of outposts you can have are limited by the size of your town. Any land that's not connected to your town's claim must be claimed with an outpost.
 
 - `/outpost create/make (name)` - Creates an outpost and claims the chunk you're standing in.
