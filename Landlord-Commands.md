@@ -4,11 +4,11 @@
 ## Town Commands
 - `/town` (create/new) (name) - Creates the town.
 
-- `/claim` - Claims the entire chunk that you're standing in for your town. If it is the first chunk that your town claims, it also sets the town home there. To buy more chunks for your town, there is an NPC at /warp buyclaims to talk to, cost is $500 per chunk
+- `/claim` - Claims the entire chunk that you're standing in for your town. If it is the first chunk that your town claims, it also sets the town home there. To buy more chunks for your town, there is an NPC at /warp buyclaims to talk to, cost is $500 per chunk.
 
 - `/town sethome` - Sets the town home. Note that your first town chunk that you claim will automatically be the town's home.
 
-- `/town setcolor` <Red 0-255> <Blue 0-255> <Green 0-255> - Sets the color of your town for those to see in dynmap, your town's chat tag will also change to the closest Minecraft chat color value. A list of RGB values can be found [here](https://www.rapidtables.com/web/color/RGB_Color.html)
+- `/town setcolor` <Red 0-255> <Blue 0-255> <Green 0-255> - Sets the color of your town for those to see in dynmap, your town's chat tag will also change to the closest Minecraft chat color value. A list of RGB values can be found [here](https://www.rapidtables.com/web/color/RGB_Color.html).
 
 - `/town invite (name)` - Invites the player to your town.
 
