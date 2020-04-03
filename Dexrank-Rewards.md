@@ -2,6 +2,8 @@
 ## Premier
 Homes set: 3<br />
 
+`/kit premier`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Minecraft Compass| 1     |
@@ -14,6 +16,8 @@ Homes set: 3<br />
 ## Poké - 25 Pokémon
 ₽1000<br />
 Homes set: 6<br />
+
+`/kit poke`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -29,6 +33,8 @@ Homes set: 6<br />
 ## Great - 75 Pokémon
 ₽2500<br />
 Homes set: 9<br />
+
+`/kit great`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -47,6 +53,8 @@ Homes set: 9<br />
 ## Ultra - 150 Pokémon
 ₽5000<br />
 Homes set: 12<br />
+
+`/kit ultra`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -68,6 +76,8 @@ Homes set: 12<br />
 ₽7500<br />
 Homes set: 15<br />
 
+`/kit dusk`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| 32 |
@@ -88,6 +98,8 @@ Homes set: 15<br />
 ₽10000<br />
 Homes set: 18<br />
 
+`/kit dream`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| 64 |
@@ -106,6 +118,8 @@ Homes set: 18<br />
 ## Beast - 600 Pokémon
 ₽ 15000<br />
 Homes set: 21<br />
+
+`/kit beast`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -130,6 +144,8 @@ Homes set: 21<br />
 ₽25000<br />
 Homes set: 21<br />
 
+`/kit master`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |Dragon Skull| 1 |
@@ -149,12 +165,16 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 
 ## PokéWeekly
 
+`/kit pokeweekly`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |[Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)|8|
 |[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|1|
 
 ## GreatWeekly
+
+`/kit greatweekly`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -163,6 +183,8 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)|2|
 
 ## UltraWeekly
+
+`/kit ultraweekly`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -173,6 +195,9 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |HA Lure|1|
 
 ## DuskWeekly
+
+`/kit duskweekly`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |[Dusk Ball](https://pixelmonmod.com/wiki/index.php?title=Dusk_Ball)|8|
@@ -183,6 +208,8 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |[Silver Hourglass](https://pixelmonmod.com/wiki/index.php?title=Isi%27s_Silver_Hourglass)|3|
 
 ## DreamWeekly
+
+`/kit dreamweekly`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
@@ -196,6 +223,8 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 
 ## BeastWeekly
 
+`/kit beastweekly`
+
 | **Item** |**Amount**|
 |:--------:|:-------:|
 |[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)|16|
@@ -207,6 +236,8 @@ These kits can be redeemed once per week. They aren't intended to be a huge rewa
 |[Gold Hourglass](https://pixelmonmod.com/wiki/index.php?title=Isi%27s_Golden_Hourglass)|3|
 
 ## MasterWeekly
+
+`/kit masterweekly`
 
 | **Item** |**Amount**|
 |:--------:|:-------:|
