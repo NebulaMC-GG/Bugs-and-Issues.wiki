@@ -1,7 +1,7 @@
 # Lore
 The name Kuan-Ti was a title before it was the town’s name, as it was originally given to the best warriors and leaders within the Ashi clan. The town was established by the last honored Kuan-Ti upon the clan establishing the town.
-The Ashi clan has always had roots in traditional fighting styles, with not just weapons but fist and foot. However, they recently changed to Fire type as to show their fiery fighting spirit within them. In the past the gym has branched out in different fighting styles depending on who lead the gym at the time, once going as far as introducing stealth and poison into their Gym’s style. This however was short lived as they were accused of being Ninjas. As they were vastly overpowered, they quickly switched to a more traditional “Mantis” style incorporating Bug types into the fighting techniques.
-Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations
+The Ashi clan has always had roots in traditional fighting styles, with not just weapons but fist and foot. However, they recently changed to dark type as to show the fighting spirit slowly dying out. In the past the gym has branched out in different fighting styles depending on who lead the gym at the time, once going as far as introducing stealth and poison into their Gym’s style. This however was short lived as they were accused of being Ninjas. As they were vastly overpowered, they quickly switched to a more traditional style.
+Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations!
 ##### Coordinates: -445, 65, -1275
 
 ### Unique Areas
