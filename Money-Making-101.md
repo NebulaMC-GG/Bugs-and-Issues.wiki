@@ -285,4 +285,4 @@ You'll find a wide variety of trainers along the routes of spawn! They vary in l
 You'll also receive quite a bit of money for filling up your Pokédex. You can see an exact break down of rewards for this under the Dexrank page.
 
 ### Gyms
-The Gyms will also pay out a significant amount for beating them. You can see the exact rewards by using /Gyms in game.
+The Gyms will also pay out a significant amount for beating them. You can see the exact rewards by using `/gyms` in game.
