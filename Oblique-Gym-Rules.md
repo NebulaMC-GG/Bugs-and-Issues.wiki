@@ -39,35 +39,34 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 
 **LEGENDARY POKEMON BANNED IN ADVANCED**
 1. Arceus
-2. Darkrai
-3. Deoxys
-4. Dialga
-5. Genesect
-6. Giratina
-7. Groudon
-8. Ho-Oh
-9. Hoopa-Unbound
-10. Kartana
-11. Kyogre
-12. Kyurem-White
-13. Lugia
-14. Lunala
-15. Magearna
-16. Marshadow
-17. Mewtwo
-18. Naganadel
-19. Necrozma Dawn Wings/Dusk Mane
-20. Palkia
-21. Pheromosa
-22. Reshiram
-23. Shaymin-Sky
-24. Solgaleo
-25. Tapu Lele
-26. Xerneas
-27. Yveltal
-28. Zekrom
-29. All Zygarde Forms
-30. Rayquaza (yes this includes mega)
+2. Deoxys
+3. Dialga
+4. Genesect
+5. Giratina
+6. Groudon
+7. Ho-Oh
+8. Hoopa-Unbound
+9. Kartana
+10. Kyogre
+11. Kyurem-White
+12. Lugia
+13. Lunala
+14. Magearna
+15. Marshadow
+16. Mewtwo
+17. Naganadel
+18. Necrozma Dawn Wings/Dusk Mane
+19. Palkia
+20. Pheromosa
+21. Reshiram
+22. Shaymin-Sky
+23. Solgaleo
+24. Tapu Lele
+25. Xerneas
+26. Yveltal
+27. Zekrom
+28. All Zygarde Forms
+29. Rayquaza (yes this includes mega)
 
 **COMPETITIVE TIPS**
 
