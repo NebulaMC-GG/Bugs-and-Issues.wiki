@@ -53,9 +53,6 @@ ___
 * [Marill](https://pixelmonmod.com/wiki/index.php?title=Marill) - 2 HEALTH POINT EV
 * [Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag) - 1 SPEED EV
 * [Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad) - 1 SPECIAL DEFENSE EV
-* [Pansear](https://pixelmonmod.com/wiki/index.php?title=Pansear) - 1 SPEED EV
-* [Pansage](https://pixelmonmod.com/wiki/index.php?title=Pansage) - 1 SPEED EV
-* [Panpour](https://pixelmonmod.com/wiki/index.php?title=Panpour) - 1 SPEED EV
 ___
 ## Economy
 
