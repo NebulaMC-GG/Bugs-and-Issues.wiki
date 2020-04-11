@@ -39,13 +39,15 @@ ___
 ### Pokémon Spawning
 These will not be the only wild pokémon you will see in Agni, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of. 
 
-* [Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok) - 2 ATTACK EV
-* [Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin) - 2 SPEED EV
-* [Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash) - 2 DEFENSE EV
-* [Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom) - 1 SPEED EV
-* [Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle) - 1 SPEED EV
-* [Mudbray](https://pixelmonmod.com/wiki/index.php?title=Mudbray) - 1 ATTACK EV
-* [Numel](https://pixelmonmod.com/wiki/index.php?title=Numel) - 1 SPECIAL ATTACK EV
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok)|ATTACK|2||
+|[Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin)|SPEED|2||
+|[Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash)|DEFENSE|2||
+|[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1||
+|[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1||
+|[Mudbray](https://pixelmonmod.com/wiki/index.php?title=Mudbray)|ATTACK|1||
+|[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1||
 ___
 
 ### NPCs 
