@@ -49,10 +49,13 @@ ___
 ___
 
 ### Pokémon Spawning
-* [Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool) - 1 SPECIAL DEFENSE EV
-* [Marill](https://pixelmonmod.com/wiki/index.php?title=Marill) - 2 HEALTH POINT EV
-* [Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag) - 1 SPEED EV
-* [Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad) - 1 SPECIAL DEFENSE EV
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool)|SPECIAL DEFENSE|1||
+|[Marill](https://pixelmonmod.com/wiki/index.php?title=Marill)|HEALTH POINT|2||
+|[Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag)|SPEED|1||
+|[Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad)|SPECIAL DEFENSE|1||
 ___
 ## Economy
 
