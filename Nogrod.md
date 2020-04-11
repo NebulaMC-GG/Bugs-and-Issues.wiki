@@ -53,19 +53,23 @@ These will not be the only wild pokémon you will see in Nogrod, but the followi
 
 On the surface you can expect to encounter the following pokémon:
 
-* [Hitmontop](https://pixelmonmod.com/wiki/index.php?title=Hitmontop) - 2 SPECIAL DEFENSE EV
-* [Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock) - 2 ATTACK EV
-* [Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)- 1 ATTACK EV
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Hitmontop](https://pixelmonmod.com/wiki/index.php?title=Hitmontop)|SPECIAL DEFENSE|2||
+|[Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock)|ATTACK|2||
+|[Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)|ATTACK|1||
 
 If you venture into the mine shafts beneath the city you will find more pokémon. The mines can be accessed from the cave side of the city. The following pokémon inhabit the mines:
 
-* [Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)  - 1 DEFENSE EV
-* [Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon) - 2 DEFENSE EV
-* [Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)- 1 HP EV
-* [Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone) - 2 SPECIAL ATTACK EV
-* [Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)- 1 Attack EV
-* [Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore) - 1 Attack EV, 1 DEFENSE EV
-* [Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett) - 1 Speed EV
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1||
+|[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2||
+|[Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)|HEALTH POINT|1||
+|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2||
+|[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1||
+|[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1||
+|[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1||
 ___
 
 ## Economy
