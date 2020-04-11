@@ -34,12 +34,15 @@ Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this i
 ___
 
 ### Pokémon Spawning
-These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of. 
-* [Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy) - 1 HEALTH POINT EV
-* [Machop](https://pixelmonmod.com/wiki/index.php?title=Machop) - 1 ATTACK EV
-* [Makuhita](https://pixelmonmod.com/wiki/index.php?title=Makuhita) - 1 HP EV
-* [Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck) - 2 SPECIAL ATTACK EV
-* [Ariados](https://pixelmonmod.com/wiki/index.php?title=Ariados) - 2 ATTACK EV
+These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|1||
+|[Machop](https://pixelmonmod.com/wiki/index.php?title=Machop)|ATTACK|1||
+|[Makuhita](https://pixelmonmod.com/wiki/index.php?title=Makuhita)|HEALTH POINT|1||
+|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|2||
+|[Ariados](https://pixelmonmod.com/wiki/index.php?title=Ariados)|ATTACK|2||
 ___
 
 ### NPCs 
