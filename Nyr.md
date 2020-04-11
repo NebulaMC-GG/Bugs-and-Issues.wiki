@@ -25,14 +25,17 @@ The Move Relearner will also charge one (1) Emerald per move taught.
 ***
 
 ### Pokémon Spawning
-* [Slowpoke](https://pixelmonmod.com/wiki/index.php?title=Slowpoke) - 1 HEALTH POINT EV
-* [Yanma](https://pixelmonmod.com/wiki/index.php?title=Yanma) - 1 SPEED EV
-* [Magikarp](https://pixelmonmod.com/wiki/index.php?title=Magikarp) - 1 SPEED EV
-* [Rattata](https://pixelmonmod.com/wiki/index.php?title=Rattata) - 1 SPEED EV
-* [Oddish](https://pixelmonmod.com/wiki/index.php?title=Oddish) - 1 SPECIAL ATTACK EV
-* [Caterpie](https://pixelmonmod.com/wiki/index.php?title=Caterpie) - 1 HEALTH POINT EV
-* [Weedle](https://pixelmonmod.com/wiki/index.php?title=Weedle) - 1 SPEED EV
-* [Murkrow](https://pixelmonmod.com/wiki/index.php?title=Murkrow) - 1 SPEED EV
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Slowpoke](https://pixelmonmod.com/wiki/index.php?title=Slowpoke)|HEALTH POINT|1||
+|[Yanma](https://pixelmonmod.com/wiki/index.php?title=Yanma)|SPEED|1||
+|[Magikarp](https://pixelmonmod.com/wiki/index.php?title=Magikarp)|SPEED|1||
+|[Rattata](https://pixelmonmod.com/wiki/index.php?title=Rattata)|SPEED|1||
+|[Oddish](https://pixelmonmod.com/wiki/index.php?title=Oddish)|SPECIAL ATTACK|1||
+|[Caterpie](https://pixelmonmod.com/wiki/index.php?title=Caterpie)|HEALTH POINT|1||
+|[Weedle](https://pixelmonmod.com/wiki/index.php?title=Weedle)|SPEED|1||
+|[Murkrow](https://pixelmonmod.com/wiki/index.php?title=Murkrow)|SPEED|1||
 
 ***
 
