@@ -49,11 +49,14 @@ ___
 ___
 
 ### Pokémon Spawning
-* [Growlithe](https://pixelmonmod.com/wiki/index.php?title=Growlithe) - 1 ATTACK EV
-* [Girafarig](https://pixelmonmod.com/wiki/index.php?title=Girafarig) - 2 SPECIAL ATTACK EV
-* [Grimer](https://pixelmonmod.com/wiki/index.php?title=Grimer) - 1 HEALTH POINT EV
-* [Pikachu](https://pixelmonmod.com/wiki/index.php?title=Pikachu) - 1 SPEED EV
-* [Raichu](https://pixelmonmod.com/wiki/index.php?title=Raichu) - 2 SPEED EV
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Growlithe](https://pixelmonmod.com/wiki/index.php?title=Growlithe)|ATTACK|1||
+|[Girafarig](https://pixelmonmod.com/wiki/index.php?title=Girafarig)|SPECIAL ATTACK|2||
+|[Grimer](https://pixelmonmod.com/wiki/index.php?title=Grimer)|HEALTH POINT|1||
+|[Pikachu](https://pixelmonmod.com/wiki/index.php?title=Pikachu)|SPEED|1||
+|[Raichu](https://pixelmonmod.com/wiki/index.php?title=Raichu)|SPEED|2||
 ___
 
 ## Economy
