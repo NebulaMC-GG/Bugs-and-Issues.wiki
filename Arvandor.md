@@ -55,10 +55,13 @@ ___
 ___
 
 ### Pokémon Spawning
-* [Paras](https://pixelmonmod.com/wiki/index.php?title=Paras) - 1 ATTACK EV
-* [Skiddo](https://pixelmonmod.com/wiki/index.php?title=Skiddo) - 1 HEALTH POINT EV
-* [Sunflora](https://pixelmonmod.com/wiki/index.php?title=Sunflora) - 2 SPECIAL ATTACK EV
-* [Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta) - 1 SPEED EV
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Paras](https://pixelmonmod.com/wiki/index.php?title=Paras)|ATTACK|1||
+|[Skiddo](https://pixelmonmod.com/wiki/index.php?title=Skiddo)|HEALTH POINT|1||
+|[Sunflora](https://pixelmonmod.com/wiki/index.php?title=Sunflora)|SPECIAL ATTACK|2||
+|[Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta)|SPEED|1||
 ___
 
 ## Economy
