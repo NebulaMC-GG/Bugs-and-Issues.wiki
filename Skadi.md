@@ -57,11 +57,14 @@ ___
 ___
 
 ### Pokémon Spawning
-* [Mareep](https://pixelmonmod.com/wiki/index.php?title=Mareep) - 1 SPECIAL ATTACK EV
-* [Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub) - 1 ATTACK EV
-* [Spheal](https://pixelmonmod.com/wiki/index.php?title=Spheal) - 1 HEALTH POINT EV
-* [Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat) - 1 SPEED EV
-* [Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat) - 2 SPEED EVS
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Mareep](https://pixelmonmod.com/wiki/index.php?title=Mareep)|SPECIAL ATTACK|1||
+|[Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub)|ATTACK EV|1||
+|[Spheal](https://pixelmonmod.com/wiki/index.php?title=Spheal)|HEALTH POINT EV|1||
+|[Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat)|SPEED EV|1||
+|[Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat)|SPEED EVS|2||
 ___
 ## Economy
 
