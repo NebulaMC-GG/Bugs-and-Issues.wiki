@@ -63,13 +63,13 @@ If you venture into the mine shafts beneath the city you will find more pokémon
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1||
-|[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2||
-|[Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)|HEALTH POINT|1||
-|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2||
-|[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1||
-|[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1||
-|[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1||
+|[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1|-784, 43, -705|
+|[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2|-784, 43, -705|
+|[Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)|HEALTH POINT|1|-756, 35, -744|
+|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2|-819, 44, -695|
+|[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1|-786, 31, -755|
+|[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
+|[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1|-763, 44, -697|
 ___
 
 ## Economy
