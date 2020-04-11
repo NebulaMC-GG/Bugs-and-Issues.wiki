@@ -60,11 +60,11 @@ ___
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Mareep](https://pixelmonmod.com/wiki/index.php?title=Mareep)|SPECIAL ATTACK|1||
-|[Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub)|ATTACK EV|1||
-|[Spheal](https://pixelmonmod.com/wiki/index.php?title=Spheal)|HEALTH POINT EV|1||
-|[Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat)|SPEED EV|1||
-|[Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat)|SPEED EVS|2||
+|[Mareep](https://pixelmonmod.com/wiki/index.php?title=Mareep)|SPECIAL ATTACK|1|389, 76, -910|
+|[Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub)|ATTACK EV|1|467, 92, -1084|
+|[Spheal](https://pixelmonmod.com/wiki/index.php?title=Spheal)|HEALTH POINT EV|1|490, 73, -982|
+|[Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat)|SPEED EV|1|586, 115, -1022|
+|[Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat)|SPEED EVS|2|586, 115, -1022|
 ___
 ## Economy
 
