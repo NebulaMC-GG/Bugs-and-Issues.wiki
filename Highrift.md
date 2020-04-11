@@ -53,9 +53,12 @@ ___
 ___
 
 ### Pokémon Spawning
-* [Persian](https://pixelmonmod.com/wiki/index.php?title=Persian) - 2 SPEED EV
-* [Togetic](https://pixelmonmod.com/wiki/index.php?title=Togetic) - 2 SPECIAL DEFENSE EV
-* [Pineco](https://pixelmonmod.com/wiki/index.php?title=Pineco) - 1 DEFENSE EV
+
+|Pokémon|EV Type|Amount|Location|
+|:--------:|:-------:|:----:|:----:|
+|[Persian](https://pixelmonmod.com/wiki/index.php?title=Persian)|SPEED EV|2||
+|[Togetic](https://pixelmonmod.com/wiki/index.php?title=Togetic)|SPECIAL DEFENSE EV|2||
+|[Pineco](https://pixelmonmod.com/wiki/index.php?title=Pineco)|DEFENSE EV|1||
 ___
 
 ## Economy
