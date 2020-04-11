@@ -38,11 +38,11 @@ These will not be the only wild Pokemon you will see in Kuan-Ti, but the followi
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|1||
-|[Machop](https://pixelmonmod.com/wiki/index.php?title=Machop)|ATTACK|1||
-|[Makuhita](https://pixelmonmod.com/wiki/index.php?title=Makuhita)|HEALTH POINT|1||
-|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|2||
-|[Ariados](https://pixelmonmod.com/wiki/index.php?title=Ariados)|ATTACK|2||
+|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|1|-409, 77, -1256|
+|[Machop](https://pixelmonmod.com/wiki/index.php?title=Machop)|ATTACK|1|-452, 66, -1267|
+|[Makuhita](https://pixelmonmod.com/wiki/index.php?title=Makuhita)|HEALTH POINT|1|-377, 68, -1243|
+|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|2|-297, 62, -1235|
+|[Ariados](https://pixelmonmod.com/wiki/index.php?title=Ariados)|ATTACK|2|-373, 62, -1273|
 ___
 
 ### NPCs 
