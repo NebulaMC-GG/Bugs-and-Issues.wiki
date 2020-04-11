@@ -41,13 +41,13 @@ These will not be the only wild pokémon you will see in Agni, but the following
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok)|ATTACK|2||
-|[Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin)|SPEED|2||
-|[Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash)|DEFENSE|2||
-|[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1||
-|[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1||
-|[Mudbray](https://pixelmonmod.com/wiki/index.php?title=Mudbray)|ATTACK|1||
-|[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1||
+|[Arbok](https://pixelmonmod.com/wiki/index.php?title=Arbok)|ATTACK|2|-605, 37, -154|
+|[Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin)|SPEED|2|-617, 34, -46|
+|[Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash)|DEFENSE|2|-650, 38, -121|
+|[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1|-631, 36, -39|
+|[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1|-585, 36, -105|
+|[Mudbray](https://pixelmonmod.com/wiki/index.php?title=Mudbray)|ATTACK|1|-550, 43, -67|
+|[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1|-564, 47, -40|
 ___
 
 ### NPCs 
