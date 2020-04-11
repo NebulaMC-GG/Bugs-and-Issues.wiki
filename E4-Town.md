@@ -10,7 +10,6 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 
 #### Move Tutor -1204, 70, 503
 
-#### Moves
 | **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
 |After You|Status|Normal|--|--|The user helps the target and makes it use its move right after the user.|1 MB|
@@ -45,7 +44,6 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 
 ### E4 Pokémart
 
-#### E4's Pokémart stock
 | **Item** |**Price**|
 |:--------:|:-------:|
 | [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
