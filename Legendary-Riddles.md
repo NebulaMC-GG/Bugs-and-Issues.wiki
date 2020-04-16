@@ -44,7 +44,7 @@ Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be free
 In a music shop, a special item was stolen. Save the crystal before the thief strolls in.
 ***
 
-### Keldeo (Passion is Key)
+### Keldeo (Warrior of Heroism)
 Young child, pure and sweet, lay down now, and go to sleep.
 May the ocean be your lullaby, as you rest upon the grass under twilight.
 Young child, this is goodbye, this debris is your last sacrifice.
