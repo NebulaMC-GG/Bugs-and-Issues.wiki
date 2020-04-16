@@ -44,12 +44,25 @@ Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be free
 In a music shop, a special item was stolen. Save the crystal before the thief strolls in.
 ***
 
+### Keldeo (Passion is Key)
+Young child, pure and sweet, lay down now, and go to sleep.
+May the ocean be your lullaby, as you rest upon the grass under twilight.
+Young child, this is goodbye, this debris is your last sacrifice.
+***
+
 ### Kyogre (As the Ocean Roars)
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 ***
 
 ### Lugia (A Whale of a Tale)
 A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.
+***
+
+### Magearna (Project-TALLOW)
+The line between man and machine, growing closer by the day.
+A soul trapped in a cage, metallic and gray.
+The city of tesla, towers high as the sky,
+A cry for help, three stories high.
 ***
 
 ### Mespirit (Passion is Key)
@@ -77,8 +90,20 @@ In ruins of long past lays the monster of wars long cast. Follow the footprints 
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 ***
 
+### Terrakion (Warrior of Animosity)
+Raise your voices, hear my roar, the clash of steel, the scent of tarragon.
+Smash their resistance, destroy their strength, leave nothing behind, but whispers of the past.
+A tomb of rock, is all that's left, by the sea, and the dark of land.
+***
+
 ### Uxie (Withering Knowledge)
 A blessing or a curse, choose a side. For the greater good, you will decide.
+***
+
+### Virizion (Warrior of Serenity)
+Warrior or grace, resplendant and swift, Lay down and rest, by the pastures all free.
+Those who seek, your trials'o'high, will face our Ire, swift and divine.
+By the hille, shores, and sky, may our warriors, guard your shrine.
 ***
 
 ### Xerneas & Yveltal (Life and Destruction)
