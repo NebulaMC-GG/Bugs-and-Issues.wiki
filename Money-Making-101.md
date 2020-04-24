@@ -6,16 +6,10 @@ As previously mentioned, Pokémon drops are the prime income source intended for
 Pokémon Drop Pricing:
 
 * Amethyst Block - 20
-* Beef - 20
-* Beef (Cooked) - 20
 * Bone - 11
-* Chicken - 15
-* Chicken (Cooked) - 15
 * Clownfish - 5
 * Crystal Block - 20
-* Egg - 25
 * Enderpearl - 30
-* Feather - 11
 * Fermented Spider Eye - 20
 * Fish - 5
 * Fish (Cooked) - 5
@@ -23,7 +17,6 @@ Pokémon Drop Pricing:
 * Ghast Tear - 11
 * Gunpowder - 30
 * Ink Sac - 11
-* Leather - 11
 * Magma Cream - 15
 * Mutton - 20
 * Mutton (Cooked) - 20
