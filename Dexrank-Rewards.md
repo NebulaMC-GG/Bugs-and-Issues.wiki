@@ -44,7 +44,6 @@ Homes set: 9<br />
 |[New Running Boots](https://pixelmonmod.com/wiki/index.php?title=New_Running_Boots)| 1 |
 |[Exp. Share](https://pixelmonmod.com/wiki/index.php?title=Exp._Share)| 2 |
 |[Rare Candy](https://pixelmonmod.com/wiki/index.php?title=Rare_Candy)| 8 |
-|[Amulet Coin](https://pixelmonmod.com/wiki/index.php?title=Amulet_Coin)| 1 |
 |[Dome Fossil](https://pixelmonmod.com/wiki/index.php?title=Dome_Fossil)| 1 |
 |[Helix Fossil](https://pixelmonmod.com/wiki/index.php?title=Helix_Fossil)| 1 |
 |[Old Amber](https://pixelmonmod.com/wiki/index.php?title=Old_Amber)| 1 |
