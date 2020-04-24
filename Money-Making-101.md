@@ -41,9 +41,7 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Adamant Orb - 250
 * Air Balloon - 100
 * Amulet Coin - 100
-* Antidote - 5
 * Assault Vest - 100
-* Awakening - 5
 * Berry Juice -100
 * Big Root - 100
 * Binding Band - 100
@@ -53,7 +51,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Bright Powder - 100
 * Bug Memory - 250
 * Burn Drive - 250
-* Burn Heal - 5
 * Calcium - 50
 * Carbos - 50
 * Cell Battery - 100
@@ -83,9 +80,7 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Eject Button - 100
 * Electirizer - 250
 * Electric Memory - 250
-* Elixir - 20
 * Energy Root - 20
-* Ether - 20
 * Ever Stone - 2500
 * Eviolite - 100
 * Expert Belt - 100
@@ -132,7 +127,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Heal Powder - 10
 * Heat Rock - 100
 * HP Up - 50
-* Ice Heal - 5
 * Ice Memory - 250
 * Icicle Plate - 250
 * Icy Rock - 100
@@ -157,12 +151,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Macho Brace - 100
 * Magmarizer - 250
 * Magnet - 100
-* Macho Brace - 100
-* Max Elixir - 50
-* Max Ether - 50
-* Max Potion - 50
-* Max Repel - 25
-* Max Revive - 100
 * Meadow Plate - 250
 * Mental Herb - 100
 * Metal Coat - 250
@@ -171,7 +159,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Metronome - 100
 * Mind Plate - 250
 * Miracle Seed - 11
-* Moo Moo Milk - 15
 * Moon Stone - 250
 * Muscle Band - 100
 * Mystic Water - 100
@@ -184,7 +171,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Pixie Plate - 250
 * Poison Barb - 100
 * Poison Memory - 250
-* Potion - 5
 * Power Anklet - 100
 * Power Band - 100
 * Power Belt - 100
@@ -204,9 +190,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Razor Fang - 250
 * Reaper Cloth - 250
 * Red Card - 100
-* Repel - 10
-* Revival Herb - 50
-* Revive - 25
 * Ring Target - 100
 * Rock Incense - 100
 * Rock Memory - 250
@@ -226,7 +209,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Smoke Ball - 100
 * Smooth Rock - 100
 * Snow Ball - 100
-* Soda Pop - 12
 * Soft Sand - 11
 * Soothe Bell - 100
 * Spell Tag - 100
@@ -237,8 +219,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Sticky Barb - 100
 * Stone Plate - 250
 * Sun Stone - 250
-* Super Potion - 10
-* Super Repel - 15
 * Super Rod - 500
 * Thick Club - 100
 * Thunder Stone - 250
@@ -254,12 +234,6 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * White Herb - 100
 * Wide Lens - 100
 * Wise Glasses - 100
-* X-Attack - 30
-* X-Accuracy - 30
-* X-Defence - 30
-* X-Special Attack - 30
-* X-Special Defense - 30
-* X-Speed - 30
 * Zinc - 50
 * Zoom Lens - 100
 * Zap Plate - 250
