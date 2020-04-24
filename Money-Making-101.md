@@ -239,7 +239,7 @@ You can vote once per day to receive $1000 in money along with a Vote Crate Key 
 You obtain extra crate key rewards at 7, 14, 21 and 30 votes as well, the rewards being a gold key, 10 vote crates, 3 gold keys and a diamond key respectively.
 
 ### Trainers
-You'll find a wide variety of trainers along the routes of spawn! They vary in level from the weak to the strong, and they all pay out the same amount! You can battle them once per minecraft day, and the amulet coin/luck incense will double the payout of every individual trainer. Additionally, the Battle Frontier has a set of Trainers that may be battled once per day. They pay out an astounding $500 per battle, and you may use amulet coins to increase that to a whopping 1k each. However, beware! Some of these trainers are quite skilled and will take an excellent battler to beat. For information on how to reach the Battle Frontier, please see the EV Training page.
+You'll find a wide variety of trainers along the routes of spawn! They vary in level from the weak to the strong, and they all pay out the same amount! You can battle them once per minecraft day, and the amulet coin/luck incense will double the payout of every individual trainer. Additionally, the Battle Frontier has a set of Trainers that may be battled once per day. They pay out an astounding $1000 per battle. However, beware! Some of these trainers are quite skilled and will take an excellent battler to beat. For information on how to reach the Battle Frontier, please see the EV Training page.
 
 ### Dexranking!
 You'll also receive quite a bit of money for filling up your Pokédex. You can see an exact break down of rewards for this under the Dexrank page. It can build up to a considerable amount over time.
