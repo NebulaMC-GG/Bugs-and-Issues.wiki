@@ -1,7 +1,7 @@
 So you've just joined the server, but now you've already spent all that sweet, sweet starter cash, right? Well, lucky for you this page exists to tell you exactly how to grind up more dosh to fund your server takeover! The server economy is mainly focused around selling Pokémon drops or Pokéloot items, and as such there are several ways to obtain them. The list below details just a few of them.
 
 ### EV Spawners (or wild Pokémon)
-As previously mentioned, Pokémon drops are the prime income source intended for the server. However, not all drops can be easily sold. The server prioritizes items that can't be easily farmed on their own, sorry melon collectors. Several Pokémon spawners have been placed around spawn to aid in EV Training and as components of quests. These can also be used to grind for money, as they all drop items that can be sold directly to the store. While the price might not be as high as for items found from rare Pokémon, the steady flow of Pokémon makes them the best choice to grind out money from drops. 
+As previously mentioned, Pokémon drops are the prime income source intended for the server. However, not all drops can be easily sold. The server prioritizes items that can't be easily farmed on their own, sorry melon collectors. Several Pokémon spawners have been placed around spawn to aid in EV Training and as components of quests. These can also be used to grind for money, as they all drop items that can be sold directly to the store. While the price might not be as high as for items found from rare Pokémon, the steady flow of Pokémon makes them the best choice to grind out money from drops. It must also be noted that some items have been removed from the sell list due to the vanilla animal spawners in the Heill dimension.
 
 Pokémon Drop Pricing:
 
@@ -31,8 +31,9 @@ Pokémon Drop Pricing:
 * Sapphire Block - 20
 * Slimeball - 11
 * Spider Eye - 20
+
 ### Poké Loot
-You'll notice that there's... quite a lot of Poké Loot on the server as well! Players are encouraged to go out and explore, finding those loots in the process. Nearly all undesired items can be sold back to the shop. Here's a list of all the items the shop buys, minus the TMs.
+You'll notice that there's... quite a lot of Poké Loot on the server as well! Players are encouraged to go out and explore, finding those loots in the process. Nearly all undesired items can be sold back to the shop. Here's a list of all the items the shop buys, minus the TMs. TMs can be sold for a considerable benefit as well, however.
 
 * Ability Capsule - 500
 * Absorb Bulb - 100
@@ -97,16 +98,16 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Gem (Bug) - 25
 * Gem (Dark) - 25
 * Gem (Dark) - 25
-* Gem (Electric) - 25
+* Gem (Electric) - 11
 * Gem (Fairy) - 25
 * Gem (Fighting) - 25
 * Gem (Fire) - 25
-* Gem (Flying) - 25
+* Gem (Flying) - 11
 * Gem (Ghost) - 25
 * Gem (Grass) - 25
 * Gem (Ground) - 25
 * Gem (Ice) - 25
-* Gem (Normal) - 25
+* Gem (Normal) - 11
 * Gem (Psychic) - 25
 * Gem (Poison) - 25
 * Gem (Rock) - 25
@@ -231,7 +232,7 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Zap Plate - 250
 
 ### Fishing
-Fishing serves as a viable source for income as well. You can obtain many mob drops from the fishing process as well as TMs and other item drops. Fishing is also affected by the RPG Skills, allowing you to level it up for better loot!
+Vanilla fishing serves as a viable source for income as well. You can obtain many mob drops from the fishing process as well as TMs and other item drops. Fishing is also affected by the RPG Skills, allowing you to level it up for better loot! However, it should be noted that automatic fish farms are explicitly forbidden. You can also obtain some loot from Pixelmon fishing, but it will be inferior to the loot obtainable from standard vanilla tables.
 
 ### Voting
 You can vote once per day to receive $1000 in money along with a Vote Crate Key to use at /Warp Crates.
@@ -241,7 +242,10 @@ You obtain extra crate key rewards at 7, 14, 21 and 30 votes as well, the reward
 You'll find a wide variety of trainers along the routes of spawn! They vary in level from the weak to the strong, and they all pay out the same amount! You can battle them once per minecraft day, and the amulet coin/luck incense will double the payout of every individual trainer. Additionally, the Battle Frontier has a set of Trainers that may be battled once per day. They pay out an astounding $500 per battle, and you may use amulet coins to increase that to a whopping 1k each. However, beware! Some of these trainers are quite skilled and will take an excellent battler to beat. For information on how to reach the Battle Frontier, please see the EV Training page.
 
 ### Dexranking!
-You'll also receive quite a bit of money for filling up your Pokédex. You can see an exact break down of rewards for this under the Dexrank page.
+You'll also receive quite a bit of money for filling up your Pokédex. You can see an exact break down of rewards for this under the Dexrank page. It can build up to a considerable amount over time.
 
 ### Gyms
-The Gyms will also pay out a significant amount for beating them. You can see the exact rewards by using `/gyms` in game.
+The Gyms will also pay out a significant amount for beating them. You can see the exact rewards by using `/gyms` in game. There are a total of 24 beatable gyms when you consider all difficulty levels.
+
+### Quests
+Our quests provide ample interaction for people to get out there and explore the adventure area! They are also an excellent source of money on top of possible other rewards such as rare or legendary Pokemon. You will find that every quest has a minimum reward of $500, and can go up to much more depending on the perceived difficulty of the quest.
