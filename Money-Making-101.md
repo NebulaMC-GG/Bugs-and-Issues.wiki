@@ -18,8 +18,6 @@ Pokémon Drop Pricing:
 * Gunpowder - 30
 * Ink Sac - 11
 * Magma Cream - 15
-* Mutton - 20
-* Mutton (Cooked) - 20
 * Porkchops - 20
 * Prismarine Crystals - 8
 * Prismarine Shard - 25
@@ -63,24 +61,22 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Damp Rock - 100
 * Dark Memory - 250
 * Dawn Stone - 250
-* Deep Sea Scale - 250
-* Deep Sea Tooth - 250
+* Deep Sea Scale - 500
+* Deep Sea Tooth - 500
 * Destiny Knot - 2500
-* Dire Hit - 30
 * DNA Splicers - 250
 * Douse Drive - 250
 * Draco Plate - 250
 * Dragon Fang - 100
 * Dragon Memory - 250
-* Dragon Scale - 250
+* Dragon Scale - 500
 * Dread Plate - 250
 * Dubious Disc - 250
-* Dusk Stone - 250
+* Dusk Stone - 500
 * Earth Plate - 250
 * Eject Button - 100
-* Electirizer - 250
+* Electirizer - 500
 * Electric Memory - 250
-* Energy Root - 20
 * Ever Stone - 2500
 * Eviolite - 100
 * Expert Belt - 100
@@ -97,9 +93,7 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Focus Band - 100
 * Focus Sash - 100
 * Fresh Water - 10
-* Full Heal - 10
 * Full Incense - 100
-* Full Restore - 100
 * Gem (Bug) - 25
 * Gem (Dark) - 25
 * Gem (Dark) - 25
@@ -124,14 +118,13 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Griseous Orb - 250
 * Ground Memory - 250
 * Hard Stone - 11
-* Heal Powder - 10
 * Heat Rock - 100
 * HP Up - 50
 * Ice Memory - 250
 * Icicle Plate - 250
 * Icy Rock - 100
 * Insect Plate - 250
-* Iron - 50
+* Iron (Pixelmon)- 50
 * Iron Ball - 100
 * Iron Plate - 250
 * King's Rock - 250
@@ -149,11 +142,11 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Luminous Moss - 100
 * Lustrous Orb - 250
 * Macho Brace - 100
-* Magmarizer - 250
+* Magmarizer - 500
 * Magnet - 100
 * Meadow Plate - 250
 * Mental Herb - 100
-* Metal Coat - 250
+* Metal Coat - 500
 * Metal Powder - 100
 * Meteorite - 250
 * Metronome - 100
@@ -166,8 +159,7 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * NLunarizer - 250
 * NSolarizer - 250
 * Odd Incense - 100
-* Oval Stone - 250
-* Paralyze Heal - 5
+* Oval Stone - 500
 * Pixie Plate - 250
 * Poison Barb - 100
 * Poison Memory - 250
@@ -178,24 +170,24 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Power Herb - 100
 * Power Lens - 100
 * Power Weight - 100
-* Prism Scale - 250
+* Prism Scale - 500
 * Prison Bottle - 250
-* Protector - 250
+* Protector - 500
 * Protein - 50
 * Psychic Memory - 250
 * Pure Incense - 100
 * Quick Claw - 100
 * Quick Powder - 100
-* Razor Claw - 250
-* Razor Fang - 250
-* Reaper Cloth - 250
+* Razor Claw - 500
+* Razor Fang - 500
+* Reaper Cloth - 500
 * Red Card - 100
 * Ring Target - 100
 * Rock Incense - 100
 * Rock Memory - 250
 * Rocky Helmet - 100
 * Rose Incense - 100
-* Sachet - 250
+* Sachet - 500
 * Safety Goggles - 100
 * Scope Lens - 100
 * Sea Incense - 100
@@ -225,12 +217,12 @@ You'll notice that there's... quite a lot of Poké Loot on the server as well! P
 * Toxic Orb - 100
 * Toxic Plate - 250
 * Twisted Spoon - 100
-* Upgrade - 250
+* Upgrade - 500
 * Water Memory - 250
 * Water Stone - 50
 * Wave Incense - 100
 * Weakness Policy - 100
-* Whipped Dream - 250
+* Whipped Dream - 500
 * White Herb - 100
 * Wide Lens - 100
 * Wise Glasses - 100
