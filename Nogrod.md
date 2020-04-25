@@ -65,8 +65,10 @@ If you venture into the mine shafts beneath the city you will find more pokémon
 |:--------:|:-------:|:----:|:----:|
 |[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1|-784, 43, -705|
 |[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2|-784, 43, -705|
+|[Elekid](https://pixelmonmod.com/wiki/index.php?title=Elekid)|SPEED|1|-708, 118, -704|
 |[Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)|HEALTH POINT|1|-756, 35, -744|
-|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2|-819, 44, -695|
+|[Tynamo](https://pixelmonmod.com/wiki/index.php?title=Tynamo)|SPEED|1|-750, 78, -714|
+|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2|-768, 66, -706|
 |[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1|-786, 31, -755|
 |[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
 |[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1|-763, 44, -697|
