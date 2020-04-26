@@ -7,7 +7,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 
 RULES
 
- Players may refight a gym once every 12 hours, excluding Ground normal which has a 8 hour cooldown between fights. Gym Leaders are allowed to accept fights before the cooldown expires however this is up to them. Please do not hound them.
+Players may refight a gym once every 12 hours, excluding Ground normal which has a 8 hour cooldown between fights. Gym Leaders are allowed to accept fights before the cooldown expires however this is up to them. Please do not hound them.
     * Borrowed Pokemon will result in an instant disqualification.
     * Players must show the normal badge to challenge advanced.
     * Selling of gym badges is forbidden.
