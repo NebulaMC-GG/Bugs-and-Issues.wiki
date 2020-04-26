@@ -72,12 +72,11 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 
 You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
 1. HP - Marill (Ione: 143, 97, -558)
-2. Attack - Arbok (Agni: -608, 38, -152)
+2. Attack - Herdier (Agni: 142, 81, 991)
 3. Defence - Sandslash (Agni: -641, 38, -126)
 4. Special Attack - Sunflora (Arvandor: 875, 70, 657)
-5. Special Defence - Hitmontop (Nogrod: -674, 107, -689)
-6. Speed - Basculin - (Agni: -620, 36, -50)
-
+5. Special Defence - Ledian (Arvandor: 929, 71, 525 )
+6. Speed - Basculin - (Agni: -627, 35, -99)
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
 
 [Smogon](https://www.smogon.com/dex/sm/pokemon/) is an amazing site to learn about competitive play. You can use it to search up sets and EV spreads for any Pokemon in the game.
