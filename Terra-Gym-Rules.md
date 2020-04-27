@@ -13,13 +13,13 @@ Welcome to the Oblique Gyms! The gyms here are meant to be an introduction to co
 10. Causing an infinite battle is banned.
 11. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 12. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
-13. Players may use 1 legendary/mythical/ultra beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
+13. Players may use 1 Legendary / Mythical / Ultra Beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
 
-**CLAUSES AND BANNED MOVES/ABILITIES**
+**CLAUSES AND BANNED MOVES / ABILITIES**
 
 
 1. OHKO Moves
-2. Double Team/Minimize
+2. Double Team / Minimize
 3. F.E.A.R. of any form
 4. Baton Pass
 5. Battle Bond Greninja may only be used in Heill gyms starting from the 5th one
@@ -76,7 +76,7 @@ You should EV train all your Pokemon. EV training can be summed up as defeating 
 3. Defence - Sandslash (Agni: -641, 38, -126)
 4. Special Attack - Sunflora (Arvandor: 875, 70, 657)
 5. Special Defence - Ledian (Arvandor: 929, 71, 525 )
-6. Speed - Basculin - (Agni: -627, 35, -99)
+6. Speed - Basculin - (Agni: -620, 35, -90)
 
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
 
