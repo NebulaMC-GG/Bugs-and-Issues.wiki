@@ -10,7 +10,7 @@ The following quests start in or around Nyr.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
-|Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|None|
+|Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|Be in the Vulpe Guild|
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
 |Riddle Me This||-151 73 -277|35|None|
