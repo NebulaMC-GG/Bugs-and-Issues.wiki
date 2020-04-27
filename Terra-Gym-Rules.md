@@ -1,4 +1,4 @@
-Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
+Welcome to the Oblique Gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
 1. Players may refight a gym once every 12 hours, excluding Ground normal which has a 8 hour cooldown between fights. Gym Leaders are allowed to accept fights before the cooldown expires however this is up to them. Please do not hound them. 
@@ -9,10 +9,10 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
 7. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
 8. Using the bag option is banned.
-9. Z-Moves are only allowed in advanced Vhanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
+9. Z-Moves are only allowed in advanced Vanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
 10. Causing an infinite battle is banned.
 11. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
-12. Legendary Pokemon and Ultra Beasts are banned in all normal Vhanha gym fights.
+12. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
 13. Players may use 1 legendary/mythical/ultra beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
