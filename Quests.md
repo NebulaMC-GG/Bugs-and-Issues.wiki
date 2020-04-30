@@ -198,8 +198,10 @@ Here is a list of the legendary quests available on the server. Locations are in
 |:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
 |_A Blank Mind_|Celebi|90|Completed _Passion is Key_|
 |_A Pure Heart_|Shaymin|120|Completed _Life and Destruction_ and Help at the Pokecenter|
+|_A Soul for a Soul_|Phione|15|Completed _The Pirate's Treasure_ and _Under the Sea_|
 |_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
 |_A Whale of a Tale_|Lugia|120|Level 30 fishing, completed Toxic Crooks, A Little Touch of Color, and The Arbiter's Downfall|
+|_An Ideal World_|Zekrom|75|None|
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
@@ -207,6 +209,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_Fallen but not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
 |_For the Greater Good_|Cobalion|150|Completed Vengeance at its Finest|
+|_Ghostbusters!_|Marshadow|100|Completed _That's Not My Doll_ and _Winged Nightmare_|
 |_Human Nature_|Mew and Mewtwo|100|None|
 |_Imprisoned_|Hoopa|120|None|
 |_Life and Destruction_|Xerneus & Yveltal|100|Completed _A Blank Mind_|
@@ -216,6 +219,9 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Helix Foundation_|Deoxys|140|Completed _Fallen but not Forgotten_, and _The Sunbrite Conspiracy_|
 |_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
+|_Warrior of Animosity_|Terrakion|150|Completed _Fallen Warriors_|
+|_Warrior of Heroism_|Keldeo|150|Completed _Fallen Warriors_|
+|_Warrior of Serenity_|Virizion|150|Completed _Fallen Warriors_|
 |_Withering Knowledge_|Uxie|150|Completed _For the Greater Good_|
 
 ***
