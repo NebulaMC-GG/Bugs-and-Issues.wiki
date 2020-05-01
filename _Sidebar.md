@@ -26,7 +26,7 @@
 * [**Tesla**](https://github.com/ObliqueNetwork/Terra/wiki/Tesla)
 * [**Highrift**](https://github.com/ObliqueNetwork/Terra/wiki/Highrift)
 * [**E4 Town**](https://github.com/ObliqueNetwork/Terra/wiki/E4-Town)
-
+* [**Gym RUles**](https://github.com/ObliqueNET/Server/wiki/Terra-Gym-Rules)
 ## Heill
 * [**Bastion**](https://github.com/ObliqueNetwork/Terra/wiki/Bastion)
 * [**Gyms**](https://github.com/ObliqueNET/Terra/wiki/Heill-Gyms)
@@ -37,7 +37,6 @@
 * [**Vulpe Brotherhood**](https://github.com/ObliqueNET/Terra/wiki/Vulpe-Brotherhood)
 
 ## Vanha Gym Info
-* [Gym Rules](https://github.com/ObliqueNET/Server/wiki/Terra-Gym-Rules)
 - Agni: Ground - Challenger's max level: 25
 - Nogrod: Electric - Challenger's max level: 35
 - Kuan-Ti: Dark - Challenger's max level: 45
