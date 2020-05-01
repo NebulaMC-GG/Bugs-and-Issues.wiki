@@ -32,10 +32,10 @@ Welcome to the Oblique Gyms! The gyms here are meant to be an introduction to co
 3. Blaziken (includes mega)
 4. Kangaskhan-Mega
 5. Lucario-Mega
-6. Metagross-Mega
+6. Metagross-Mega (Vanha only)
 7. Salamence-Mega
-8. Medicham-Mega
-9. Mawile-Mega
+8. Medicham-Mega (Vanha only)
+9. Mawile-Mega (Vanha only)
 
 **LEGENDARY POKEMON BANNED IN ADVANCED**
 1. Arceus
@@ -46,12 +46,12 @@ Welcome to the Oblique Gyms! The gyms here are meant to be an introduction to co
 6. Groudon
 7. Ho-Oh
 8. Hoopa-Unbound
-9. Kartana
+9. Kartana (Vanha only)
 10. Kyogre
 11. Kyurem-White
 12. Lugia
 13. Lunala
-14. Magearna
+14. Magearna (Vanha only)
 15. Marshadow
 16. Mewtwo
 17. Naganadel
@@ -61,13 +61,13 @@ Welcome to the Oblique Gyms! The gyms here are meant to be an introduction to co
 21. Reshiram
 22. Shaymin-Sky
 23. Solgaleo
-24. Tapu Lele
+24. Tapu Lele (Vanha only)
 25. Xerneas
 26. Yveltal
 27. Zekrom
 28. All Zygarde Forms
 29. Rayquaza (yes this includes mega)
-
+30. Landorus-Incarnate (Heil only)
 **COMPETITIVE TIPS**
 
 You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
