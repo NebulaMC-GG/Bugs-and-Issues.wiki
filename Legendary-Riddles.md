@@ -25,7 +25,7 @@ The friend that you have helped before requires aid once more. But where trouble
 ***
 
 ### Giratina (The Betrayer's Oubliette)
-In a world of reflection, but no mirror, The Betrayer sees through the darkness clearer. In a frozen inn you’ll find him yet, hidden in his fabled Oubliette.
+Across the peak from frozen stone, pillars pierce the sky. The Betrayer lurks in shadows deep, watching with its eye.
 ***
 
 ### Groudon (As the Ground Quakes)
@@ -70,8 +70,10 @@ Riddle Needed.
 ***
 
 ### Mew & Mewtwo (Human Nature)
-Peace at right, Frozen in the flow of time,
-Where they meet, Humanity will pay the price.
+Frozen aperture, abandoned and feared,
+The price of curiosity, humans revered.
+A blinking alarm, winds blowing westwards,
+For the toll of Human Nature, is sacrilege to all
 ***
 
 ### Moltres (Avenging Flames)
