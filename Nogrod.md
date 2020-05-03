@@ -55,7 +55,6 @@ On the surface you can expect to encounter the following pokémon:
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Hitmontop](https://pixelmonmod.com/wiki/index.php?title=Hitmontop)|SPECIAL DEFENSE|2||
 |[Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock)|ATTACK|2||
 |[Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)|ATTACK|1||
 
