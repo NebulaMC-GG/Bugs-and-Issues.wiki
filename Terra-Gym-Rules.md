@@ -34,39 +34,40 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 5. Lucario-Mega
 6. Metagross-Mega
 7. Salamence-Mega
-8. Medicham-Mega
-9. Mawile-Mega
+8. Arceus
+9. Deoxys
+10. Dialga
+11. Genesect
+12. Giratina
+13. Groudon
+14. Ho-Oh
+15. Hoopa-Unbound
+16. Kyogre
+17. Kyurem-White
+18. Lugia
+19. Lunala
+20. Marshadow
+21. Mewtwo
+22. Naganadel
+23. Necrozma Dawn Wings/Dusk Mane
+24. Palkia
+25. Pheromosa
+26. Reshiram
+27. Shaymin-Sky
+28. Solgaleo
+29. Xerneas
+30. Yveltal
+31. Zekrom
+32. All Zygarde Forms
+33. Rayquaza (yes this includes mega)
 
-**LEGENDARY POKEMON BANNED IN ADVANCED**
-1. Arceus
-2. Deoxys
-3. Dialga
-4. Genesect
-5. Giratina
-6. Groudon
-7. Ho-Oh
-8. Hoopa-Unbound
-9. Kartana
-10. Kyogre
-11. Kyurem-White
-12. Lugia
-13. Lunala
-14. Magearna
-15. Marshadow
-16. Mewtwo
-17. Naganadel
-18. Necrozma Dawn Wings/Dusk Mane
-19. Palkia
-20. Pheromosa
-21. Reshiram
-22. Shaymin-Sky
-23. Solgaleo
-24. Tapu Lele
-25. Xerneas
-26. Yveltal
-27. Zekrom
-28. All Zygarde Forms
-29. Rayquaza (yes this includes mega)
+**POKEMON BANNED IN VANHA ADVANCED**
+
+1. Tapu Lele
+2. Kartana
+3. Mawile-Mega
+4. Medicham-Mega
+5. Battle Bond Greninja
 
 **COMPETITIVE TIPS**
 
