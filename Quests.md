@@ -67,6 +67,7 @@ The following quests start in or around Kuan-Ti.
 |Gone with the Wind|Deedee Derman|-407 129 -1148|15|None|
 |Lost at Sea||-353 62 -1250|15|None|
 |Man and Mankey|Tatenda|-418 77 -1262|15|None|
+|Moonlit Memories|Yora|393 69 -1288|15|None|
 |Stardust Poachers|Samuel|-409 78 -1247|15|None|
 |The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
 |The Mindless Traveler Ch2|Guru|-475 66 -1257|15|Completed The Mindless Traveler Ch1|
