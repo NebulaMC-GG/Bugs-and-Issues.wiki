@@ -13,7 +13,6 @@
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 * [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Terra-Legend-Spawning)
 * [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
-* [**Dynamap**](http://158.69.121.27:8124/)
 
 ## Vanha
 * [**Nyr**](https://github.com/ObliqueNetwork/Terra/wiki/Nyr)
