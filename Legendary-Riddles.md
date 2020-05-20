@@ -80,6 +80,11 @@ For the toll of Human Nature, is sacrilege to all
 From deep within the hollow, an inferno stirs anew. Scorching the sands, the palms, and splitting a family in two.
 ***
 
+### Necrozma (Nyctophobia)
+Within the land of the dead, an ancient being awakens.
+In the tomb of the fallen, where man's pride meets their maker.
+***
+
 ### Phione (A Soul for a Soul)
 Where beginnings start, a disaster brews. To get to the heart, question the crews.
 ***
