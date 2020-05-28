@@ -65,8 +65,12 @@ The city of tesla, towers high as the sky,
 A cry for help, three stories high.
 ***
 
+### Manaphy (The Sickly Prince)
+An ocean infected, a prince near death's door. In the city of thunder, a tired scientist seeks more.
+***
+
 ### Mespirit (Passion is Key)
-Riddle Needed.
+A young boy missing as of late, chosen by a spirit to fulfill his fate. The lands of life will issue this decree, it spirals and weaves, but your passion is key.
 ***
 
 ### Mew & Mewtwo (Human Nature)
@@ -119,4 +123,12 @@ Whether it be the birth of new life, or the relentless tide of death, these beas
 
 ### Zapdos (The Arbiter's Downfall)
 Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.
+***
+
+### Zekrom (An Ideal World)
+Thunderer of the Heavens, Soon to be chained by Despair, To free it from a Shell of Steel, Search the City of the Lair.
+***
+
+### Zeraora (Cataclysmic Nature)
+The corruption of the land, runs deep within, Their morality of man, twisted and grim. The strongest of fighters, are mere thralls, For their cataclysmic nature, will spell their fall.
 ***
