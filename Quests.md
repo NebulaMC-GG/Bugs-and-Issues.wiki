@@ -206,8 +206,8 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
-|Cataclysmic Nature|Zeraora|65|None|
-|Enter the Dojo|Azelf|45|None|
+|_Cataclysmic Nature_|Zeraora|65|None|
+|_Enter the Dojo_|Azelf|45|None|
 |_Fallen but not Forgotten_|Rayquaza|100|None|
 |_Flute of the Pure Note_|Jirachi|60|None|
 |_For the Greater Good_|Cobalion|150|Completed Vengeance at its Finest|
@@ -221,7 +221,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Betrayer's Oubliette_|Giratina|140|Completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
 |_The Helix Foundation_|Deoxys|140|Completed _Fallen but not Forgotten_, and _The Sunbrite Conspiracy_|
 |_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
-|_The Sickly Prince_|Manaphy|75|Completed _A Gold Experience_, and _A Soul for a Soul_.|
+|_The Sickly Prince_|Manaphy|75|Completed _A Gold Experience_, and _A Soul for a Soul_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
 |_Warrior of Animosity_|Terrakion|150|Completed _Fallen Warriors_|
 |_Warrior of Heroism_|Keldeo|150|Completed _Fallen Warriors_|
