@@ -29,7 +29,7 @@ Across the peak from frozen stone, pillars pierce the sky. The Betrayer lurks in
 ***
 
 ### Groudon (As the Ground Quakes)
-Old towns fall, new towns arise. When the dragons awake, the grounds they quake.
+Old towns fall, new towns arise. When the dragons awake, the grounds shall quake.
 ***
 
 ### Heatran (Trials of a Magma Storm)
