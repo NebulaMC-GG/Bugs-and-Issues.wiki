@@ -60,6 +60,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 31. Zekrom
 32. All Zygarde Forms
 33. Rayquaza (yes this includes mega)
+34. Melmetal
 
 **POKEMON BANNED IN VANHA ADVANCED**
 
