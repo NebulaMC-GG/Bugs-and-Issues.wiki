@@ -636,10 +636,10 @@
 ## Karrablast
 * [Karrablast-Voh](https://imgur.com/r8w7hkM)
 * [Karrablast-Voh2](https://imgur.com/w8ENB42)
-* [Karrablast-Blitz](https://imgur.com/w8ENB42)
+* [Karrablast-Blitz](https://imgur.com/qJnSLcu)
 
 ## Kartana
-* [Kartana-Blitz](https://imgur.com/qJnSLcu)
+* [Kartana-Blitz](https://imgur.com/fSoNCa0)
 
 ## Kecleon
 * [Kecleon-Denraiden](https://i.imgur.com/irvlsfP.png)
