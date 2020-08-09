@@ -1,6 +1,6 @@
 ## Textures are available through use of a Texture Voucher. You can obtain these vouchers in the Store Crate or through the in game command of /buyvoucher texture (username). Vouchers purchased using this command cost $30,000.
 
-### <a href="https://cdn.discordapp.com/attachments/184691649778155521/740720336856678420/Oblique_Pack3.5.zip">Latest standalone download for the Oblique Texture Pack</a>
+### <a href="https://cdn.discordapp.com/attachments/184691649778155521/741807167346049044/Oblique_Pack3.5.1.zip">Latest standalone download for the Oblique Texture Pack</a>
 
 ## Quick Search
 * [A](https://github.com/ObliqueNET/Terra/wiki/Textures#abra)
@@ -32,6 +32,13 @@
 
 ## Abra
 * [Abra-Primalcynd](https://imgur.com/arFAZfK)
+
+## Absol
+* [Absol-Tinemither](https://imgur.com/hAwet7l)
+* [Absol-Mega-Tinemither](https://imgur.com/nu7Z91R)
+
+## Accelgor
+* [Accelgor-Blitz](https://imgur.com/3D3Edkq)
 
 ## Aegislash
 * [Aegislash-Star](https://i.imgur.com/EqIHtbS.png)
@@ -281,6 +288,9 @@
 * [Crobat-Voh](https://i.imgur.com/ep5rmsg.png)
 * [Crobat-Voh2](https://i.imgur.com/0Uv6fJX.png)
 
+## Crustle
+* [Crustle-Voh](https://imgur.com/sviIDFm)
+
 ## Cryogonal
 * [Cryogonal-Voh](https://i.imgur.com/6TPMf0P.png)
 * [Cryogonal-Primalcynd](https://imgur.com/Pj8ppuW)
@@ -365,6 +375,9 @@
 ## Dusknoir
 * [Dusknoir-Shap](https://i.imgur.com/wawotvS.png)
 
+## Dwebble
+* [Dwebble-Voh](https://imgur.com/Oj2TCqB)
+
 ## Eelektross
 * [Eelektross-Primalcynd](https://i.imgur.com/xWGvaLw.png)
 
@@ -391,6 +404,7 @@
 * [Escavalier-Voh](https://i.imgur.com/Q9OBgMy.png)
 * [Escavalier-Voh2](https://i.imgur.com/9BaWgA3.png)
 * [Escavalier-Primalcynd](https://i.imgur.com/EYJKv7W.png)
+* [Escavalier-Blitz](https://imgur.com/PlabKXp)
 
 ## Espeon
 * [Espeon-Star](https://i.imgur.com/DFaARp7.png)
@@ -619,8 +633,13 @@
 ## Kadabra
 * [Kadabra-Primalcynd](https://imgur.com/wDKypSn)
 
+## Karrablast
+* [Karrablast-Voh](https://imgur.com/r8w7hkM)
+* [Karrablast-Voh2](https://imgur.com/w8ENB42)
+* [Karrablast-Blitz](https://imgur.com/w8ENB42)
+
 ## Kartana
-* [Kartana-Blitz](https://i.imgur.com/2rV0vvl.png)
+* [Kartana-Blitz](https://imgur.com/qJnSLcu)
 
 ## Kecleon
 * [Kecleon-Denraiden](https://i.imgur.com/irvlsfP.png)
@@ -799,8 +818,12 @@
 * [Minior-Meteor-Primalcynd](https://imgur.com/kXyqAZx)
 * [Minior-Core-Primalcynd](https://imgur.com/5h3ql26)
 
+## Misdreavus
+* [Misdreavus-Voh](https://imgur.com/qwhzzi8)
+
 ## Mismagius
 * [Mismagius-Primalcynd](https://imgur.com/8o2GJRg)
+* [Mismagius-Voh](https://imgur.com/IOymbLv)
 
 ## Moltres
 * [Moltres-Voh](https://i.imgur.com/QhVllrd.png)
@@ -917,9 +940,17 @@
 ## Piplup
 * [Piplup-Ceniza](https://imgur.com/b6JHpmh)
 
+## Poliwag
+* [Poliwag-Voh](https://imgur.com/iMbsoQ0)
+* [Poliwag-Voh2](https://imgur.com/NetVbpF)
+
+## Poliwhirl
+* [Poliwhirl-Voh](https://imgur.com/6BXbBzH)
+* [Poliwhirl-Voh2](https://imgur.com/NetVbpF)
+
 ## Poliwrath
 * [Poliwrath-Voh](https://imgur.com/8YVKatg)
-* [Poliwrath-Voh2](https://imgur.com/6JmOZvV)
+* [Poliwrath-Voh2](https://imgur.com/Eey9QE9)
 
 ## Ponyta
 * [Ponyta-Voh](https://imgur.com/L0P0lVN)
@@ -1103,6 +1134,9 @@
 * [Shellos-West-Ceniza](https://imgur.com/ikM4a4C)
 * [Shellos-West2-Ceniza](https://imgur.com/0BGKkYZ)
 
+## Shelmet
+* [Shelmet-Blitz](https://imgur.com/vQ9cV92)
+
 ## Shiinotic
 * [Shiinotic-Voh](https://i.imgur.com/ORkJYBb.png)
 * [Shiinotic-Primalcynd](https://imgur.com/QbYIfG7)
@@ -1242,6 +1276,9 @@
 ## Trevenant
 * [Trevenant-Shap](https://i.imgur.com/4hmZLya.png)
 
+## Tropius
+* [Tropius-Blitz](https://imgur.com/3pGIxLx)
+
 ## Trubbish
 * [Trubbish-Textures](https://i.imgur.com/4vFIQyv.png)
 
@@ -1308,6 +1345,12 @@
 ## Venipede
 * [Venipede-Voh](https://imgur.com/xzkpvxq)
 
+## Venonat
+* [Venonat-Voh](https://imgur.com/Mu85mEX)
+
+## Venomoth
+* [Venomoth-Voh](https://imgur.com/Mb7eZzX)
+
 ## Venusaur
 * [Venusaur-Primalcynd](https://imgur.com/7hCTaft)
 * [Venusaur-Mega-Primalcynd](https://imgur.com/cBHcdTs)
@@ -1323,6 +1366,7 @@
 
 ## Vivillon
 * [Vivillon-Fancy-Shap](https://i.imgur.com/uo0yFBR.png)
+* [Vivillon-Meadow-Ranger17](https://imgur.com/e76hJNl)
 
 ## Volcanion
 * [Volcanion-Voh](https://i.imgur.com/yt8Baax.png)
