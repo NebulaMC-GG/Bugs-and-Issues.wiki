@@ -54,6 +54,10 @@ Young child, this is goodbye, this debris is your last sacrifice.
 In the freezing north, something stirs below the seafloor. You’ve looked to the skies and touched the earth, now listen to the ocean; hear its primal roar.
 ***
 
+### Latias/Latios (The Heroes Aligned)
+Within the city of dragons, a zealot of the land treads fate. Forgotten heroes of blue and red, pursued endlessly by foes unsaid.
+***
+
 ### Lugia (A Whale of a Tale)
 A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.
 ***
