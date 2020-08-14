@@ -220,6 +220,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_The Arbiter's Downfall_|Zapdos|80|Completed _The Monarch's Labyrinth_|
 |_The Betrayer's Oubliette_|Giratina|140|Completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
 |_The Helix Foundation_|Deoxys|140|Completed _Fallen but not Forgotten_, and _The Sunbrite Conspiracy_|
+|_The Heroes Aligned_|Latias|130|Completed _As the Ground Quakes_|
 |_The Monarch's Labyrinth_|Articuno|45|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
 |_The Sickly Prince_|Manaphy|75|Completed _A Gold Experience_, and _A Soul for a Soul_|
 |_Trials of a Magma Storm_|Heatran|90|Level 30 catching|
