@@ -13,7 +13,6 @@ The following quests start in or around Nyr.
 |Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|Be in the Vulpe Guild|
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
-|Riddle Me This||-151 73 -277|35|None|
 |The Heart of the Cards|Jacob|-110 67 -352|0|None|
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
