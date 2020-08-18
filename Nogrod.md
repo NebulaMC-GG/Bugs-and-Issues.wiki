@@ -71,6 +71,7 @@ If you venture into the mine shafts beneath the city you will find more pokémon
 |[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1|-786, 31, -755|
 |[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
 |[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1|-763, 44, -697|
+|[Metapod](https://pixelmonmod.com/wiki/index.php?title=Metapod)|DEFENSE|2|-667, 79, -769|
 ___
 
 ## Economy
