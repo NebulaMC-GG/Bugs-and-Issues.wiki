@@ -48,6 +48,7 @@ The following quests start in or around Nogrod.
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dmitry|-647 118 -710|10|None|
 |Punk Problems|Dennis|-687 77 -713|10|None|
+|Rapid Complications|Enginer Richard|-675 107 -690|10|None|
 |The Electric Demon|Simon|-684 95 -727|10|None|
 |The Fountain of Youth|Leia|-673 84 -741|10|None|
 |The Steel Curtain|Rowan Grizzlehands|-631 102 -780|10|None|
@@ -186,6 +187,7 @@ The following quests do not start in any town.
 |Rogue Kangaskhan|Helen|-389 127 28|5|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
+|Skyward Patent|Munin|-161 63 980|30|None|
 |The CATastrophe||692 69 50|25|None|
 |The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion and Riddle Me This|
 
