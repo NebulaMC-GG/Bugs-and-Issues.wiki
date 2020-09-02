@@ -37,23 +37,3 @@
 * [**Oxus Guild**](https://github.com/ObliqueNET/Terra/wiki/Oxus-Guild)
 * [**Erudi Covenant**](https://github.com/ObliqueNET/Terra/wiki/Erudi-Covenant)
 * [**Vulpe Brotherhood**](https://github.com/ObliqueNET/Terra/wiki/Vulpe-Brotherhood)
-
-## Vanha Gym Info
-- Agni: Ground - Challenger's max level: 25
-- Nogrod: Electric - Challenger's max level: 35
-- Kuan-Ti: Dark - Challenger's max level: 45
-- Ione: Water - Challenger's max level: 55
-- Skadi: Ghost/Normal - Challenger's max level: 65
-- Arvandor: Bug/Rock - Challenger's max level: 75
-- Tesla: Poison/Flying - Challenger's max level: 85
-- Highrift: Dragon/Steel - Challenger's max level: 95
-
-## Heill Gym Info
-- Coldest Stone: Ice - Challenger's max level: 40
-- Resonating Terra: Ground - Challenger's max level: 50
-- Sleeping Sting: Poison - Challenger's max level: 60
-- Endless Night: Dark - Challenger's max level: 70
-- Time Lost: Grass/Water - Challenger's max level: 75
-- War: Bug/Steel - Challenger's max level: 85
-- Snapping Dragon Dojo: Fairy/Fighting - Challenger's max level: 95
-- Final Flight: Electric/Flying - Challenger's max level: 100
