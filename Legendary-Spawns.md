@@ -8,8 +8,8 @@
 |[Celebi](https://pixelmonmod.com/wiki/index.php?title=Celebi)|Forest|Night|Land||
 |[Cobalion](https://pixelmonmod.com/wiki/index.php?title=Cobalion)|Forest Hills|Dawn/Dusk|Land||
 |[Cosmog](https://pixelmonmod.com/wiki/index.php?title=Cosmog)|Sunflower Plains|Night|Land||
-|[Cresselia](https://pixelmonmod.com/wiki/index.php?title=Cresselia)|Birch Forest/M|Night|Land|Full Moon|
-|[Darkrai](https://pixelmonmod.com/wiki/index.php?title=Darkrai)|Roofed Forest M|Night|Land|New Moon|
+|[Cresselia](https://pixelmonmod.com/wiki/index.php?title=Cresselia)|Birch Forest/M|Night|Land||
+|[Darkrai](https://pixelmonmod.com/wiki/index.php?title=Darkrai)|Roofed Forest M|Night|Land||
 |[Deoxys](https://pixelmonmod.com/wiki/index.php?title=Deoxys)|Mushroom Island|Night|Land||
 |[Dialga](https://pixelmonmod.com/wiki/index.php?title=Dialga)|Taiga|Day|Land||
 |[Diancie](https://pixelmonmod.com/wiki/index.php?title=Diancie)|All|Day|Underground|Max Y=24|
