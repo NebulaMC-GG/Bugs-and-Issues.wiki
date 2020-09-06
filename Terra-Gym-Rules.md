@@ -1,15 +1,15 @@
 Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
-1. Players may refight a gym once every 12 hours, excluding Ground normal which has a 8 hour cooldown between fights. Gym Leaders are allowed to accept fights before the cooldown expires however this is up to them. Please do not hound them. 
+1. Players may re-fight a gym once every 12 hours, excluding Ground normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
-3. Players must show the normal badge to challenge advanced.
+3. Players must show the previous gym's badge to fight the next one, and the normal badge of a gym to challenge advanced.
 4. Selling of gym badges is forbidden.
 5. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms.
 6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
 7. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
 8. Using the bag option is banned.
-9. Z-Moves are only allowed in advanced Vhanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
+9. Z-Moves are only allowed in advanced Vanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
 10. Causing an infinite battle is banned.
 11. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 12. Legendary Pokemon and Ultra Beasts are banned in all normal Vhanha gym fights.
