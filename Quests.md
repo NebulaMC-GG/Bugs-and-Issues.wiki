@@ -47,6 +47,7 @@ The following quests start in or around Nogrod.
 |Bump in the Night|Jaul the hunter|-683 76 -703|10|None|
 |Minertech5000|Salesman Joran|-722 75 -693|10|None|
 |New in Town|Dmitry|-647 118 -710|10|None|
+|Out of Steam|Conductor Enway|-742 81 -668|10|None|
 |Punk Problems|Dennis|-687 77 -713|10|None|
 |Rapid Complications|Enginer Richard|-675 107 -690|10|None|
 |The Electric Demon|Simon|-684 95 -727|10|None|
@@ -83,6 +84,7 @@ The following quests start in or around Ione.
 |Icy Reception|Reynard|156 77 -531|20|None|
 |Keen Eye|Chester|139 97 -625|20|None|
 |Remember to Exorcise|Regan|122 97 -563|20|None|
+|Small Fry|Ione Sewer Worker|228 63 -555|20|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|20|Completed The Mindless Traveler Ch2|
 |Toxic Crooks|Agostino|172 88 -560|20|Completed The Pirate's Treasure|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|20|None|
@@ -190,6 +192,7 @@ The following quests do not start in any town.
 |Skyward Patent|Munin|-161 63 980|30|None|
 |The CATastrophe||692 69 50|25|None|
 |The Fool and the Nuzleaf||-1309, 79, -287|50|Completed Pick your Potion and Riddle Me This|
+|Zero Hour||469 90 -673|30|None|
 
 ***
 
