@@ -134,7 +134,9 @@ The following quests start in or around Tesla.
 |Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
 |Porygon’s Conundrum|Suzanne|-23 101 496|30|None|
+|Ringing Bloom|Hira|-42 116 476|50|Completed Moonlit Memories and Suntouched Sentiments|
 |Static|Quincy|-7 122 435|30|None|
+|Suntouched Sentiments|Hira|-42 116 476|30|None|
 |Teleportal|Dr. Graceland|-40 141 442|35|None|
 |The Electric Mouse|Worker James|-12 115 550|30|None|
 |The Sunbrite Conspiracy|Walter Redleaf|-8 102 469|30|None|
