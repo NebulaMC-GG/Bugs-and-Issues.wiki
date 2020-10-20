@@ -25,52 +25,45 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 5. Battle Bond Greninja may only be used in Heill gyms starting from the 5th one
 6. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 7. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
-8. NO Dynamax
+8. No Dynamax
 
-**BANNED POKEMON**
-1. Aegislash
-2. Gengar-Mega
-3. Blaziken (includes mega)
-4. Kangaskhan-Mega
-5. Lucario-Mega
-6. Metagross-Mega
-7. Salamence-Mega
-8. Arceus
-9. Deoxys
-10. Dialga
-11. Genesect
-12. Giratina
-13. Groudon
-14. Ho-Oh
-15. Hoopa-Unbound
-16. Kyogre
-17. Kyurem-White
-18. Lugia
-19. Lunala
-20. Marshadow
-21. Mewtwo
-22. Naganadel
-23. Necrozma Dawn Wings/Dusk Mane
-24. Palkia
-25. Pheromosa
-26. Reshiram
-27. Shaymin-Sky
-28. Solgaleo
-29. Xerneas
-30. Yveltal
-31. Zekrom
-32. All Zygarde Forms
-33. Rayquaza (yes this includes mega)
-34. Melmetal
-35. Galarian Darmanitan
-
-**POKEMON BANNED IN VANHA ADVANCED**
-
-1. Tapu Lele
-2. Kartana
-3. Mawile-Mega
-4. Medicham-Mega
-5. Battle Bond Greninja
+**BANNED POKEMON** 
+1. Gengar-Mega
+2. Blaziken (includes mega)
+3. Kangaskhan-Mega
+4. Lucario-Mega
+5. Metagross-Mega
+6. Salamence-Mega
+7. Arceus
+8. Deoxys
+9. Dialga
+10. Genesect
+11. Giratina
+12. Groudon
+13. Ho-Oh
+14. Hoopa-Unbound
+15. Kyogre
+16. Kyurem-White
+17. Lugia
+18. Lunala
+19. Marshadow
+20. Mewtwo
+21. Naganadel
+22. Necrozma Dawn Wings/Dusk Mane
+23. Palkia
+24. Pheromosa
+25. Reshiram
+26. Shaymin-Sky
+27. Solgaleo
+28. Xerneas
+29. Yveltal
+30. Zekrom
+31. All Zygarde Forms
+32. Rayquaza (yes this includes mega)
+33. Melmetal
+34. Galarian Darmanitan
+35. Kartana
+36. Battle Bond Greninja
 
 **COMPETITIVE TIPS**
 
