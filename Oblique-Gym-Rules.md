@@ -39,7 +39,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 
 **LEGENDARY POKEMON BANNED IN ADVANCED**
 1. Arceus
-2. Deoxys
+2. Deoxys (Includes all forms)
 3. Dialga
 4. Genesect
 5. Giratina
