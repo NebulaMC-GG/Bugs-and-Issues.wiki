@@ -38,6 +38,8 @@ The challenge every trainer must prepare for, their battle with The Elite Four a
 |Wonder Room|Status|Psychic|--|--|The user creates a bizarre area in which Pokémon's Defense and Sp. Def stats are swapped for five turns.|1 MB|
 |Uproar|Special|Normal|90|100%|The user attacks in an uproar for three turns. During that time, no Pokémon can fall asleep.|1 MB|
 |Zen Headbutt|Physical|Psychic|80|90%|The user focuses its willpower to its head and attacks the target. This may also make the target flinch.|3 MB|
+|Expanding Force|Special|Psychic|80|100%|The user attacks the target with its psychic power. This move's power goes up and damages all opposing Pokémon on Psychic Terrain.|3 MB|
+|Terrain Pulse|Special|Normal|50|100%|The user utilizes the power of the terrain to attack. This move's type and power changes depending on the terrain when it's used.|3 MB|
 
 ## Economy
 
