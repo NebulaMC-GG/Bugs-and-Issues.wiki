@@ -64,6 +64,8 @@ Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the west
 |Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
 |Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
 |Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
+|Burning Jealousy|Special|Fire|70|100%|The user attacks with energy from jealousy. This leaves all opposing Pokémon that have had their stats boosted during the turn with a burn.| 3 MB|
+|Scorching Sands|Special|Ground|70|100%|The user throws scorching sand at the target to attack. This may also leave the target with a burn.| 3MB
 ___
 
 ## Economy
