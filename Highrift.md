@@ -50,6 +50,7 @@ ___
 |Outrage|Physical|Dragon|120|100%|The user rampages and attacks for two to three turns. The user then becomes confused.|4 MB|
 |Sky Attack|Physical|Flying|200|90%|A second-turn attack move where critical hits land more easily. This may also make the target flinch.|2 MB|
 |Tailwind|Status|Flying|--|--|The user whips up a turbulent whirlwind that ups the Speed stat of the user and its allies for four turns.|2 MB|
+|Dual Wingbeat|Physical|Flying|40|90%|The user slams the target with its wings. The target is hit twice in a row.|3 MB|
 ___
 
 ### Pokémon Spawning
