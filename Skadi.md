@@ -54,6 +54,8 @@ ___
 |Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 MB|
 |Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 MB|
 |Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 MB|
+|Lash Out|Physical|Dark|75|100%|The user lashes out to vent its frustration toward the target. If its stats were lowered during the turn, the power of this move is doubled.|3 MB|
+|Triple Axel|Ice|Physical|20|90%|A consecutive three-kick attack that becomes more powerful with each successful hit.|3 MB|
 ___
 
 ### Pokémon Spawning
