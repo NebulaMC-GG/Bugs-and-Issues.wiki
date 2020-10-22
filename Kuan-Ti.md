@@ -59,6 +59,7 @@ Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge
 |Low Kick|Physical|Fighting|--|100%|A powerful low kick that makes the target fall over. The heavier the target, the greater the move's power.|2 MB|
 |Secret Sword|Special|Fighting|85|100%|The user cuts with its long horn. The odd power contained in the horn does physical damage to the target.|4 MB|
 |Superpower|Physical|Fighting|120|100%|The user attacks the target with great power. However, this also lowers the user's Attack and Defense stats.|4 MB|
+|Coaching|Status|Fighting|--|--|The user properly coaches its ally Pokémon, boosting their Attack and Defense stats.|1 MB|
 
 ***
 
