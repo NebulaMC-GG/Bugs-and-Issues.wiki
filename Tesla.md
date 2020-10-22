@@ -46,6 +46,9 @@ ___
 |Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 MB|
 |Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 MB|
 |Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 MB|
+|Rising Voltage|Special|Electric|70|100%|The user attacks with electric voltage rising from the ground. This move's power doubles when the target is on Electric Terrain.|4 MB|
+|Corrosive Gas|Status|Poison|--|100%|The user surrounds everything around it with highly acidic gas and melts away items they hold.|1 MB|
+|Shell Side Arm|Special|Poison|90|100%|This move inflicts physical or special damage, whichever will be more effective. This may also poison the target.|3 MB|
 ___
 
 ### Pokémon Spawning
