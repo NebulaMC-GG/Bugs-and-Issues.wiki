@@ -52,6 +52,9 @@ ___
 |Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
 |Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
 |Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
+|Misty Explosion|Special|Fairy|100|100%|The user attacks everything around it and faints upon using this move. This move's power is increased on Misty Terrain.|3 MB
+|Grassy Glide|Physical|Grass|70|100%|Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.|4 MB|
+|Skitter Smack|Physical|Bug|70|90%|The user skitters behind the target to attack. This also lowers the target's Sp. Atk stat.|3 MB|
 ___
 
 ### Pokémon Spawning
