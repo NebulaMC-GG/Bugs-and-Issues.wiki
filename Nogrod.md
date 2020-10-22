@@ -46,6 +46,7 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 |Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|3 MB|
 |Iron Tail|Physical| Steel| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 MB|
 |Stealth Rock|Status|Rock|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 MB|
+|Meteor Beam|Special|Rock|120|90%|In this two-turn attack, the user gathers space power and boosts its Sp. Atk stat, then attacks the target on the next turn.|4 MB|
 ___
 
 ### Pokémon Spawning
