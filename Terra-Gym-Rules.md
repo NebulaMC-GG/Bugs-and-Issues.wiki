@@ -64,6 +64,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 34. Galarian Darmanitan
 35. Kartana
 36. Battle Bond Greninja
+37. Rillaboom
 
 **COMPETITIVE TIPS**
 
