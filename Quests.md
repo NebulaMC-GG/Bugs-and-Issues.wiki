@@ -130,7 +130,7 @@ The following quests start in or around Tesla.
 |A Little Touch of Color|Alfred|47 122 503|30|None|
 |A Gold Experience|Jolyn|-73 105 462|30|None|
 |A Vigilante's Tale|Officer Jenny|31 96 529|30|Completed Teleportal|
-|As the Light Fades|Dr. Graceland|-40 141 442|75|Completed Teleportal and Nyctophobia|
+|As the Light Fades|Dr. Graceland|-40 141 442|50|Completed Teleportal and Nyctophobia|
 |Magnets|Yzma|-129 71 530|35|None|
 |Operation Oblivion|Grumpy Guard|-53 103 568|30|None|
 |Pikachu In Love|Billy Bob Thompson|-58 105 460|30|None|
@@ -172,7 +172,7 @@ The following quests start in or around Ner-Gal.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Dark Aura|Thomas|171 108 70|30|None|
-|Will of Many||233 171 164|30|Completed As the Light Fades|
+|Will of Many||233 171 164|75|Completed As the Light Fades|
 
 ***
 
