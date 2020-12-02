@@ -65,6 +65,8 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 35. Kartana
 36. Battle Bond Greninja
 37. Rillaboom
+38. Kyurem-Black
+39. Darkrai
 
 **COMPETITIVE TIPS**
 
