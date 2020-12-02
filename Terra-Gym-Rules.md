@@ -67,6 +67,8 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 37. Rillaboom
 38. Kyurem-Black
 39. Darkrai
+40. Alakazam-Mega
+
 
 **COMPETITIVE TIPS**
 
