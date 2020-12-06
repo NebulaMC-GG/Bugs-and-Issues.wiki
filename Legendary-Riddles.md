@@ -34,6 +34,10 @@ Old towns fall, new towns arise. When the dragons awake, the grounds shall quake
 On the path of the champions, a trial sits in the dark. The town in ruin and despair, on a journey you will embark.
 ***
 
+### Ho-oh (Burning Ambitions)
+A wealthy man paid for the capture of The Guardian of the Skies. It will make a fine addition to their collection unless you tell him otherwise. The scorching sun hasn't made this criminal talk yet. Getting the tycoon's location out of him is your best bet.
+***
+
 ### Hoopa (Imprisoned)
 Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed, with the power to clench any mans greed.
 ***
