@@ -214,6 +214,7 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|30|Completed Cheery Trainer and The Sand Must Flow|
+|_Burning Ambitions_|Ho-oh|70|Completed A Little Touch of Color|
 |_Cataclysmic Nature_|Zeraora|65|None|
 |_Enter the Dojo_|Azelf|45|None|
 |_Fallen but not Forgotten_|Rayquaza|100|None|
