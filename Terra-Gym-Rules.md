@@ -22,10 +22,9 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 2. Double Team/Minimize
 3. F.E.A.R. of any form
 4. Baton Pass
-5. Battle Bond Greninja may only be used in Heill gyms starting from the 5th one
-6. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
-7. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
-8. No Dynamax
+5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
+6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
+7. No Dynamaxing
 
 **BANNED POKEMON** 
 1. Gengar-Mega
