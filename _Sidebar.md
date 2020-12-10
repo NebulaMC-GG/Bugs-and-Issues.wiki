@@ -10,7 +10,7 @@
 * [**Textures**](https://github.com/ObliqueNET/Terra/wiki/Textures)
 
 ## Guides
-* [**Gym Rules**](https://github.com/ObliqueNET/Server/wiki/Terra-Gym-Rules)
+* [**Gym Rules**](https://github.com/ObliqueNET/Server/wiki/Gym-Rules)
 * [**Player Commands**](https://github.com/ObliqueNET/Terra/wiki/Player-Commands)
 * [**Landlord Commands**](https://github.com/ObliqueNET/Terra/wiki/Landlord-Commands)
 * [**Dexrank Rewards**](https://github.com/ObliqueNET/Terra/wiki/dexrank-Rewards)
