@@ -73,7 +73,7 @@ Alias: `/r`
 
 Replies to your most recent message.
 
-## **Grief Prevention**
+## **Landlord**
 * `/unclaim`
 
 Abandons the claim chunk you are standing in, if owned by you. The chunk claim will be returned to your total.
