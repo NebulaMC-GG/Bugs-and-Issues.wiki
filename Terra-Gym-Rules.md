@@ -1,7 +1,7 @@
 Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
-1. Players may re-fight a gym once every 12 hours, excluding Ground normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
+1. Players may re-fight a gym once every 12 hours, excluding Fire normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
 3. Players must show the previous gym's badge to fight the next one, and the normal badge of a gym to challenge advanced.
 4. Selling of gym badges is forbidden.
