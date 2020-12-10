@@ -5,7 +5,7 @@
 * [Teleportation](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#teleportation)
 * [Economy](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#economy)
 * [Messaging and Mail](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#messaging-and-mail)
-* [Grief Prevention](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#grief-prevention)
+* [Landlord](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#landlord)
 * [Feature](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#features)
 * [Gyms](https://github.com/ObliqueNET/Terra/wiki/Player-Commands#gyms)
 
