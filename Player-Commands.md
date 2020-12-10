@@ -186,14 +186,10 @@ ___
 Sends a marriage proposal to someone. Other /marry commands: `/marry cancel;gift;help;teleport(tp);decline;divorce;list;accept;home:player`
 
 ## **Gyms**
-* `/gyms`
+* `/gym`
+
+Shows all gyms and whether or not they are open or closed. You can challenge the open gyms, or request for a gym battle.
+___
+* `/gym badges`
 
 Shows your progress in defeating the player gyms. A 0 represents an incompletion. A 1 represents beating the gym on normal. A 2 shows you have beat the gym on advanced.
-___
-* `/gyms list`
-
-Shows all gyms and whether or not they are open or closed.
-___
-* `/gyms [Type]`
-
-Shows whether the gym is open, the rewards you will get for beating it, the max level for Pokemon to challenge, shows any online gym leaders.
