@@ -17,7 +17,7 @@ The following quests start in or around Nyr.
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
-|Under The Sea|Donald|-274 67 -307|0|Completed The Pirate's Treasure|
+|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|
 
 ***
 
