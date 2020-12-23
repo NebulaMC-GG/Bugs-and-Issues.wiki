@@ -86,7 +86,7 @@ The following quests start in or around Ione.
 |Remember to Exorcise|Regan|122 97 -563|25|None|
 |Small Fry|Ione Sewer Worker|228 63 -555|25|None|
 |The Mindless Traveler Ch3|Zoey|132 80 -647|25|Completed The Mindless Traveler Ch2|
-|Toxic Crooks|Agostino|172 88 -560|25|Completed The Pirate's Treasure|
+|Toxic Crooks|Agostino|172 88 -560|30|Completed The Pirate's Treasure|
 |Under the Murky Depths|Fred the Fisherman|222 73 -565|25|None|
 
 ***
@@ -96,7 +96,7 @@ The following quests start in or around Skadi.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Avalanche|Ursaring Grylls|513 84 -1035|30|Completed Rogue Kangaskhan|
+|Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rogue Kangaskhan|
 |Heartfelt Gift|Bale|411 70 -867|30|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|30|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|30|None|
@@ -183,14 +183,14 @@ The following quests do not start in any town.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Vulpe Guild, Completed Rogue Kangaskhan and The Jewel Thief|
-|Beneath the Sands|Worker Jones|-886 75 -450|5|None|
+|Beneath the Sands|Worker Jones|-886 75 -450|7``|None|
 |Cold Company|Harry|264 68 -844|25|None|
 |Music under the Mountain||755 101 -637|5|Is in Erudi Guild|
 |On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect||668 68 25|15|None|
 |Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
-|Rogue Kangaskhan|Helen|-389 127 28|5|None|
+|Rogue Kangaskhan|Helen|-389 127 28|7|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
 |Skyward Patent|Munin|-161 63 980|30|None|
@@ -209,12 +209,12 @@ Here is a list of the legendary quests available on the server. Locations are in
 |_A Pure Heart_|Shaymin|120|Completed _Life and Destruction_ and Help at the Pokecenter|
 |_A Soul for a Soul_|Phione|15|Completed _The Pirate's Treasure_ and _Under the Sea_|
 |_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
-|_A Whale of a Tale_|Lugia|120|Level 30 fishing, completed Toxic Crooks, A Little Touch of Color, and The Arbiter's Downfall|
-|_An Ideal World_|Zekrom|75|None|
+|_A Whale of a Tale_|Lugia|150|Level 30 fishing, completed Toxic Crooks, A Little Touch of Color, and The Arbiter's Downfall|
+|_An Ideal World_|Zekrom|145|None|
 |_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
 |_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
 |_Avenging Flames_|Moltres|110|Completed Cheery Trainer and The Sand Must Flow|
-|_Burning Ambitions_|Ho-Oh|70|Completed A Little Touch of Color|
+|_Burning Ambitions_|Ho-Oh|120|Completed A Little Touch of Color|
 |_Cataclysmic Nature_|Zeraora|65|None|
 |_Enter the Dojo_|Azelf|120|None|
 |_Fallen but not Forgotten_|Rayquaza|150|None|
