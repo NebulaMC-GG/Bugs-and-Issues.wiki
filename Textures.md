@@ -474,9 +474,9 @@
 
 ## Gastrodon
 * [Gastrodon-West-Cen](https://imgur.com/4r967CK)
-* [Gastrodon-West-Ceniza2](https://imgur.com/DIRmKcf)
+* [Gastrodon-West-Cen2](https://imgur.com/PtkeV5X)
 * [Gastrodon-East-Cen](https://imgur.com/OI1MLwb)
-* [Gastrodon-East2-Ceniza2](https://imgur.com/ES5SF3B)
+* [Gastrodon-East2-Cen2](https://imgur.com/4okkpql)
 
 ## Gengar
 * [Gengar-Voh](https://i.imgur.com/1jX0xgn.png)
@@ -989,6 +989,12 @@
 * [Rotom-Heat-Blitz](https://imgur.com/U7E4Upn)
 * [Rotom-Wash-Blitz](https://imgur.com/7T9ny4t)
 * [Rotom-Mow-Blitz](https://imgur.com/hGIOiJk)
+* [Rotom-Normal-Cen](https://imgur.com/E0LixmS)
+* [Rotom-Frost-Cen](https://imgur.com/7HJyFOt)
+* [Rotom-Fan-Cen](https://imgur.com/pfMFbIu)
+* [Rotom-Heat-Cen](https://imgur.com/iImuAO4)
+* [Rotom-Wash-Cen](https://imgur.com/LOl80rW)
+* [Rotom-Mow-Cen](https://imgur.com/RdUJBqB)
 
 ## Rufflet
 * [Rufflet-Voh](https://imgur.com/NdsTbKx)
@@ -1070,10 +1076,10 @@
 ## Shellos
 * [Shellos-East-Voh](https://imgur.com/twpcCKz)
 * [Shellos-West-Voh](https://imgur.com/wFqV4OV)
-* [Shellos-East-Ceniza](https://imgur.com/yJkFup3)
-* [Shellos-East2-Ceniza](https://imgur.com/qVLLdDh)
-* [Shellos-West-Ceniza](https://imgur.com/ikM4a4C)
-* [Shellos-West2-Ceniza](https://imgur.com/0BGKkYZ)
+* [Shellos-East-Cen](https://imgur.com/fmrLA87)
+* [Shellos-East-Cen2](https://imgur.com/ENAetyK)
+* [Shellos-West-Cen](https://imgur.com/APMktli)
+* [Shellos-West-Cen2](https://imgur.com/KX87czK)
 
 ## Shelmet
 * [Shelmet-Blitz](https://imgur.com/jKkppUe)
@@ -1210,6 +1216,7 @@
 
 ## Torterra
 * [Torterra-Voh](https://imgur.com/EXjttac)
+* [Torterra-Cen](https://imgur.com/j82YvXh)
 
 ## Totodile
 * [Totodile-Voh](https://imgur.com/nBhdyNt)
@@ -1303,6 +1310,7 @@
 
 ## Vikavolt
 * [Vikavolt-Blitz](https://imgur.com/KkiVUi5)
+* [Vikavolt-Cen](https://imgur.com/eZGLmhd)
 
 ## Virizion
 * [Virizion-Voh](https://i.imgur.com/uoYqSSg.png)
@@ -1350,7 +1358,10 @@
 * [Wormadam-Trash-Primalcynd](https://i.imgur.com/28v6PFd.png)
 
 ## Xatu
-* [Xatu-Ceniza](https://imgur.com/Yfrc5ra)
+* [Xatu-Cen](https://imgur.com/4OND4jk)
+
+## Xurkitree
+* [Xurkitree-Cen](https://imgur.com/gSY9gbU)
 
 ## Yamask
 * [Yamask-Primalcynd](https://imgur.com/0ThOys5)
@@ -1358,6 +1369,7 @@
 ## Yveltal
 * [Yveltal-Shap](https://i.imgur.com/6kBfoUv.png)
 * [Yveltal-Blitz](https://imgur.com/O5RQePj)
+* [Yveltal-Cen](https://imgur.com/uGQfTgo)
 
 ## Zangoose
 * [Zangoose-Star](https://i.imgur.com/AiASh9E.png)
