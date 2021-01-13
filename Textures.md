@@ -755,7 +755,7 @@
 
 ## Milotic
 * [Milotic-Blitz](https://imgur.com/owv9yja)
-* [Milotic-Blitz2](https://i.imgur.com/QWlkbns.png)
+* [Milotic-Blitz2](https://imgur.com/UdRXsPt)
 * [Milotic-Shap](https://i.imgur.com/VfqquFP.png)
 
 ## Mimikyu
@@ -1206,13 +1206,13 @@
 * [Trevenant-Shap](https://i.imgur.com/4hmZLya.png)
 
 ## Tropius
-* [Tropius-Blitz](https://imgur.com/3pGIxLx)
+* [Tropius-Blitz](https://imgur.com/GYTBPZ2)
 
 ## Trubbish
 * [Trubbish-Textures](https://i.imgur.com/4vFIQyv.png)
 
 ## Tsareena
-* [Tsareena-Blitz](https://i.imgur.com/tPKg8YB.png)
+* [Tsareena-Blitz](https://imgur.com/xQ1DsnF)
 
 ## Turtonator
 * [Turtonator-Voh](https://i.imgur.com/MedQwZ0.png)
@@ -1232,12 +1232,12 @@
 * [Tyranitar-Mega-Primalcynd](https://imgur.com/uGH9rDm)
 * [Tyranitar-Mentalist](https://imgur.com/iD0MSBh)
 * [Tyranitar-Mega-Mentalist](https://imgur.com/vgGLtCg)
-* [Tyranitar-Blitz](https://imgur.com/7G5jZfq)
-* [Tyranitar-Mega-Blitz](https://imgur.com/lUG2fOx)
+* [Tyranitar-Blitz](https://imgur.com/eV112XI)
+* [Tyranitar-Mega-Blitz](https://imgur.com/EOGwjKk)
 
 ## Tyrantrum
 * [Tyrantrum-Shap](https://i.imgur.com/kZsd27u.png)
-* [Tyrantrum-Blitz](https://imgur.com/0iyBoOS)
+* [Tyrantrum-Blitz](https://imgur.com/O6IW6di)
 
 ## Umbreon
 * [Umbreon-Shap](https://i.imgur.com/JLgL2hL.png)
@@ -1286,6 +1286,9 @@
 ## Vigoroth
 * [Vigoroth-Voh](https://imgur.com/vh38Hpx)
 
+## Vikavolt
+* [Vikavolt-Blitz](https://imgur.com/KkiVUi5)
+
 ## Virizion
 * [Virizion-Voh](https://i.imgur.com/uoYqSSg.png)
 
@@ -1320,7 +1323,7 @@
 * [Weedle-Star](https://i.imgur.com/ylUA4Go.png)
 
 ## Whimsicott
-* [Whimsicott-Blitz](https://imgur.com/soQdmXC)
+* [Whimsicott-Blitz](https://imgur.com/0iDSWFh)
 
 ## Whirlipede
 * [Whirlipede-Voh](https://imgur.com/R1JhHY7)
@@ -1339,10 +1342,11 @@
 
 ## Yveltal
 * [Yveltal-Shap](https://i.imgur.com/6kBfoUv.png)
-* [Yveltal-Blitz](https://imgur.com/x3er1Fn)
+* [Yveltal-Blitz](https://imgur.com/O5RQePj)
 
 ## Zangoose
 * [Zangoose-Star](https://i.imgur.com/AiASh9E.png)
+* [Zangoose-Blitz](https://imgur.com/FS56qid)
 
 ## Zapdos
 * [Zapdos-Star](https://i.imgur.com/3lvV7bv.png)
