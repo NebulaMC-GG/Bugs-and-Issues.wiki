@@ -653,8 +653,8 @@
 ## Lopunny
 * [Lopunny-Voh](https://i.imgur.com/dw9CLxf.png)
 * [Lopunny-Mega-Voh](https://i.imgur.com/As4idTA.png)
-* [Lopunny-Blitz](https://i.imgur.com/w11oh41.png)
-* [Lopunny-Mega-Blitz](https://i.imgur.com/xDjwv7u.png)
+* [Lopunny-Blitz](https://imgur.com/X8ZKGQK)
+* [Lopunny-Mega-Blitz](https://imgur.com/2Z5W0w3)
 
 ## Lucario
 * [Lucario-Voh](https://i.imgur.com/J22E57o.png)
@@ -675,7 +675,7 @@
 * [Luvdisc-Giogio](https://i.imgur.com/gkl4KXW.png)
 
 ## Luxray
-* [Luxray-Blitz](https://imgur.com/ykAHk0K)
+* [Luxray-Blitz](https://imgur.com/o8Epen6)
 * [Luxray-Momo](https://imgur.com/PCcWmOI)
 
 ## Lycanroc
@@ -692,16 +692,16 @@
 
 ## Magnemite
 * [Magnemite-Primalcynd](https://imgur.com/VbgAJFd)
-* [Magnemite-Blitz](https://imgur.com/u6Lbug6)
+* [Magnemite-Blitz](https://imgur.com/VfxnKSS)
 
 ## Magneton
 * [Magneton-Rhodri](https://imgur.com/3C46sIz)
-* [Magneton-Blitz](https://imgur.com/X7HRzvd)
+* [Magneton-Blitz](https://imgur.com/RAtSysQ)
 
 ## Magnezone
 * [Magnezone-Rhodri](https://i.imgur.com/fpnVv9n.png)
 * [Magnezone-Primalcynd](https://imgur.com/5l0v9Qo)
-* [Magnezone-Blitz](https://imgur.com/tpJXt1s)
+* [Magnezone-Blitz](https://imgur.com/xSKj6Od)
 
 ## Mamoswine
 * [Mamoswine-Voh](https://i.imgur.com/qYeKGqx.png)
@@ -754,7 +754,7 @@
 * [Mightyena-Voh](https://i.imgur.com/3elHavh.png)
 
 ## Milotic
-* [Milotic-Blitz](https://i.imgur.com/R0qKFA3.png)
+* [Milotic-Blitz](https://imgur.com/owv9yja)
 * [Milotic-Blitz2](https://i.imgur.com/QWlkbns.png)
 * [Milotic-Shap](https://i.imgur.com/VfqquFP.png)
 
@@ -886,7 +886,7 @@
 * [Poochyena-Voh](https://imgur.com/Vf0NFPB)
 
 ## Porygon-Z
-* [Porygon-Z-Blitz](https://i.imgur.com/Stz37nq.png)
+* [Porygon-Z-Blitz](https://imgur.com/aCgQucF)
 
 ## Primarina
 * [Primarina-Shap](https://i.imgur.com/lTjFWRc.png)
@@ -911,10 +911,10 @@
 
 ## Ralts
 * [Ralts-Lone](https://i.imgur.com/wWtlrF3.png)
-* [Ralts-Blitz](https://imgur.com/0HxYWxb)
+* [Ralts-Blitz](https://imgur.com/LabiQ58)
 
 ## Rampardos
-* [Rampardos-Blitz](https://imgur.com/I91CUya)
+* [Rampardos-Blitz](https://imgur.com/TEwA6wZ)
 * [Rampardos-Primalcynd](https://imgur.com/WaT3oT9)
 * [Rampardos-dshannon](https://imgur.com/q9P4fw8)
 
@@ -958,7 +958,7 @@
 ## Roserade
 * [Roserade-Voh](https://i.imgur.com/J6OzTlX.png)
 * [Roserade-Primalcynd](https://imgur.com/UryCyGu)
-* [Roserade-Blitz](https://imgur.com/HtAGYb2)
+* [Roserade-Blitz](https://imgur.com/X2HB6jW)
 * [Roserade-Momo](https://imgur.com/tnoAa7G)
 
 ## Rotom
@@ -968,12 +968,12 @@
 * [Rotom-Fan-Primalcynd](https://imgur.com/JoQFDgg)
 * [Rotom-Heat-Primalcynd](https://imgur.com/BshX7Yg)
 * [Rotom-Wash-Primalcynd](https://imgur.com/RM839SU)
-* [Rotom-Normal-Blitz](https://imgur.com/k5C2Sml)
-* [Rotom-Frost-Blitz](https://imgur.com/7JpKkhs)
-* [Rotom-Fan-Blitz](https://imgur.com/JoQFDgg)
-* [Rotom-Heat-Blitz](https://imgur.com/eWmfiYo)
-* [Rotom-Wash-Blitz](https://imgur.com/zsOPxlu)
-* [Rotom-Mow-Blitz](https://imgur.com/8NnWmID)
+* [Rotom-Normal-Blitz](https://imgur.com/sJBOuu4)
+* [Rotom-Frost-Blitz](https://imgur.com/20gHGYo)
+* [Rotom-Fan-Blitz](https://imgur.com/HXrOBPZ)
+* [Rotom-Heat-Blitz](https://imgur.com/U7E4Upn)
+* [Rotom-Wash-Blitz](https://imgur.com/7T9ny4t)
+* [Rotom-Mow-Blitz](https://imgur.com/hGIOiJk)
 
 ## Rufflet
 * [Rufflet-Voh](https://imgur.com/NdsTbKx)
@@ -998,8 +998,8 @@
 * [Salazzle-Primalcynd](https://imgur.com/23TGuH2)
 
 ## Sandslash
-* [Sandslash-Alolan-Shap](https://i.imgur.com/1p531qo.png)
-* [Sandslash-Alolan-Blitz](https://imgur.com/OMjpq2c)
+* [Sandslash-Alola-Shap](https://i.imgur.com/1p531qo.png)
+* [Sandslash-Alola-Blitz](https://imgur.com/9pGsw1j)
 
 ## Sandile
 * [Sandile-Voh](https://imgur.com/KmQLCXI)
@@ -1015,8 +1015,8 @@
 ## Scizor
 * [Scizor-Voh](https://imgur.com/mVsIlIu)
 * [Scizor-Mega-Voh](https://i.imgur.com/G8bzhl9.png)
-* [Scizor-Blitz](https://imgur.com/2VCmxpO)
-* [Scizor-Mega-Voh](https://imgur.com/jEGdgfM)
+* [Scizor-Blitz](https://imgur.com/vOvuAC0)
+* [Scizor-Mega-Blitz](https://imgur.com/ZSsxca8)
 * [Scizor-Momo](https://imgur.com/ntL2FYz)
 
 ## Scolipede
@@ -1025,12 +1025,15 @@
 * [Scolipede-Denraiden2](https://i.imgur.com/u1yte8N.png)
 
 ## Scorbunny
-* [Scorbunny-Primalcynd](https://imgur.com/IClKUp9 )
+* [Scorbunny-Primalcynd](https://imgur.com/IClKUp9)
+
+## Scrafty
+* [Scrafty-Blitz](https://imgur.com/QDhZaZ7)
 
 ## Scyther
 * [Scyther-Voh](https://imgur.com/5I9G6Fq)
 * [Scyther-Shap](https://imgur.com/fKRziVd)
-* [Scyther-Blitz](https://imgur.com/KZ61TSU)
+* [Scyther-Blitz](https://imgur.com/IELvFts)
 
 ## Seadra
 * [Seadra-Voh](https://imgur.com/DVExKS2)
@@ -1058,7 +1061,7 @@
 * [Shellos-West2-Ceniza](https://imgur.com/0BGKkYZ)
 
 ## Shelmet
-* [Shelmet-Blitz](https://imgur.com/vQ9cV92)
+* [Shelmet-Blitz](https://imgur.com/jKkppUe)
 
 ## Shiinotic
 * [Shiinotic-Voh](https://i.imgur.com/ORkJYBb.png)
@@ -1075,7 +1078,7 @@
 * [Sigilyph-Primalcynd](https://i.imgur.com/4NttyR9.png)
 
 ## Skarmory
-* [Skarmory-Blitz](https://i.imgur.com/RLM41cf.png)
+* [Skarmory-Blitz](https://imgur.com/ZSpowOB)
 
 ## Slaking
 * [Slaking-Voh](https://i.imgur.com/ps5sFRV.png)
@@ -1122,7 +1125,11 @@
 * [Staryu-Voh](https://imgur.com/LhZCfU5)
 
 ## Staraptor
-* [Staraptor-Blitz](https://imgur.com/g3oC7EO)
+* [Staraptor-Blitz](https://imgur.com/EsRlnMa)
+
+## Steelix
+* [Steelix-Blitz](https://imgur.com/pjhEBF2)
+* [Steelix-Mega-Blitz](https://imgur.com/pG1njOY)
 
 ## Stufful
 * [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png)
