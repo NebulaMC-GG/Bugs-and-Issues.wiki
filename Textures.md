@@ -38,7 +38,7 @@
 * [Absol-Mega-Tinemither](https://imgur.com/nu7Z91R)
 
 ## Accelgor
-* [Accelgor-Blitz](https://imgur.com/3D3Edkq)
+* [Accelgor-Blitz](https://imgur.com/7VoTnk3)
 
 ## Aegislash
 * [Aegislash-Star](https://i.imgur.com/EqIHtbS.png)
@@ -47,12 +47,12 @@
 * [Aerodactyl-Primalcynd](https://imgur.com/b1afIwZ)
 * [Aerodactyl-Mega-Primalcynd](https://imgur.com/CBm93oo)
 * [Aerodactyl-Shap](https://imgur.com/hNb6RN8)
-* [Aerodactyl-Blitz](https://imgur.com/uD2yaHy)
-* [Aerodactyl-Mega-Blitz](https://imgur.com/kdehap2)
+* [Aerodactyl-Blitz](https://imgur.com/IeJZUa6)
+* [Aerodactyl-Mega-Blitz](https://imgur.com/ozRSTYo)
 
 ## Aggron
-* [Aggron-Blitz](https://i.imgur.com/r6t3Drq.png)
-* [Aggron-Mega-Blitz](https://i.imgur.com/gdDgxd1.png)
+* [Aggron-Blitz](https://imgur.com/TMc5T8e)
+* [Aggron-Mega-Blitz](https://imgur.com/8sYRnsc)
 
 ## Aipom
 * [Aipom-Shap](https://imgur.com/jX7meN9)
@@ -67,8 +67,8 @@
 * [Altaria-Star](https://i.imgur.com/JhwaGni.png)
 * [Altaria-Voh](https://i.imgur.com/wq1MTdp.png)
 * [Altaria-Mega-Voh](https://i.imgur.com/HT5pWhM.png)
-* [Altaria-Blitz](https://imgur.com/v1SEoyT)
-* [Altaria-Mega-Blitz](https://imgur.com/PrjbtpY)
+* [Altaria-Blitz](https://imgur.com/bVRQuVP)
+* [Altaria-Mega-Blitz](https://imgur.com/D8GjUAh)
 
 ## Ambipom
 * [Ambipom-Shap](https://imgur.com/xCdIskn)
@@ -84,14 +84,14 @@
 * [Anorith-Primalcynd](https://imgur.com/Qdk9xUI)
 
 ## Araquanid
-* [Araquanid-Blitz](https://imgur.com/F8IsxNu)
+* [Araquanid-Blitz](https://imgur.com/dKkbxLo)
 
 ## Arbok
 * [Arbok-Primalcynd](https://imgur.com/0WlUoxN)
 * [Arbok-Primalcynd2](https://imgur.com/1MzmLai)
 
 ## Arcanine
-* [Arcanine-Textures](https://i.imgur.com/uyJMrO4.png)
+* [Arcanine-Blitz](https://imgur.com/qjqEQVT)
 * [Arcanine-Momo](https://imgur.com/g3tCknm)
 
 ## Archen
@@ -128,7 +128,7 @@
 ## Basculin
 * [Basculin-Blue-Voh](https://i.imgur.com/lhRHAKu.png)
 * [Basculin-Red-Voh](https://i.imgur.com/szAbES0.png)
-* [Basculin-Red&Blue-Blitz](https://imgur.com/guYMuOK)
+* [Basculin-Red&Blue-Blitz](https://imgur.com/1DHdU4E)
 
 ## Bastiodon
 * [Bastiodon-dshannon](https://imgur.com/uFuLEHX)
@@ -139,8 +139,8 @@
 ## Beedrill
 * [Beedrill-Denraiden](https://i.imgur.com/gB4cQrv.png)
 * [Beedrill-Mega-Denraiden](https://i.imgur.com/B4Qvkqw.png)
-* [Beedrill-Blitz](https://imgur.com/0MGjuMq)
-* [Beedrill-Mega-Blitz](https://imgur.com/3Nc7udI)
+* [Beedrill-Blitz](https://imgur.com/vt17qSV)
+* [Beedrill-Mega-Blitz](https://imgur.com/HWLk9UE)
 
 ## Beldum
 * [Beldum-Voh](https://i.imgur.com/gB4cQrv.png)
@@ -217,6 +217,10 @@
 ## Chatot
 * [Chatot-Primalcynd](https://imgur.com/Dah4DDr)
 
+## Cherrim
+* [Cherrim-Blitz-Overcast](https://imgur.com/nryMZ9Q)
+* [Cherrim-Blitz-Sunshine](https://imgur.com/9aCnXwb)
+
 ## Chewtle
 * [Chewtle-Primalcynd](https://imgur.com/r8zOmkg)
 
@@ -253,12 +257,12 @@
 * [Corphish-Voh](https://i.imgur.com/WvIydS0.png)
 
 ## Corviknight
-* [Corviknight-Blitz](https://imgur.com/0gLEimf)
+* [Corviknight-Blitz](https://imgur.com/WFo39aM)
 
 ## Crawdaunt
 * [Crawdaunt-Voh](https://i.imgur.com/6nBdeOo.png)
 * [Crawdaunt-Shap](https://i.imgur.com/Dmm0hKd.png)
-* [Crawdaunt-Blitz](https://i.imgur.com/CQvSRVe.png)
+* [Crawdaunt-Blitz](https://imgur.com/2Hj99zB)
 
 ## Cranidos
 * [Cranidos-Primalcynd](https://imgur.com/KW7moHz)
@@ -279,25 +283,23 @@
 * [Decidueye-Primalcynd](https://imgur.com/Uh1jKs8)
 
 ## Delcatty
+* [Delcatty-Blitz](https://imgur.com/1YJbuv1)
 * [Delcatty-Shap](https://i.imgur.com/U4aWSTT.png)
 
 ## Delibird
 * [Delibird-Voh](https://i.imgur.com/tkfK9LR.png)
 
 ## Deoxys
-* [Deoxys-Normal-Blitz](https://imgur.com/NEEb5cP)
-* [Deoxys-Attack-Blitz](https://imgur.com/wZIDuOz)
-* [Deoxys-Defense-Blitz](https://imgur.com/FPuDpo1)
-* [Deoxys-Speed-Blitz](https://imgur.com/gTqXjKP)
-
-## Delcatty
-* [Delcatty-Blitz](https://imgur.com/w6cxg5P)
+* [Deoxys-Normal-Blitz](https://imgur.com/deNeKLu)
+* [Deoxys-Attack-Blitz](https://imgur.com/2bX9Q40)
+* [Deoxys-Defense-Blitz](https://imgur.com/jOEPn5u)
+* [Deoxys-Speed-Blitz](https://imgur.com/onJRhdd)
 
 ## Delphox
 * [Delphox-Primalcynd](https://imgur.com/BL3rzdc)
 
 ## Dewpider
-* [Dewpider-Blitz](https://imgur.com/Z8vg68r)
+* [Dewpider-Blitz](https://imgur.com/5Kuj6j7)
 
 ## Dhelmise
 * [Dhelmise-Dshan](https://i.imgur.com/mkc8CmN.png)
@@ -307,8 +309,8 @@
 * [Dialga-Darknega](https://i.imgur.com/NttZTV6.png)
 
 ## Diancie
-* [Diancie-Blitz](https://i.imgur.com/0Nc18dP.png)
-* [Diancie-Mega-Blitz](https://i.imgur.com/nwrd5TE.png)
+* [Diancie-Blitz](https://imgur.com/vOjT4E8)
+* [Diancie-Mega-Blitz](https://imgur.com/3JVOtSO)
 * [Diancie-Denraiden](https://i.imgur.com/SwrzUxK.png)
 * [Diancie-Mega-Denraiden](https://i.imgur.com/bBagS9q.png)
 
@@ -316,7 +318,7 @@
 * [Ditto-Shap](https://imgur.com/sNpwy6e)
 
 ## Doublade
-* [Doublade-Blitz](https://i.imgur.com/zdoLKUP.png)
+* [Doublade-Blitz](https://imgur.com/OEh6uG6)
 * [Doublade-Ceniza](https://imgur.com/3nKKuCo)
 
 ## Dragonair
