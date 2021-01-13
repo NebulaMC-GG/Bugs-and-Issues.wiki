@@ -212,7 +212,7 @@
 * [Charizard-Mega-Y-Primalcynd](https://imgur.com/GDGnEyW)
 
 ## Charjabug
-* [Charjabug-Ceniza](https://imgur.com/uqmBmqN)
+* [Charjabug-Cen](https://imgur.com/X9To2X6)
 
 ## Chatot
 * [Chatot-Primalcynd](https://imgur.com/Dah4DDr)
@@ -228,14 +228,14 @@
 * [Chikorita-Voh](https://i.imgur.com/pAGWfOk.png)
 
 ## Chingling
-* [Chingling-Ceniza](https://imgur.com/UTB6rO4)
+* [Chingling-Cen](https://imgur.com/DpkdIaz)
 
 ## Cinderace
 * [Cinderace-Primalcynd](https://imgur.com/GMwb2fl)
 
 ## Claydol
 * [Claydol-Shap](https://i.imgur.com/G1YC6vL.png)
-* [Claydol-Ceniza](https://imgur.com/rbhgA22)
+* [Claydol-Cen](https://imgur.com/ldEq9nU)
 
 ## Clawitzer
 * [Clawitzer-Blitz](https://imgur.com/J0Dr87x)
@@ -245,6 +245,9 @@
 
 ## Cofagrigus
 * [Cofagrigus-Primalcynd](https://imgur.com/p0acOtD)
+
+## Comfey
+* [Comfey-Cen](https://imgur.com/G2u1Uau)
 
 ## Conkeldurr
 * [Conkeldurr-Shap](https://i.imgur.com/08DXYc5.png)
@@ -266,6 +269,9 @@
 
 ## Cranidos
 * [Cranidos-Primalcynd](https://imgur.com/KW7moHz)
+
+## Cresselia
+* [Cresselia-Cen](https://imgur.com/caUAkoj)
 
 ## Crobat
 * [Crobat-Voh](https://i.imgur.com/ep5rmsg.png)
@@ -376,6 +382,9 @@
 ## Elekid
 * [Elekid-Voh](https://i.imgur.com/R8c9ytT.png)
 
+## Empoleon
+* [Empoleon-Cen](https://imgur.com/R2RQ2Ad)
+
 ## Entei
 * [Entei-Voh](https://i.imgur.com/CQNHaE8.png)
 
@@ -436,6 +445,7 @@
 
 ## Gabite
 * [Gabite-Voh](https://i.imgur.com/x6tlbAA.png)
+* [Gabite-Cen](https://imgur.com/cl2IeUG)
 
 ## Gallade
 * [Gallade-Blitz](https://imgur.com/jhhZuaa)
@@ -446,8 +456,8 @@
 ## Garchomp
 * [Garchomp-Voh](https://i.imgur.com/B5d4SoV.png)
 * [Garchomp-Mega-Voh](https://i.imgur.com/0k1JOAz.png)
-* [Garchomp-Ceniza](https://imgur.com/d60Dmmd)
-* [Garchomp-Mega-Ceniza](https://imgur.com/d6WreE9)
+* [Garchomp-Cen](https://imgur.com/vX6oGd8)
+* [Garchomp-Mega-Cen](https://imgur.com/oCmS7GV)
 * [Garchomp-Blitz](https://imgur.com/KSU98HV)
 
 ## Gardevoir
@@ -463,9 +473,9 @@
 * [Gastly-Star](https://i.imgur.com/qsBpX4o.png)
 
 ## Gastrodon
-* [Gastrodon-West-Ceniza](https://imgur.com/8rUk8fs)
+* [Gastrodon-West-Cen](https://imgur.com/4r967CK)
 * [Gastrodon-West-Ceniza2](https://imgur.com/DIRmKcf)
-* [Gastrodon-East-Ceniza](https://imgur.com/dPbaYKn)
+* [Gastrodon-East-Cen](https://imgur.com/OI1MLwb)
 * [Gastrodon-East2-Ceniza2](https://imgur.com/ES5SF3B)
 
 ## Gengar
@@ -475,6 +485,7 @@
 ## Gible
 * [Gible-Textures](https://i.imgur.com/sxRNws6.png)
 * [Gible-Voh](https://i.imgur.com/SzjXYyx.png)
+* [Gible-Cen](https://imgur.com/FCUcCHg)
 
 ## Gigalith
 * [Gigalith-Star](https://i.imgur.com/Td5N2Cp.png)
@@ -525,7 +536,7 @@
 * [Grookey-Primalcynd](https://imgur.com/bZAagI1)
 
 ## Grubbin
-* [Grubbin-Ceniza](https://imgur.com/4g7ApsW)
+* [Grubbin-Cen](https://imgur.com/An7mV1w)
 
 ## Growlithe
 * [Growlithe-Textures](https://i.imgur.com/UFqMFMr.png)
@@ -721,6 +732,7 @@
 
 ## Marowak
 * [Marowak-Alolan-Primalcynd](https://i.imgur.com/QOGvQ8U.png)
+* [Marowak-Alolan-Cen](https://imgur.com/P1qW4Fm)
 
 ## Meganium
 * [Meganium-Voh](https://i.imgur.com/FTfBbmT.png)
@@ -788,7 +800,7 @@
 * [Musharna-Voh](https://i.imgur.com/CU1S6zV.png)
 
 ## Natu
-* [Natu-Ceniza](https://imgur.com/ynUnHYE)
+* [Natu-Cen](https://imgur.com/1ccszBt)
 
 ## Necrozma
 * [Necrozma-Primalcynd](https://imgur.com/yqDkKgh)
@@ -823,9 +835,11 @@
 
 ## Omanyte
 * [Omanyte-Primalcynd](https://imgur.com/Vcq82FW)
+* [Omanyte-Cen](https://imgur.com/m9NwwvM)
 
 ## Omastar
 * [Omastar-Primalcynd](https://imgur.com/T8RuTkz)
+* [Omastar](https://imgur.com/R7nb6kt)
 
 ## Oricorio
 * [Oricorio-Baile-Primalcynd](https://imgur.com/SsB7hjQ)
@@ -855,7 +869,8 @@
 ## Pidgeot
 * [Pidgeot-Shap](https://i.imgur.com/SzLVPEC.png)
 * [Pidgeot-Mega-Shap](https://i.imgur.com/ysdLNgl.png)
-* [Pidgeot-Mega-Ceniza](https://imgur.com/abEzLFu)
+* [Pidgeot-Cen](https://imgur.com/xrMrTV9)
+* [Pidgeot-Mega-Cen](https://imgur.com/533zMgo)
 
 ## Piloswine
 * [Piloswine-Voh](https://imgur.com/kOVflow)
