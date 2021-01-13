@@ -381,9 +381,8 @@
 
 ## Escavalier
 * [Escavalier-Voh](https://i.imgur.com/Q9OBgMy.png)
-* [Escavalier-Voh2](https://i.imgur.com/9BaWgA3.png)
 * [Escavalier-Primalcynd](https://i.imgur.com/EYJKv7W.png)
-* [Escavalier-Blitz](https://imgur.com/PlabKXp)
+* [Escavalier-Blitz](https://imgur.com/hFOr4RU)
 
 ## Espeon
 * [Espeon-Star](https://i.imgur.com/DFaARp7.png)
@@ -399,17 +398,18 @@
 * [Feraligatr-Voh](https://i.imgur.com/hvxXCo5.png)
 
 ## Ferroseed
-* [Ferroseed-Blitz](https://imgur.com/viNg1Rh)
+* [Ferroseed-Blitz](https://imgur.com/mu05Q1s)
 
 ## Ferrothorn
 * [Ferrothorn-Poofca](https://i.imgur.com/qmPaY2a.png)
-* [Ferrothorn-Blitz](https://imgur.com/2fwhqgJ)
+* [Ferrothorn-Blitz](https://imgur.com/MCiT0nX)
 
 ## Flaaffy
 * [Flaaffy-Primalcynd](https://imgur.com/CViF3iZ)
 
 ## Flareon
 * [Flareon-Primalcynd](https://i.imgur.com/pIO5nNi.png)
+* [Flareon-Blitz](https://imgur.com/sQOZMRo)
 
 ## Flabebe
 * [Flabebe-Primalcynd](https://imgur.com/chc2sLl)
@@ -421,7 +421,7 @@
 * [Florges-Primalcynd](https://imgur.com/1hkVa1v)
 
 ## Flygon
-* [Flygon-Blitz](https://i.imgur.com/8883Jmh.png)
+* [Flygon-Blitz](https://imgur.com/2lowgIX)
 
 ## Foongus
 * [Foongus-Star](https://i.imgur.com/F2snztO.png)
@@ -438,8 +438,8 @@
 * [Gabite-Voh](https://i.imgur.com/x6tlbAA.png)
 
 ## Gallade
-* [Gallade-Blitz](https://i.imgur.com/EwPVFwW.png)
-* [Gallade-Mega-Blitz](https://i.imgur.com/t9GOYKg.png)
+* [Gallade-Blitz](https://imgur.com/jhhZuaa)
+* [Gallade-Mega-Blitz](https://imgur.com/jbP7gIq)
 * [Gallade-Momo](https://imgur.com/BaKdV33)
 * [Gallade-Mega-Momo](https://imgur.com/Secmw32)
 
@@ -448,15 +448,15 @@
 * [Garchomp-Mega-Voh](https://i.imgur.com/0k1JOAz.png)
 * [Garchomp-Ceniza](https://imgur.com/d60Dmmd)
 * [Garchomp-Mega-Ceniza](https://imgur.com/d6WreE9)
-* [Garchomp-Blitz](https://imgur.com/RbCmM9S)
+* [Garchomp-Blitz](https://imgur.com/KSU98HV)
 
 ## Gardevoir
 * [Gardevoir-Shap](https://i.imgur.com/8OFoqfQ.png)
 * [Gardevoir-Lone](https://i.imgur.com/0m2KWiK.png)
 * [Gardevoir-Dshan](https://i.imgur.com/BIx6VMl.png)
 * [Gardevoir-Mega-Dshan](https://i.imgur.com/6qsTmKw.png)
-* [Gardevoir-Blitz](https://imgur.com/q74cxR9)
-* [Gardevoir-Mega-Blitz](https://imgur.com/e651wRD)
+* [Gardevoir-Blitz](https://imgur.com/jV4CVYE)
+* [Gardevoir-Mega-Blitz](https://imgur.com/R04JtzE)
 * [Gardevoir-Momo](https://imgur.com/H7mGacx)
 
 ## Gastly
@@ -478,7 +478,7 @@
 
 ## Gigalith
 * [Gigalith-Star](https://i.imgur.com/Td5N2Cp.png)
-* [Gigalith-Blitz](https://i.imgur.com/kd0JpDt.png)
+* [Gigalith-Blitz](https://imgur.com/p1TxcRe)
 * [Gigalith-Shap](https://i.imgur.com/81K5k6Z.png)
 
 ## Glaceon
@@ -493,7 +493,7 @@
 * [Gliscor-Primalcynd](https://imgur.com/gBqW84W)
 
 ## Gogoat
-* [Gogoat-Blitz](https://i.imgur.com/hdaLUIV.png)
+* [Gogoat-Blitz](https://imgur.com/ty4DbzE)
 
 ## Golisopod
 * [Golisopod-Primalcynd](https://imgur.com/eZugAcn)
@@ -513,12 +513,13 @@
 * [Gossifleur-Primalcynd](https://imgur.com/pwGUK2B)
 
 ## Greninja
-* [Greninja-Blitz](https://i.imgur.com/IDR1j2k.png)
-* [Greninja-Ash-Blitz](https://i.imgur.com/vz0fWW2.png)
+* [Greninja-Blitz](https://imgur.com/7oqnS21)
+* [Greninja-Ash-Blitz](https://imgur.com/pZSS6fC)
 * [Greninja-Momo](https://imgur.com/tGOdXGN)
 
 ## Groudon
-* [Groudon-Primal-Blitz](https://imgur.com/iJR09Tv)
+* [Groudon-Blitz](https://imgur.com/42owwjq)
+* [Groudon-Primal-Blitz](https://imgur.com/9N3IJ6Y)
 
 ## Grookey
 * [Grookey-Primalcynd](https://imgur.com/bZAagI1)
@@ -593,11 +594,10 @@
 
 ## Karrablast
 * [Karrablast-Voh](https://imgur.com/r8w7hkM)
-* [Karrablast-Voh2](https://imgur.com/w8ENB42)
-* [Karrablast-Blitz](https://imgur.com/qJnSLcu)
+* [Karrablast-Blitz](https://imgur.com/FUSw4Cz)
 
 ## Kartana
-* [Kartana-Blitz](https://imgur.com/fSoNCa0)
+* [Kartana-Blitz](https://imgur.com/9C6JwFV)
 
 ## Kecleon
 * [Kecleon-Denraiden](https://i.imgur.com/irvlsfP.png)
@@ -610,7 +610,7 @@
 
 ## Kirlia
 * [Kirlia-Lone](https://i.imgur.com/fg6vjD1.png)
-* [Kirlia-Blitz](https://imgur.com/ugfaVtv)
+* [Kirlia-Blitz](https://imgur.com/w27QJU1)
 
 ## Klefki
 * [Klefki-Shap](https://i.imgur.com/TGiyY0W.png)
