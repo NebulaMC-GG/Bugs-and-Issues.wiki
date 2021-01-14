@@ -137,8 +137,8 @@
 * [Bayleef-Voh](https://i.imgur.com/qjJoqCc.png)
 
 ## Beedrill
-* [Beedrill-Denraiden](https://i.imgur.com/gB4cQrv.png)
-* [Beedrill-Mega-Denraiden](https://i.imgur.com/B4Qvkqw.png)
+* [Beedrill-Denraiden](https://imgur.com/oRUaRXR)
+* [Beedrill-Mega-Denraiden](https://imgur.com/0Mozjc0)
 * [Beedrill-Blitz](https://imgur.com/vt17qSV)
 * [Beedrill-Mega-Blitz](https://imgur.com/HWLk9UE)
 
@@ -253,7 +253,7 @@
 * [Conkeldurr-Shap](https://i.imgur.com/08DXYc5.png)
 
 ## Corsola
-* [Corsola-Denraiden](https://i.imgur.com/V9gRyvM.png)
+* [Corsola-Normal-Denraiden](https://imgur.com/ITGw3YZ)
 
 ## Corphish
 * [Corphish-Shap](https://i.imgur.com/iM2Jye5.png)
@@ -312,13 +312,13 @@
 
 ## Dialga
 * [Dialga-Voh](https://i.imgur.com/xPBPZLG.png)
-* [Dialga-Darknega](https://i.imgur.com/NttZTV6.png)
+* [Dialga-Darknega](https://imgur.com/Ez66epr)
 
 ## Diancie
 * [Diancie-Blitz](https://imgur.com/vOjT4E8)
 * [Diancie-Mega-Blitz](https://imgur.com/3JVOtSO)
-* [Diancie-Denraiden](https://i.imgur.com/SwrzUxK.png)
-* [Diancie-Mega-Denraiden](https://i.imgur.com/bBagS9q.png)
+* [Diancie-Denraiden](https://imgur.com/mUvDGNR)
+* [Diancie-Mega-Denraiden](https://imgur.com/meTngtx)
 
 ## Ditto
 * [Ditto-Shap](https://imgur.com/sNpwy6e)
@@ -350,12 +350,12 @@
 
 ## Druddigon
 * [Druddigon-Voh](https://i.imgur.com/W70RCn9.png)
-* [Druddigon-Denraiden](https://i.imgur.com/laZHeRN.png)
-* [Druddigon-Denraiden2](https://i.imgur.com/YO3hMxq.png)
+* [Druddigon-Denraiden](https://imgur.com/CGcQWaW)
+* [Druddigon-Denraiden2](https://imgur.com/Z5StKFG)
 * [Druddigon-Primalcynd](https://imgur.com/bEciMcN)
 
 ## Durant
-* [Durant-Denraiden](https://i.imgur.com/nmquSqM.png)
+* [Durant-Denraiden](https://imgur.com/KHJbLBF)
 
 ## Dusknoir
 * [Dusknoir-Shap](https://i.imgur.com/wawotvS.png)
@@ -440,8 +440,8 @@
 
 ## Furret
 * [Furret-Textures](https://i.imgur.com/2twFGPH.png)
-* [Furret-Denraiden](https://i.imgur.com/EsiQGVD.png)
-* [Furret-Denraiden2](https://i.imgur.com/AEx8lOj.png)
+* [Furret-Denraiden](https://imgur.com/T2veZFW)
+* [Furret-Denraiden2](https://imgur.com/sKzX7Mb)
 
 ## Gabite
 * [Gabite-Voh](https://i.imgur.com/x6tlbAA.png)
@@ -611,7 +611,7 @@
 * [Kartana-Blitz](https://imgur.com/9C6JwFV)
 
 ## Kecleon
-* [Kecleon-Denraiden](https://i.imgur.com/irvlsfP.png)
+* [Kecleon-Denraiden](https://imgur.com/TnIsKik)
 
 ## Kingdra
 * [Kingdra-Voh](https://imgur.com/bufhQnX)
@@ -624,7 +624,7 @@
 * [Kirlia-Blitz](https://imgur.com/w27QJU1)
 
 ## Klefki
-* [Klefki-Shap](https://i.imgur.com/TGiyY0W.png)
+* [Klefki-Shap](https://imgur.com/ItFzN5J)
 
 ## Krabby
 * [Krabby-Voh](https://imgur.com/oGi34OF)
@@ -950,7 +950,7 @@
 * [Registeel-Voh](https://i.imgur.com/Y75ZEQw.png)
 
 ## Reshiram
-* [Reshiram-Denraiden](https://i.imgur.com/tEWudq6.png)
+* [Reshiram-Denraiden](https://imgur.com/NL58prt)
 
 ## Reuniclus
 * [Renuiclus-Primalcynd](https://i.imgur.com/zb72n4F.png)
@@ -1042,8 +1042,8 @@
 
 ## Scolipede
 * [Scolipede-Voh](https://i.imgur.com/XhvQZmh.png)
-* [Scolipede-Denraiden](https://i.imgur.com/2PE9Bf6.png)
-* [Scolipede-Denraiden2](https://i.imgur.com/u1yte8N.png)
+* [Scolipede-Denraiden](https://imgur.com/3jPiQU1)
+* [Scolipede-Denraiden2](https://imgur.com/lQ6bPcz)
 
 ## Scorbunny
 * [Scorbunny-Primalcynd](https://imgur.com/IClKUp9)
@@ -1065,10 +1065,10 @@
 ## Shaymin
 * [Shaymin-Land-Shap](https://i.imgur.com/NRxHAeG.png)
 * [Shaymin-Sky-Shap](https://i.imgur.com/Fa42qA5.png)
-* [Shaymin-Land-denraiden](https://i.imgur.com/1qOGPNP.png)
-* [Shaymin-Sky-denraiden](https://i.imgur.com/UprCJK6.png)
-* [Shaymin-Land-denraiden2](https://i.imgur.com/m68DRgw.png)
-* [Shaymin-Sky-denraiden2](https://i.imgur.com/L77rnQV.png)
+* [Shaymin-Land-denraiden](https://imgur.com/6FoAIid)
+* [Shaymin-Sky-denraiden](https://imgur.com/b8gvcHa)
+* [Shaymin-Land-denraiden2](https://imgur.com/vvquwZo)
+* [Shaymin-Sky-denraiden2](https://imgur.com/entxVPV)
 
 ## Shedinja
 * [Shedinja-Voh](https://i.imgur.com/Vc9PNDD.png)
@@ -1240,7 +1240,7 @@
 * [Turtonator-Voh](https://i.imgur.com/MedQwZ0.png)
 
 ## Type Null
-* [Type Null-Denraiden](https://i.imgur.com/d0bFyQx.png)
+* [Type Null-Denraiden](https://imgur.com/5tkO1f8)
 
 ## Typhlosion
 * [Typhlosion-PrimalCynd](https://imgur.com/AdQx9Yu)
@@ -1286,7 +1286,7 @@
 * [Vanilluxe-Star](https://imgur.com/cfLoNtT)
 
 ## Vaporeon
-* [Vaporeon-Denraiden](https://i.imgur.com/0UjG7EO.png)
+* [Vaporeon-Denraiden](https://imgur.com/TDKqbZD)
 * [Vaporeon-Primalcynd](https://imgur.com/zQT3inJ)
 
 ## Venipede
