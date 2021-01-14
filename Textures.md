@@ -31,7 +31,7 @@
 
 
 ## Abra
-* [Abra-Primalcynd](https://imgur.com/arFAZfK)
+* [Abra-Primalcynd](https://imgur.com/lIrXhOc)
 
 ## Absol
 * [Absol-Tinemither](https://imgur.com/hAwet7l)
@@ -44,8 +44,8 @@
 * [Aegislash-Star](https://imgur.com/RaoFIR6)
 
 ## Aerodactyl
-* [Aerodactyl-Primalcynd](https://imgur.com/b1afIwZ)
-* [Aerodactyl-Mega-Primalcynd](https://imgur.com/CBm93oo)
+* [Aerodactyl-Primalcynd](https://imgur.com/6vFJbM8)
+* [Aerodactyl-Mega-Primalcynd](https://imgur.com/6cyVrtC)
 * [Aerodactyl-Shap](https://imgur.com/eThMpdP)
 * [Aerodactyl-Blitz](https://imgur.com/IeJZUa6)
 * [Aerodactyl-Mega-Blitz](https://imgur.com/ozRSTYo)
@@ -58,8 +58,8 @@
 * [Aipom-Shap](https://imgur.com/8O82V6o)
 
 ## Alakazam
-* [Alakazam-Primalcynd](https://imgur.com/BEkHlGO)
-* [Alakazam-Mega-Primalcynd](https://imgur.com/HyNgWzg)
+* [Alakazam-Primalcynd](https://imgur.com/MYGinik)
+* [Alakazam-Mega-Primalcynd](https://imgur.com/w3YzqLO)
 * [Alakazam-Momo](https://imgur.com/CWGp9ul)
 * [Alakazam-Mega-Momo](https://imgur.com/bZsykhs)
 
@@ -79,18 +79,18 @@
 * [Amoonguss-Star](https://imgur.com/7Sze5Vq)
 
 ## Ampharos
-* [Ampharos-Primalcynd](https://imgur.com/BlwPftX)
-* [Ampharos-Mega-Primalcynd](https://imgur.com/O9FoDCt)
+* [Ampharos-Primalcynd](https://imgur.com/aA5sbFl)
+* [Ampharos-Mega-Primalcynd](https://imgur.com/wXilv6N)
 
 ## Anorith
-* [Anorith-Primalcynd](https://imgur.com/Qdk9xUI)
+* [Anorith-Primalcynd](https://imgur.com/4AQT08o)
 
 ## Araquanid
 * [Araquanid-Blitz](https://imgur.com/dKkbxLo)
 
 ## Arbok
-* [Arbok-Primalcynd](https://imgur.com/0WlUoxN)
-* [Arbok-Primalcynd2](https://imgur.com/1MzmLai)
+* [Arbok-Primalcynd](https://imgur.com/8r3GBSi)
+* [Arbok-Primalcynd2](https://imgur.com/zGWeYdI)
 
 ## Arcanine
 * [Arcanine-Blitz](https://imgur.com/qjqEQVT)
@@ -98,20 +98,20 @@
 * [Arcanine-Textures](https://imgur.com/dZcSSrF)
 
 ## Archen
-* [Archen-Primalcynd](https://imgur.com/nl1CPBQ)
+* [Archen-Primalcynd](https://imgur.com/VOGLr2Z)
 
 ## Archeops
-* [Archeops-Primalcynd](https://imgur.com/bdT7J0f)
+* [Archeops-Primalcynd](https://imgur.com/Qs8Dy0Q)
 
 ## Armaldo
-* [Armaldo-Primalcynd](https://imgur.com/wzPVvGg)
+* [Armaldo-Primalcynd](https://imgur.com/i6u2xtB)
 
 ## Aromatisse
-* [Aromatisse-Primalcynd](https://imgur.com/ShrmxVb)
+* [Aromatisse-Primalcynd](https://imgur.com/Yo8dhDJ)
 
 ## Audino
-* [Audino-Primalcynd](https://imgur.com/o0g4uCa)
-* [Audino-Mega-Primalcynd](https://imgur.com/4qAZ8Nc)
+* [Audino-Primalcynd](https://imgur.com/lQm0UPg)
+* [Audino-Mega-Primalcynd](https://imgur.com/cIzU4eC)
 
 ## Avalugg
 * [Avalugg-Shap](https://imgur.com/416C0b3)
@@ -125,8 +125,8 @@
 * [Bagon-Voh](https://i.imgur.com/dpAayFP.png)
 
 ## Banette
-* [Banette-Primalcynd](https://i.imgur.com/8CU0yqF.png)
-* [Banette-Mega-Primalcynd](https://i.imgur.com/fdtpgLh.png)
+* [Banette-Primalcynd](https://imgur.com/iNcesLa)
+* [Banette-Mega-Primalcynd](https://imgur.com/7b8h1gi)
 
 ## Basculin
 * [Basculin-Blue-Voh](https://i.imgur.com/lhRHAKu.png)
@@ -171,17 +171,17 @@
 ## Braviary
 * [Braviary-Voh](https://i.imgur.com/LxQP0ES.png)
 
-## Bronzor
-* [Bronzor - Primalcynd](https://imgur.com/pKlPWEu)
-
 ## Bronzong
-* [Bronzong - Primalcynd](https://imgur.com/JCzJPHY)
+* [Bronzong-Primalcynd](https://imgur.com/22jFIQw)
+
+## Bronzor
+* [Bronzor-Primalcynd](https://imgur.com/JTxOI6E)
 
 ## Budew
 * [Budew-Voh](https://i.imgur.com/Ngl0e6a.png)
 
 ## Bulbasaur
-* [Bulbasaur-Primalcynd](https://i.imgur.com/pMn178j.png)
+* [Bulbasaur-Primalcynd](https://imgur.com/AQjInVy)
 
 ## Buneary
 * [Buneary-Voh](https://i.imgur.com/Wi0owKs.png)
@@ -190,17 +190,17 @@
 * [Butterfree-Textures](https://imgur.com/B1qpl1U)
 
 ## Buzzwole
-* [Buzzwole-Primalcynd](https://imgur.com/k6vOKHJ)
+* [Buzzwole-Primalcynd](https://imgur.com/5c5Bkvp)
 
 ## Camerupt
 * [Camerupt-Shap](https://imgur.com/4RyTRq3)
 * [Camerupt-Mega-Shap](https://imgur.com/mVzlfL9)
 
 ## Carracosta
-* [Carracosta-Primalcynd](https://imgur.com/wiqNlTN)
+* [Carracosta-Primalcynd](https://imgur.com/1TDsBNw)
 
 ## Celesteela
-* [Celesteela-Primalcynd](https://i.imgur.com/LYrwxe7.png)
+* [Celesteela-Primalcynd](https://imgur.com/6MnIXGq)
 
 ## Chandelure
 * [Chandelure-Star](https://imgur.com/wsIdhzF)
@@ -208,29 +208,29 @@
 ## Chansey
 * [Chansey-Voh](https://i.imgur.com/c81MyDM.png)
 
-## Charmander
-* [Charmander-Primalcynd](https://imgur.com/620cyDH)
-
-## Charmeleon
-* [Charmeleon-Primalcynd](https://imgur.com/JUUulrX)
-
 ## Charizard
 * [Charizard-Mega-X-Shap](https://i.imgur.com/UAh3yuS.png)
-* [Charizard-Primalcynd](https://imgur.com/ceYbW4p)
-* [Charizard-Mega-Y-Primalcynd](https://imgur.com/GDGnEyW)
+* [Charizard-Primalcynd](https://imgur.com/LDERIHk)
+* [Charizard-Mega-Y-Primalcynd](https://imgur.com/ZOLntrJ)
 
 ## Charjabug
 * [Charjabug-Cen](https://imgur.com/X9To2X6)
 
+## Charmander
+* [Charmander-Primalcynd](https://imgur.com/x8yvsLN)
+
+## Charmeleon
+* [Charmeleon-Primalcynd](https://imgur.com/xDrtA2R)
+
 ## Chatot
-* [Chatot-Primalcynd](https://imgur.com/Dah4DDr)
+* [Chatot-Primalcynd](https://imgur.com/zT8NTi0)
 
 ## Cherrim
 * [Cherrim-Blitz-Overcast](https://imgur.com/nryMZ9Q)
 * [Cherrim-Blitz-Sunshine](https://imgur.com/9aCnXwb)
 
 ## Chewtle
-* [Chewtle-Primalcynd](https://imgur.com/r8zOmkg)
+* [Chewtle-Primalcynd](https://imgur.com/IywzrGQ)
 
 ## Chikorita
 * [Chikorita-Voh](https://i.imgur.com/pAGWfOk.png)
@@ -239,7 +239,7 @@
 * [Chingling-Cen](https://imgur.com/DpkdIaz)
 
 ## Cinderace
-* [Cinderace-Primalcynd](https://imgur.com/GMwb2fl)
+* [Cinderace-Primalcynd](https://imgur.com/jJ03ynm)
 
 ## Claydol
 * [Claydol-Shap](https://imgur.com/9cIzaa4)
@@ -252,7 +252,7 @@
 * [Cobalion-Voh](https://i.imgur.com/LkXE9RS.png)
 
 ## Cofagrigus
-* [Cofagrigus-Primalcynd](https://imgur.com/p0acOtD)
+* [Cofagrigus-Primalcynd](https://imgur.com/y1FTsJd)
 
 ## Comfey
 * [Comfey-Cen](https://imgur.com/G2u1Uau)
@@ -276,7 +276,7 @@
 * [Crawdaunt-Blitz](https://imgur.com/2Hj99zB)
 
 ## Cranidos
-* [Cranidos-Primalcynd](https://imgur.com/KW7moHz)
+* [Cranidos-Primalcynd](https://imgur.com/zSUGzvi)
 
 ## Cresselia
 * [Cresselia-Cen](https://imgur.com/caUAkoj)
@@ -288,13 +288,13 @@
 * [Crustle-Voh](https://imgur.com/sviIDFm)
 
 ## Cryogonal
-* [Cryogonal-Primalcynd](https://imgur.com/Pj8ppuW)
+* [Cryogonal-Primalcynd](https://imgur.com/aw2KuLK)
 
 ## Darmanitan
 * [Darmanitan-Normal-Momo](https://imgur.com/si1JPbU)
 
 ## Decidueye
-* [Decidueye-Primalcynd](https://imgur.com/Uh1jKs8)
+* [Decidueye-Primalcynd](https://imgur.com/mygES1d)
 
 ## Delcatty
 * [Delcatty-Blitz](https://imgur.com/1YJbuv1)
@@ -303,14 +303,14 @@
 ## Delibird
 * [Delibird-Voh](https://i.imgur.com/tkfK9LR.png)
 
+## Delphox
+* [Delphox-Primalcynd](https://imgur.com/r61G7vZ)
+
 ## Deoxys
 * [Deoxys-Normal-Blitz](https://imgur.com/deNeKLu)
 * [Deoxys-Attack-Blitz](https://imgur.com/2bX9Q40)
 * [Deoxys-Defense-Blitz](https://imgur.com/jOEPn5u)
 * [Deoxys-Speed-Blitz](https://imgur.com/onJRhdd)
-
-## Delphox
-* [Delphox-Primalcynd](https://imgur.com/BL3rzdc)
 
 ## Dewpider
 * [Dewpider-Blitz](https://imgur.com/5Kuj6j7)
@@ -348,19 +348,19 @@
 * [Dratini-Voh](https://imgur.com/cFSmd0Y)
 
 ## Drednaw
-* [Drednaw-Primalcynd](https://imgur.com/q1hS2nY)
+* [Drednaw-Primalcynd](https://imgur.com/Zl3NmvP)
 
 ## Drilbur
 * [Drilbur-Voh](https://i.imgur.com/JhUBw2u.png)
 
 ## Drizzile
-* [Drizzile-Primalcynd](https://imgur.com/5iK4vYt)
+* [Drizzile-Primalcynd](https://imgur.com/TEJEVZw)
 
 ## Druddigon
 * [Druddigon-Voh](https://i.imgur.com/W70RCn9.png)
 * [Druddigon-Denraiden](https://imgur.com/CGcQWaW)
 * [Druddigon-Denraiden2](https://imgur.com/Z5StKFG)
-* [Druddigon-Primalcynd](https://imgur.com/bEciMcN)
+* [Druddigon-Primalcynd](https://imgur.com/qKyHjJY)
 
 ## Durant
 * [Durant-Denraiden](https://imgur.com/KHJbLBF)
@@ -372,16 +372,16 @@
 * [Dwebble-Voh](https://imgur.com/Oj2TCqB)
 
 ## Eelektross
-* [Eelektross-Primalcynd](https://i.imgur.com/xWGvaLw.png)
+* [Eelektross-Primalcynd](https://imgur.com/HFpmlDG)
 
 ## Eevee
 * [Eevee-Voh](https://i.imgur.com/o2TT3S9.png)
 
 ## Ekans
-* [Ekans-Primalcynd](https://imgur.com/2hXcubC)
+* [Ekans-Primalcynd](https://imgur.com/W3OQe5f)
 
 ## Eldegoss
-* [Eledgoss-Primalcynd](https://imgur.com/Mty7YzN)
+* [Eledgoss-Primalcynd](https://imgur.com/qeoLozq)
 
 ## Electivire
 * [Electivire-Voh](https://i.imgur.com/NJFb8Nv.png)
@@ -399,7 +399,7 @@
 
 ## Escavalier
 * [Escavalier-Voh](https://i.imgur.com/Q9OBgMy.png)
-* [Escavalier-Primalcynd](https://i.imgur.com/EYJKv7W.png)
+* [Escavalier-Primalcynd](https://imgur.com/udTyy5f)
 * [Escavalier-Blitz](https://imgur.com/hFOr4RU)
 
 ## Espeon
@@ -407,7 +407,7 @@
 * [Espeon-Skilv](https://imgur.com/PYLFHcG)
 
 ## Espurr
-* [Espurr-Star](https://imgur.com/zZW2kJ1)
+* [Espurr-Star](https://imgur.com/9CZyWLb)
 
 ## Excadrill
 * [Excadrill-Voh](https://i.imgur.com/MjAVeh9.png)
@@ -424,20 +424,20 @@
 * [Ferrothorn-Blitz](https://imgur.com/MCiT0nX)
 
 ## Flaaffy
-* [Flaaffy-Primalcynd](https://imgur.com/CViF3iZ)
+* [Flaaffy-Primalcynd](https://imgur.com/Unk0NHl)
+
+## Flabebe
+* [Flabebe-Primalcynd](https://imgur.com/llvi2b0)
 
 ## Flareon
 * [Flareon-Primalcynd](https://i.imgur.com/pIO5nNi.png)
-* [Flareon-Blitz](https://imgur.com/sQOZMRo)
-
-## Flabebe
-* [Flabebe-Primalcynd](https://imgur.com/chc2sLl)
+* [Flareon-Blitz](https://imgur.com/rxmhIMG)
 
 ## Floette
-* [Floette-Primalcynd](https://imgur.com/VPNi1Vq)
+* [Floette-Primalcynd](https://imgur.com/xltedm6)
 
 ## Florges
-* [Florges-Primalcynd](https://imgur.com/1hkVa1v)
+* [Florges-Primalcynd](https://imgur.com/DwnwyGA)
 
 ## Flygon
 * [Flygon-Blitz](https://imgur.com/2lowgIX)
@@ -505,35 +505,35 @@
 
 ## Glaceon
 * [Glaceon-Skil](https://imgur.com/ztQzJ77)
-* [Glaceon-Primalcynd](https://i.imgur.com/jGDEFGp.png)
+* [Glaceon-Primalcynd](https://imgur.com/DtUyBuP)
 
 ## Glalie
-* [Glalie-Primalcynd](https://imgur.com/bgowN21)
-* [Glalie-Mega-Primalcynd](https://imgur.com/LGVcBzF)
+* [Glalie-Primalcynd](https://imgur.com/SIaDrC1)
+* [Glalie-Mega-Primalcynd](https://imgur.com/sSPyDwG)
 
 ## Gliscor
-* [Gliscor-Primalcynd](https://imgur.com/gBqW84W)
+* [Gliscor-Primalcynd](https://imgur.com/vbdi42Q)
 * [Gliscor-DragonQueen](https://imgur.com/LiscPsj)
 
 ## Gogoat
 * [Gogoat-Blitz](https://imgur.com/ty4DbzE)
 
 ## Golisopod
-* [Golisopod-Primalcynd](https://imgur.com/eZugAcn)
+* [Golisopod-Primalcynd](https://imgur.com/D7lJGsO)
 
 ## Golurk
 * [Golurk-Voh](https://i.imgur.com/uCw2Hh4.png)
 
 ## Goodra
 * [Goodra-Voh](https://i.imgur.com/aki1huj.png)
-* [Goodra-Primalcynd](https://imgur.com/bviEZrh)
+* [Goodra-Primalcynd](https://imgur.com/wKbM7nu)
 
 ## Goomy
 * [Goomy-Voh](https://imgur.com/jALIOYW)
-* [Goomy-Primalcynd](https://imgur.com/KEjpsKX)
+* [Goomy-Primalcynd](https://imgur.com/AcHjDW9)
 
 ## Gossifleur
-* [Gossifleur-Primalcynd](https://imgur.com/pwGUK2B)
+* [Gossifleur-Primalcynd](https://imgur.com/Sgj5LXg)
 
 ## Greninja
 * [Greninja-Blitz](https://imgur.com/7oqnS21)
@@ -543,12 +543,12 @@
 ## Grimer
 * [Grimer-Normal-Textures](https://imgur.com/lbt4KOp)
 
+## Grookey
+* [Grookey-Primalcynd](https://imgur.com/vM0Gqww)
+
 ## Groudon
 * [Groudon-Blitz](https://imgur.com/42owwjq)
 * [Groudon-Primal-Blitz](https://imgur.com/9N3IJ6Y)
-
-## Grookey
-* [Grookey-Primalcynd](https://imgur.com/bZAagI1)
 
 ## Grubbin
 * [Grubbin-Cen](https://imgur.com/An7mV1w)
@@ -565,15 +565,15 @@
 
 ## Haxorus
 * [Haxorus-Voh](https://imgur.com/xbXRjgu)
-* [Haxorus-Primalcynd](https://imgur.com/gNWX4Z0)
+* [Haxorus-Primalcynd](https://imgur.com/EdNw3sJ)
 
 ## Heracross
 * [Heracross-Voh](https://i.imgur.com/ND3zRuR.png)
 * [Heracross-Mega-Voh](https://i.imgur.com/kPx5eQY.png)
 
 ## Hippowdon
-* [Hippowdon-Male-Primalcynd](https://i.imgur.com/JCP8X18.png)
-* [Hippowdon-Female-Primalcynd](https://i.imgur.com/fT6OaNb.png)
+* [Hippowdon-Male-Primalcynd](https://imgur.com/pdm8Blo)
+* [Hippowdon-Female-Primalcynd](https://imgur.com/W28lPVo)
 
 ## Hitmonchan
 * [Hitmonchan-Voh](https://i.imgur.com/p3qAsLw.png)
@@ -597,20 +597,20 @@
 * [Infernape-Voh](https://i.imgur.com/zNqSm4s.png)
 
 ## Intelleon
-* [Intelleon-Primalcynd](https://imgur.com/G6BpAnQ)
+* [Intelleon-Primalcynd](https://imgur.com/0uruZdP)
 
 ## Ivysaur
-* [Ivysaur-Primalcynd](https://imgur.com/pMn178j)
+* [Ivysaur-Primalcynd](https://imgur.com/3ARPOzt)
 
 ## Joltik
 * [Joltik-Dshan](https://i.imgur.com/LQ6ZRoX.png)
 
 ## Jumpluff
-* [Jumpluff-Primalcynd](https://i.imgur.com/pdlf2Nq.png)
+* [Jumpluff-Primalcynd](https://imgur.com/fUmYSba)
 
 ## Jynx
 * [Jynx-Voh](https://i.imgur.com/4wRwcga.png)
-* [Jynx-Primalcynd](https://imgur.com/VIyBO1j)
+* [Jynx-Primalcynd](https://imgur.com/Ms1P2Pp)
 
 ## Kabuto
 * [Kabuto-Voh](https://imgur.com/OloBhyK)
@@ -619,7 +619,7 @@
 * [Kabutops-Voh](https://i.imgur.com/ZuR3yaq.png)
 
 ## Kadabra
-* [Kadabra-Primalcynd](https://imgur.com/wDKypSn)
+* [Kadabra-Primalcynd](https://imgur.com/aYkECQw)
 
 ## Karrablast
 * [Karrablast-Voh](https://imgur.com/r8w7hkM)
@@ -676,7 +676,7 @@
 
 ## Leafeon
 * [Leafeon-Voh](https://imgur.com/EpIj3mR)
-* [Leafeon-Primalcynd](https://imgur.com/GImm90P)
+* [Leafeon-Primalcynd](https://imgur.com/tHamNSg)
 
 ## Lilligant
 * [Lilligant-Voh](https://i.imgur.com/ezXsWWh.png)
@@ -703,7 +703,7 @@
 * [Lugia-Textures](https://imgur.com/Gn5p5qv)
 
 ## Lunala
-* [Lunala-Primalcynd](https://imgur.com/NuV5KhL)
+* [Lunala-Primalcynd](https://imgur.com/21GPjF4)
 * [Lunala-Wicked](https://imgur.com/ep30IKx)
 
 ## Lunatone
@@ -720,7 +720,7 @@
 * [Lycanroc-Midday-Shap](https://imgur.com/wqGaIUg)
 
 ## Machamp
-* [Machamp-Primalcynd](https://imgur.com/vjX2UA3)
+* [Machamp-Primalcynd](https://imgur.com/xyvB2yr)
 
 ## Magcargo
 * [Magcargo-Shap](https://imgur.com/Ss23eY8)
@@ -729,37 +729,38 @@
 * [Magikarp-Voh](https://imgur.com/S3wup6D)
 
 ## Magnemite
-* [Magnemite-Primalcynd](https://imgur.com/VbgAJFd)
+* [Magnemite-Primalcynd](https://imgur.com/TGudyHH)
 * [Magnemite-Blitz](https://imgur.com/VfxnKSS)
 
 ## Magneton
 * [Magneton-Rhodri](https://imgur.com/3C46sIz)
 * [Magneton-Blitz](https://imgur.com/RAtSysQ)
+* [Magneton-Primalcynd](https://imgur.com/M5YXsy0)
 
 ## Magnezone
 * [Magnezone-Rhodri](https://imgur.com/wV8atop)
-* [Magnezone-Primalcynd](https://imgur.com/5l0v9Qo)
+* [Magnezone-Primalcynd](https://imgur.com/U9Voj5K)
 * [Magnezone-Blitz](https://imgur.com/xSKj6Od)
 
 ## Mamoswine
 * [Mamoswine-Voh](https://i.imgur.com/qYeKGqx.png)
 
 ## Manaphy
-* [Manaphy-Primal](https://i.imgur.com/unLydnH.png)
+* [Manaphy-Primal](https://imgur.com/5IKpJDS)
 
 ## Mareanie
 * [Mareanie-Voh](https://imgur.com/CxtMpOv)
 
 ## Mareep
 * [Mareep-Voh](https://imgur.com/riJaEjc)
-* [Mareep-Primalcynd](https://imgur.com/3sS4Q0n)
+* [Mareep-Primalcynd](https://imgur.com/djHNmWH)
 
 ## Marill
 * [Marill-Voh](https://imgur.com/pB4IONQ)
 
 ## Marowak
-* [Marowak-Alolan-Primalcynd](https://i.imgur.com/QOGvQ8U.png)
-* [Marowak-Alolan-Cen](https://imgur.com/P1qW4Fm)
+* [Marowak-Alola-Primalcynd](https://imgur.com/el5s0ms)
+* [Marowak-Alola-Cen](https://imgur.com/P1qW4Fm)
 
 ## Mawile
 * [Mawile-DragonQueen](https://imgur.com/KCSZyic)
@@ -772,8 +773,8 @@
 * [Meloetta-Aria-Nyan](https://imgur.com/AgGVFEa)
 
 ## Meowstic
-* [Meowstic-male-Primalcynd](https://imgur.com/Oz5jM9y)
-* [Meowstic-female-Primalcynd](https://imgur.com/pzusC1p)
+* [Meowstic-male-Primalcynd](https://imgur.com/6wRU16r)
+* [Meowstic-female-Primalcynd](https://imgur.com/oS3gqse)
 
 ## Metagross
 * [Metagross-Voh](https://i.imgur.com/jDcJzi9.png)
@@ -786,7 +787,7 @@
 * [Metang-Mentalist](https://imgur.com/KMEk7yU)
 
 ## Mew
-* [Mew-Primal](https://i.imgur.com/OnrScAY.png)
+* [Mew-Primal](https://imgur.com/Srh9F1w)
 
 ## Mewtwo
 * [Mewtwo-Nyan](https://imgur.com/uPs2xJI)
@@ -808,14 +809,13 @@
 * [Mimikyu-Shap](https://imgur.com/o9tBU5E)
 
 ## Minior
-* [Minior-Meteor-Primalcynd](https://imgur.com/kXyqAZx)
-* [Minior-Core-Primalcynd](https://imgur.com/5h3ql26)
+* [Minior-Meteor-Primalcynd](https://imgur.com/2hSJDPv)
 
 ## Misdreavus
 * [Misdreavus-Voh](https://imgur.com/qwhzzi8)
 
 ## Mismagius
-* [Mismagius-Primalcynd](https://imgur.com/8o2GJRg)
+* [Mismagius-Primalcynd](https://imgur.com/tZhA6mN)
 * [Mismagius-Voh](https://imgur.com/IOymbLv)
 
 ## Moltres
@@ -824,7 +824,7 @@
 
 ## Morelull
 * [Morelull-Voh](https://imgur.com/1eGuoiM)
-* [Morelull-Primalcynd](https://imgur.com/knl1D6m)
+* [Morelull-Primalcynd](https://imgur.com/05lTBgi)
 
 ## Mothim
 * [Mothim-Shap](https://imgur.com/QDVWcT8)
@@ -839,9 +839,9 @@
 * [Natu-Cen](https://imgur.com/1ccszBt)
 
 ## Necrozma
-* [Necrozma-Primalcynd](https://imgur.com/yqDkKgh)
-* [Necrozma-Dawn-Primalcynd](https://imgur.com/DRmIYyt)
-* [Necrozma-Dusk-Primalcynd](https://imgur.com/jE1R6dd)
+* [Necrozma-Primalcynd](https://imgur.com/92AVXF4)
+* [Necrozma-Dawn-Primalcynd](https://imgur.com/q6RVA6p)
+* [Necrozma-Dusk-Primalcynd](https://imgur.com/1ncGPSA)
 
 ## Nidoking
 * [Nidoking-Voh](https://imgur.com/l5mWYbm)
@@ -870,25 +870,25 @@
 * [Noivern-Shap](https://imgur.com/pDW36eN)
 
 ## Omanyte
-* [Omanyte-Primalcynd](https://imgur.com/Vcq82FW)
+* [Omanyte-Primalcynd](https://imgur.com/oy99BH0)
 * [Omanyte-Cen](https://imgur.com/m9NwwvM)
 
 ## Omastar
-* [Omastar-Primalcynd](https://imgur.com/T8RuTkz)
-* [Omastar](https://imgur.com/R7nb6kt)
+* [Omastar-Primalcynd](https://imgur.com/tSmokYl)
+* [Omastar-Cen](https://imgur.com/R7nb6kt)
 
 ## Oricorio
-* [Oricorio-Baile-Primalcynd](https://imgur.com/SsB7hjQ)
-* [Oricorio-Pau-Primalcynd](https://imgur.com/G8zlI9z)
-* [Oricorio-Pompom-Primalcynd](https://imgur.com/IuB4uzP)
-* [Oricorio-Sensu-Primalcynd](https://imgur.com/VoZhRqK)
+* [Oricorio-Baile-Primalcynd](https://imgur.com/i79Z3G4)
+* [Oricorio-Pau-Primalcynd](https://imgur.com/fYKe7uF)
+* [Oricorio-Pompom-Primalcynd](https://imgur.com/semgx5T)
+* [Oricorio-Sensu-Primalcynd](https://imgur.com/ez2XG9K)
 
 ## Palkia
 * [Palkia-Voh](https://i.imgur.com/AujPEwl.png)
 
 ## Palossand
 * [Palossand-Star](https://imgur.com/gpzddT4)
-* [Palossand-Primalcynd](https://imgur.com/uA9obBO)
+* [Palossand-Primalcynd](https://imgur.com/6uq5r5Q)
 
 ## Paras
 * [Paras-Star](https://imgur.com/NLAa97Y)
@@ -900,7 +900,7 @@
 * [Phantump-Shap](https://imgur.com/Ov7gPmO)
 
 ## Pheromosa
-* [Pheromosa-Primalcynd](https://imgur.com/8NNBFT3)
+* [Pheromosa-Primalcynd](https://imgur.com/9fKkwYf)
 
 ## Pidgeot
 * [Pidgeot-Shap](https://imgur.com/AdkP6z7)
@@ -946,19 +946,16 @@
 * [Primarina-Shap](https://imgur.com/FOXTSxg)
 
 ## Primeape
-* [Primeape-Primalcynd](https://imgur.com/GfnPP87)
+* [Primeape-Primalcynd](https://imgur.com/oaNXmop)
 
 ## Prinplup
 * [Prinplup-Ceniza](https://imgur.com/X37W9tB)
 
 ## Pyroar
-* [Pyroar-Female-Primalcynd](https://imgur.com/gZyHfPE)
-
-## Qwilfish
-* [Qwilfish-Voh](https://i.imgur.com/lPi0NLR.png)
+* [Pyroar-Female-Primalcynd](https://imgur.com/sPUB6Tg)
 
 ## Raboot
-* [Raboot-Primlcynd](https://imgur.com/zQzurmX)
+* [Raboot-Primlcynd](https://imgur.com/IBGa5aB)
 
 ## Raichu
 * [Raichu-Alolan-Shap](https://imgur.com/zsi8p6z)
@@ -972,7 +969,7 @@
 
 ## Rampardos
 * [Rampardos-Blitz](https://imgur.com/TEwA6wZ)
-* [Rampardos-Primalcynd](https://imgur.com/WaT3oT9)
+* [Rampardos-Primalcynd](https://imgur.com/JcTqmfL)
 * [Rampardos-Dshannon](https://imgur.com/gcM2hzu)
 
 ## Rapidash
@@ -980,7 +977,7 @@
 * [Rapidash-Normal-Momo](https://imgur.com/pgQDvvn)
 
 ## Raticate
-* [Raticate-Primalcynd](https://i.imgur.com/UqWR5RD.png)
+* [Raticate-Normal-Primalcynd](https://imgur.com/hyjGMuZ)
 
 ## Regice
 * [Regice-Voh2](https://imgur.com/NoMQNaQ)
@@ -995,16 +992,16 @@
 * [Reshiram-Denraiden](https://imgur.com/NL58prt)
 
 ## Reuniclus
-* [Renuiclus-Primalcynd](https://i.imgur.com/zb72n4F.png)
+* [Renuiclus-Primalcynd](https://imgur.com/QK2GmOD)
 
 ## Ribombee
 * [Ribombee-Shap](https://imgur.com/FzovdlV)
 
+## Rillaboom
+* [Rillaboom-Primalcynd](https://imgur.com/uaCkGtK)
+
 ## Riolu
 * [Riolu-Voh](https://imgur.com/K9i5Ty2)
-
-## Rillaboom
-* [Rillaboom-Primalcynd](https://imgur.com/jY4aRxJ)
 
 ## Roggenrola
 * [Roggenrola-Star](https://imgur.com/lDbilzc)
@@ -1014,17 +1011,17 @@
 
 ## Roserade
 * [Roserade-Voh](https://i.imgur.com/J6OzTlX.png)
-* [Roserade-Primalcynd](https://imgur.com/UryCyGu)
+* [Roserade-Primalcynd](https://imgur.com/EKZ4g8v)
 * [Roserade-Blitz](https://imgur.com/X2HB6jW)
 * [Roserade-Momo](https://imgur.com/VTv6Jix)
 
 ## Rotom
 * [Rotom-Mow-Shap](https://imgur.com/vVxOv7l)
-* [Rotom-Normal-Primalcynd](https://imgur.com/RaQNoOy)
-* [Rotom-Frost-Primalcynd](https://imgur.com/7U1HuDT)
-* [Rotom-Fan-Primalcynd](https://imgur.com/JoQFDgg)
-* [Rotom-Heat-Primalcynd](https://imgur.com/BshX7Yg)
-* [Rotom-Wash-Primalcynd](https://imgur.com/RM839SU)
+* [Rotom-Normal-Primalcynd](https://imgur.com/N7CS8er)
+* [Rotom-Frost-Primalcynd](https://imgur.com/NOSoMci)
+* [Rotom-Fan-Primalcynd](https://imgur.com/cIDjth6)
+* [Rotom-Heat-Primalcynd](https://imgur.com/6qW68Fi)
+* [Rotom-Wash-Primalcynd](https://imgur.com/yJ5gYvt)
 * [Rotom-Normal-Blitz](https://imgur.com/sJBOuu4)
 * [Rotom-Frost-Blitz](https://imgur.com/20gHGYo)
 * [Rotom-Fan-Blitz](https://imgur.com/HXrOBPZ)
@@ -1055,10 +1052,10 @@
 * [Salamence-Mega-Shap](https://imgur.com/6KTdHD7)
 
 ## Salandit
-* [Salandit-Primalcynd](https://imgur.com/5HLM3mt)
+* [Salandit-Primalcynd](https://imgur.com/Pcwfzs2)
 
 ## Salazzle
-* [Salazzle-Primalcynd](https://imgur.com/23TGuH2)
+* [Salazzle-Primalcynd](https://imgur.com/mdhLLVW)
 
 ## Sandslash
 * [Sandslash-Alola-Shap](https://imgur.com/2mjuEOz)
@@ -1069,11 +1066,11 @@
 
 ## Sandygast
 * [Sandygast-Star](https://imgur.com/CdFBCbP)
-* [Sandygast-Primalcynd](https://imgur.com/RnE6wac)
+* [Sandygast-Primalcynd](https://imgur.com/bYBXUej)
 
 ## Sceptile
-* [Sceptile-Primalcynd](https://imgur.com/wbYECuZ)
-* [Sceptile-Mega-Primalcynd](https://imgur.com/AboMWPI)
+* [Sceptile-Primalcynd](https://imgur.com/1zViQEK)
+* [Sceptile-Mega-Primalcynd](https://imgur.com/w759viM)
 
 ## Scizor
 * [Scizor-Voh](https://imgur.com/mVsIlIu)
@@ -1088,7 +1085,7 @@
 * [Scolipede-Denraiden2](https://imgur.com/lQ6bPcz)
 
 ## Scorbunny
-* [Scorbunny-Primalcynd](https://imgur.com/IClKUp9)
+* [Scorbunny-Primalcynd](https://imgur.com/U8wSmZv)
 
 ## Scrafty
 * [Scrafty-Blitz](https://imgur.com/QDhZaZ7)
@@ -1128,7 +1125,7 @@
 
 ## Shiinotic
 * [Shiinotic-Voh](https://i.imgur.com/ORkJYBb.png)
-* [Shiinotic-Primalcynd](https://imgur.com/QbYIfG7)
+* [Shiinotic-Primalcynd](https://imgur.com/1dczCbL)
 
 ## Shuckle
 * [Shuckle-Momo](https://imgur.com/AhTTpOU)
@@ -1138,21 +1135,21 @@
 
 ## Sigilyph
 * [Sigilyph-Voh](https://imgur.com/i1bxNZ7)
-* [Sigilyph-Primalcynd](https://i.imgur.com/4NttyR9.png)
+* [Sigilyph-Primalcynd](https://imgur.com/JM1DYrn)
 
 ## Skarmory
 * [Skarmory-Blitz](https://imgur.com/ZSpowOB)
 
 ## Slaking
 * [Slaking-Voh](https://i.imgur.com/ps5sFRV.png)
-* [Slaking-Primalcynd](https://imgur.com/1JbNiXS)
+* [Slaking-Primalcynd](https://imgur.com/jjlL4M9)
 
 ## Slakoth
 * [Slakoth-Voh](https://imgur.com/beRjy7q)
 
 ## Sliggoo
 * [Sliggoo-Voh](https://imgur.com/ff0nzXr)
-* [Sliggoo-Primalcynd](https://imgur.com/rGDrVsh)
+* [Sliggoo-Primalcynd](https://imgur.com/UVlJdrQ)
 
 ## Slurpuff
 * [Slurpuff-Shap](https://imgur.com/1bqI05k)
@@ -1164,16 +1161,16 @@
 * [Snorlax-Mcconnell](https://i.imgur.com/owBgnXk.png)
 
 ## Sobble
-* [Sobble-Primalcynd](https://imgur.com/tdI4IZN)
+* [Sobble-Primalcynd](https://imgur.com/JzAzUVZ)
 
 ## Solgaleo
-* [Solgaleo-Primalcynd](https://imgur.com/viVPDvo)
+* [Solgaleo-Primalcynd](https://imgur.com/FqMdQdq)
 
 ## Solrock
-* [Solrock-Primalcynd](https://imgur.com/qHdaTog)
+* [Solrock-Primalcynd](https://imgur.com/RcmLVvb)
 
 ## Spritzee
-* [Spritzee-Primalcynd](https://imgur.com/uEroXPi)
+* [Spritzee-Primalcynd](https://imgur.com/N2EzqMB)
 
 ## Stakataka
 * [Stakataka-Rhodri](https://imgur.com/g1Uj7fr)
@@ -1244,22 +1241,22 @@
 * [Terrakion-Voh](https://i.imgur.com/kSqRnH4.png)
 
 ## Thwackey
-* [Thwackey-Primalcynd](https://imgur.com/R50QD3P)
+* [Thwackey-Primalcynd](https://imgur.com/wLmOQ3D)
 
 ## Timbur
 * [Timbur-Shap](https://imgur.com/J4rChhD)
 
 ## Tirtouga
-* [Tirtouga-Primalcynd](https://imgur.com/Eoc6nnp)
-
-## Togepi
-* [Togepi-Primalcynd](https://imgur.com/3d2WKaf)
-
-## Togetic
-* [Togetic-Primalcynd](https://imgur.com/VIcqL8k)
+* [Tirtouga-Primalcynd](https://imgur.com/fM3OJV9)
 
 ## Togekiss
-* [Togekiss-Primalcynd](https://imgur.com/yrAB5uV)
+* [Togekiss-Primalcynd](https://imgur.com/uOvXV72)
+
+## Togepi
+* [Togepi-Primalcynd](https://imgur.com/R2xfnGv)
+
+## Togetic
+* [Togetic-Primalcynd](https://imgur.com/UUlWM28)
 
 ## Torterra
 * [Torterra-Voh](https://imgur.com/EXjttac)
@@ -1290,15 +1287,15 @@
 * [Type Null-Denraiden](https://imgur.com/5tkO1f8)
 
 ## Typhlosion
-* [Typhlosion-PrimalCynd](https://imgur.com/AdQx9Yu)
+* [Typhlosion-PrimalCynd](https://imgur.com/e6SLStb)
 * [Typhlosion-Momo](https://imgur.com/uzdFoyC)
 
 ## Tyranitar
 * [Tyranitar-Voh](https://imgur.com/Dvp4eG2)
 * [Tyranitar-Shap](https://imgur.com/y4jy7LN)
 * [Tyranitar-Mega-Shap](https://imgur.com/WB150FQ)
-* [Tyranitar-Primalcynd](https://imgur.com/eqiHccu)
-* [Tyranitar-Mega-Primalcynd](https://imgur.com/uGH9rDm)
+* [Tyranitar-Primalcynd](https://imgur.com/jIFOSVW)
+* [Tyranitar-Mega-Primalcynd](https://imgur.com/vH3pBX6)
 * [Tyranitar-Mentalist](https://imgur.com/Q6CBR3T)
 * [Tyranitar-Mega-Mentalist](https://imgur.com/NbSEwCJ)
 * [Tyranitar-Blitz](https://imgur.com/eV112XI)
@@ -1313,12 +1310,12 @@
 * [Umbreon-Skilv](https://imgur.com/dVTLsVV)
 
 ## Unown
-* [Unown-Primalcynd](https://imgur.com/hnbTfUL)
+* [Unown-Primalcynd](https://imgur.com/gW4XOcC)
 
 ## Ursaring
 * [Ursaring-Voh](https://i.imgur.com/hFQ3Rjr.png)
-* [Ursaring-Primalcynd](https://imgur.com/fQ1pfL3)
-* [Ursaring-Primalcynd2](https://imgur.com/zKiC7pm)
+* [Ursaring-Primalcynd](https://imgur.com/ccPaeuO)
+* [Ursaring-Primalcynd2](https://imgur.com/48LxOuK)
 
 ## Vanillish
 * [Vanillish-Star](https://imgur.com/ot2psp9)
@@ -1334,7 +1331,7 @@
 
 ## Vaporeon
 * [Vaporeon-Denraiden](https://imgur.com/TDKqbZD)
-* [Vaporeon-Primalcynd](https://imgur.com/zQT3inJ)
+* [Vaporeon-Primalcynd](https://imgur.com/RHILbaD)
 
 ## Venipede
 * [Venipede-Voh](https://imgur.com/xzkpvxq)
@@ -1346,8 +1343,8 @@
 * [Venomoth-Voh](https://imgur.com/Mb7eZzX)
 
 ## Venusaur
-* [Venusaur-Primalcynd](https://imgur.com/7hCTaft)
-* [Venusaur-Mega-Primalcynd](https://imgur.com/cBHcdTs)
+* [Venusaur-Primalcynd](https://imgur.com/W4dr4O0)
+* [Venusaur-Mega-Primalcynd](https://imgur.com/0kvs3cJ)
 * [Venusaur-DragonQueen](https://imgur.com/nFJidXq)
 * [Venusaur-Mega-DragonQueen](https://imgur.com/P6mm0Pj)
 
@@ -1383,10 +1380,10 @@
 * [Vulpix-Voh](https://imgur.com/G4II1PL)
 
 ## Wailmer
-* [Wailmer-Primalcynd](https://imgur.com/xG3gEpR)
+* [Wailmer-Primalcynd](https://imgur.com/k1TBujT)
 
 ## Wailord
-* [Wailord-Primalcynd](https://imgur.com/bMAlxrP)
+* [Wailord-Primalcynd](https://imgur.com/sqEygAY)
 
 ## Weavile
 * [Weavile-Shap](https://imgur.com/mzBep5K)
@@ -1402,10 +1399,10 @@
 * [Whirlipede-Voh](https://imgur.com/R1JhHY7)
 
 ## Wimpod
-* [Wimpod-Primalcynd](https://imgur.com/ZBxkX3d)
+* [Wimpod-Primalcynd](https://imgur.com/qUTVT5I)
 
 ## Wormadam
-* [Wormadam-Trash-Primalcynd](https://i.imgur.com/28v6PFd.png)
+* [Wormadam-Trash-Primalcynd](https://imgur.com/KH1fNS0)
 
 ## Xatu
 * [Xatu-Cen](https://imgur.com/4OND4jk)
@@ -1414,7 +1411,7 @@
 * [Xurkitree-Cen](https://imgur.com/gSY9gbU)
 
 ## Yamask
-* [Yamask-Primalcynd](https://imgur.com/0ThOys5)
+* [Yamask-Normal-Primalcynd](https://imgur.com/zWtHMDb)
 
 ## Yveltal
 * [Yveltal-Shap](https://imgur.com/62gjB6M)
@@ -1429,7 +1426,7 @@
 * [Zapdos-Star](https://imgur.com/9GnAv21)
 
 ## Zebstrika
-* [Zebstrika-Primalcynd](https://i.imgur.com/NhpYCfU.png)
+* [Zebstrika-Primalcynd](https://imgur.com/7YXyXXv)
 
 ## Zoroark
 * [Zoroark-Shap](https://imgur.com/bdyl5Pl)
