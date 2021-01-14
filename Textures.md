@@ -95,6 +95,7 @@
 ## Arcanine
 * [Arcanine-Blitz](https://imgur.com/qjqEQVT)
 * [Arcanine-Momo](https://imgur.com/KdXQNJf)
+* [Arcanine-Textures](https://imgur.com/dZcSSrF)
 
 ## Archen
 * [Archen-Primalcynd](https://imgur.com/nl1CPBQ)
@@ -186,7 +187,7 @@
 * [Buneary-Voh](https://i.imgur.com/Wi0owKs.png)
 
 ## Butterfree
-* [Butterfree-Textures](https://i.imgur.com/FYSjnLO.png)
+* [Butterfree-Textures](https://imgur.com/B1qpl1U)
 
 ## Buzzwole
 * [Buzzwole-Primalcynd](https://imgur.com/k6vOKHJ)
@@ -448,7 +449,7 @@
 * [Forretress-Voh](https://i.imgur.com/6Bt6qJB.png)
 
 ## Furret
-* [Furret-Textures](https://i.imgur.com/2twFGPH.png)
+* [Furret-Textures](https://imgur.com/iOXFosS)
 * [Furret-Denraiden](https://imgur.com/T2veZFW)
 * [Furret-Denraiden2](https://imgur.com/sKzX7Mb)
 
@@ -493,7 +494,7 @@
 * [Gengar-Mega-Voh](https://i.imgur.com/HlUkXA4.png)
 
 ## Gible
-* [Gible-Textures](https://i.imgur.com/sxRNws6.png)
+* [Gible-Textures](https://imgur.com/u2EcCpP)
 * [Gible-Voh](https://i.imgur.com/SzjXYyx.png)
 * [Gible-Cen](https://imgur.com/FCUcCHg)
 
@@ -539,6 +540,9 @@
 * [Greninja-Ash-Blitz](https://imgur.com/pZSS6fC)
 * [Greninja-Momo](https://imgur.com/YgZCXjl)
 
+## Grimer
+* [Grimer-Normal-Textures](https://imgur.com/lbt4KOp)
+
 ## Groudon
 * [Groudon-Blitz](https://imgur.com/42owwjq)
 * [Groudon-Primal-Blitz](https://imgur.com/9N3IJ6Y)
@@ -550,7 +554,7 @@
 * [Grubbin-Cen](https://imgur.com/An7mV1w)
 
 ## Growlithe
-* [Growlithe-Textures](https://i.imgur.com/UFqMFMr.png)
+* [Growlithe-Textures](https://imgur.com/YvaG7BT)
 
 ## Gurdurr
 * [Gurdurr-Shap](https://i.imgur.com/rVE5rpx.png)
@@ -691,14 +695,15 @@
 ## Lucario
 * [Lucario-Voh](https://i.imgur.com/J22E57o.png)
 * [Lucario-Mega-Voh](https://i.imgur.com/A7krHYu.png)
+* [Lucario-Textures](https://imgur.com/xSxn4CT)
 
 ## Lugia
 * [Lugia-Kraz](https://imgur.com/NnWAKqZ)
-* [Lugia-Textures](https://i.imgur.com/R6shEJW.png)
+* [Lugia-Textures](https://imgur.com/Gn5p5qv)
 
 ## Lunala
 * [Lunala-Primalcynd](https://imgur.com/NuV5KhL)
-* [Lunala-Shadow](https://imgur.com/fkpKS5c)
+* [Lunala-Wicked](https://imgur.com/ep30IKx)
 
 ## Lunatone
 * [Lunatone-Voh](https://i.imgur.com/x7i949V.png)
@@ -731,7 +736,7 @@
 * [Magneton-Blitz](https://imgur.com/RAtSysQ)
 
 ## Magnezone
-* [Magnezone-Rhodri](https://i.imgur.com/fpnVv9n.png)
+* [Magnezone-Rhodri](https://imgur.com/wV8atop)
 * [Magnezone-Primalcynd](https://imgur.com/5l0v9Qo)
 * [Magnezone-Blitz](https://imgur.com/xSKj6Od)
 
@@ -798,7 +803,7 @@
 * [Milotic-Shap](https://i.imgur.com/VfqquFP.png)
 
 ## Mimikyu
-* [Mimikyu-Textures](https://i.imgur.com/cQX29FV.png)
+* [Mimikyu-Textures](https://imgur.com/rzse6Uv)
 * [Mimikyu-Shap](https://i.imgur.com/2YlznFv.png)
 
 ## Minior
@@ -822,6 +827,9 @@
 
 ## Mothim
 * [Mothim-Shap](https://i.imgur.com/1L0dOTx.png)
+
+## Muk
+* [Muk-Textures](https://imgur.com/WmK0FK4)
 
 ## Musharna
 * [Musharna-Voh](https://i.imgur.com/CU1S6zV.png)
@@ -1167,7 +1175,7 @@
 * [Spritzee-Primalcynd](https://imgur.com/uEroXPi)
 
 ## Stakataka
-* [Stakataka-Rhodri](https://i.imgur.com/cnWKrWo.png)
+* [Stakataka-Rhodri](https://imgur.com/g1Uj7fr)
 
 ## Starmie
 * [Starmie-Star](https://i.imgur.com/nqmOSA4.png)
@@ -1269,7 +1277,7 @@
 * [Tropius-Blitz](https://imgur.com/GYTBPZ2)
 
 ## Trubbish
-* [Trubbish-Textures](https://i.imgur.com/4vFIQyv.png)
+* [Trubbish-Textures](https://imgur.com/0gnSz23)
 
 ## Tsareena
 * [Tsareena-Blitz](https://imgur.com/xQ1DsnF)
@@ -1358,7 +1366,7 @@
 
 ## Vivillon
 * [Vivillon-Fancy-Shap](https://i.imgur.com/uo0yFBR.png)
-* [Vivillon-Meadow-Ranger17](https://imgur.com/e76hJNl)
+* [Vivillon-Meadow-Ranger17](https://imgur.com/FQ6qgkr)
 
 ## Volcanion
 * [Volcanion-Voh](https://i.imgur.com/yt8Baax.png)
