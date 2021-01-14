@@ -117,7 +117,7 @@
 
 ## Azumarill
 * [Azumarill-Voh](https://i.imgur.com/Zop3kYS.png)
-* [Azumarill-Mcconnell](https://i.imgur.com/LDzJlpF.png)
+* [Azumarill-Mcconnell](https://imgur.com/TNbwYU0)
 * [Azumarill-Momo](https://imgur.com/1ytKpgi)
 
 ## Bagon
@@ -334,15 +334,15 @@
 * [Doublade-Ceniza](https://imgur.com/3nKKuCo)
 
 ## Dragonair
-* [Dragonair-Kraz](https://i.imgur.com/rH1gF8X.png)
+* [Dragonair-Kraz](https://imgur.com/Owx7Let)
 * [Dragonair-Voh](https://imgur.com/cFSmd0Y)
 
 ## Dragonite
-* [Dragonite-Kraz](https://i.imgur.com/0gjuJGx.png)
+* [Dragonite-Kraz](https://imgur.com/ki5OB54)
 * [Dragonite-Voh](https://i.imgur.com/8zJq5j6.png)
 
 ## Dratini
-* [Dratini-Kraz](https://i.imgur.com/jI3f4GT.png)
+* [Dratini-Kraz](https://imgur.com/9tLZFPd)
 * [Dratini-Voh](https://imgur.com/cFSmd0Y)
 
 ## Drednaw
@@ -383,7 +383,7 @@
 
 ## Electivire
 * [Electivire-Voh](https://i.imgur.com/NJFb8Nv.png)
-* [Electivire-Mcconnell](https://i.imgur.com/0PfI9tm.png)
+* [Electivire-Mcconnell](https://imgur.com/iO0ddS9)
 
 ## Elekid
 * [Elekid-Voh](https://i.imgur.com/R8c9ytT.png)
@@ -393,6 +393,7 @@
 
 ## Entei
 * [Entei-Voh](https://i.imgur.com/CQNHaE8.png)
+* [Entei-Latius](https://imgur.com/rbdI5cN)
 
 ## Escavalier
 * [Escavalier-Voh](https://i.imgur.com/Q9OBgMy.png)
@@ -470,7 +471,7 @@
 
 ## Gardevoir
 * [Gardevoir-Shap](https://i.imgur.com/8OFoqfQ.png)
-* [Gardevoir-Lone](https://i.imgur.com/0m2KWiK.png)
+* [Gardevoir-Lone](https://imgur.com/oNObTrB)
 * [Gardevoir-Dshannon](https://imgur.com/eAx3wT7)
 * [Gardevoir-Mega-Dshannon](https://imgur.com/pnE1Q0y)
 * [Gardevoir-Blitz](https://imgur.com/jV4CVYE)
@@ -579,7 +580,7 @@
 * [Ho-oh-Star](https://i.imgur.com/FBRXf2r.png)
 
 ## Hoopa
-* [Hoopa-Lone](https://i.imgur.com/VNjT28S.png)
+* [Hoopa-Confined-Lone](https://imgur.com/p28GL68)
 
 ## Horsea
 * [Horsea-Voh](https://imgur.com/f5p5Ucs)
@@ -632,7 +633,7 @@
 * [Kingler-Voh](https://i.imgur.com/J5I0GCr.png)
 
 ## Kirlia
-* [Kirlia-Lone](https://i.imgur.com/fg6vjD1.png)
+* [Kirlia-Lone](https://imgur.com/scViAil)
 * [Kirlia-Blitz](https://imgur.com/w27QJU1)
 
 ## Klefki
@@ -661,6 +662,12 @@
 ## Larvesta
 * [Larvesta-Voh](https://imgur.com/vF73fWP)
 
+## Latias
+* [Latias-Latius](https://imgur.com/RNY0GnD)
+
+## Latios
+* [Latios-Latius](https://imgur.com/KN2vDwH)
+
 ## Leafeon
 * [Leafeon-Voh](https://imgur.com/EpIj3mR)
 * [Leafeon-Primalcynd](https://imgur.com/GImm90P)
@@ -685,7 +692,7 @@
 * [Lucario-Mega-Voh](https://i.imgur.com/A7krHYu.png)
 
 ## Lugia
-* [Lugia-Kraz](https://i.imgur.com/znSVZph.png)
+* [Lugia-Kraz](https://imgur.com/NnWAKqZ)
 * [Lugia-Textures](https://i.imgur.com/R6shEJW.png)
 
 ## Lunala
@@ -696,7 +703,7 @@
 * [Lunatone-Voh](https://i.imgur.com/x7i949V.png)
 
 ## Luvdisc
-* [Luvdisc-Giogio](https://i.imgur.com/gkl4KXW.png)
+* [Luvdisc-Giogio](https://imgur.com/Tcsqd6R)
 
 ## Luxray
 * [Luxray-Blitz](https://imgur.com/o8Epen6)
@@ -943,8 +950,11 @@
 ## Raichu
 * [Raichu-Alolan-Shap](https://i.imgur.com/ngu3AHJ.png)
 
+## Raikou
+* [Raikou-Latius](https://imgur.com/LPT56JW)
+
 ## Ralts
-* [Ralts-Lone](https://i.imgur.com/wWtlrF3.png)
+* [Ralts-Lone](https://imgur.com/CG62tXN)
 * [Ralts-Blitz](https://imgur.com/LabiQ58)
 
 ## Rampardos
@@ -1111,7 +1121,7 @@
 * [Shuckle-Momo](https://imgur.com/YuLFPCI)
 
 ## Shuppet
-* [Shuppet-Mcconnell](https://i.imgur.com/wCzx0UY.png)
+* [Shuppet-Mcconnell](https://imgur.com/rFqRzws)
 
 ## Sigilyph
 * [Sigilyph-Voh](https://imgur.com/i1bxNZ7)
@@ -1176,6 +1186,7 @@
 
 ## Suicune
 * [Suicune-Momo](https://imgur.com/E8u1tOl)
+* [Suicune-Latius](https://imgur.com/cc2wDjn)
 
 ## Swablu
 * [Swablu-Voh](https://imgur.com/e4uzMRy)
@@ -1196,15 +1207,19 @@
 
 ## Tapu Bulu
 * [Tapu Bulu-Shap](https://i.imgur.com/rn9qUyZ.png)
+* [Tapu Bulu-Latius](https://imgur.com/avKnvsZ)
 
 ## Tapu Fini
 * [Tapu Fini-Shap](https://i.imgur.com/gQJV7zZ.png)
+* [Tapu Fini-Latius](https://imgur.com/8TGjfS3)
 
 ## Tapu Koko
 * [Tapu Koko-Shap](https://i.imgur.com/zxDvGrf.png)
+* [Tapu Koko-Latius](https://imgur.com/OATo9gr)
 
 ## Tapu Lele
 * [Tapu Lele-Shap](https://i.imgur.com/6dPjV9G.png)
+* [Tapu Lele-Latius](https://imgur.com/ufHeE7H)
 
 ## Tauros
 * [Tauros-Voh](https://i.imgur.com/HhkwtrZ.png)
@@ -1335,6 +1350,7 @@
 
 ## Virizion
 * [Virizion-Voh](https://i.imgur.com/uoYqSSg.png)
+* [Virizion-Latius](https://imgur.com/9Dwn9lM)
 
 ## Vivillon
 * [Vivillon-Fancy-Shap](https://i.imgur.com/uo0yFBR.png)
