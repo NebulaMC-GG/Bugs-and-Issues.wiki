@@ -69,6 +69,8 @@
 * [Altaria-Mega-Voh](https://i.imgur.com/HT5pWhM.png)
 * [Altaria-Blitz](https://imgur.com/bVRQuVP)
 * [Altaria-Mega-Blitz](https://imgur.com/D8GjUAh)
+* [Altaria-DragonQueen](https://imgur.com/UyGwNot)
+* [Altaria-Mega-DragonQueen](https://imgur.com/4XVbDun)
 
 ## Ambipom
 * [Ambipom-Shap](https://imgur.com/xCdIskn)
@@ -131,7 +133,7 @@
 * [Basculin-Red&Blue-Blitz](https://imgur.com/1DHdU4E)
 
 ## Bastiodon
-* [Bastiodon-dshannon](https://imgur.com/uFuLEHX)
+* [Bastiodon-Dshannon](https://imgur.com/MdYnZaW)
 
 ## Bayleef
 * [Bayleef-Voh](https://i.imgur.com/qjJoqCc.png)
@@ -153,6 +155,10 @@
 
 ## Bidoof
 * [Bidoof-Voh](https://i.imgur.com/gMNjMgd.png)
+
+## Blaziken
+* [Blaziken-DragonQueen](https://imgur.com/kJhQ8Ig)
+* [Blaziken-Mega-DragonQueen](https://imgur.com/04uJwyq)
 
 ## Blissey
 * [Blissey-Voh2](https://imgur.com/rMovnKV)
@@ -308,7 +314,7 @@
 * [Dewpider-Blitz](https://imgur.com/5Kuj6j7)
 
 ## Dhelmise
-* [Dhelmise-Dshan](https://i.imgur.com/mkc8CmN.png)
+* [Dhelmise-Dshannon](https://imgur.com/XTa3BFe)
 
 ## Dialga
 * [Dialga-Voh](https://i.imgur.com/xPBPZLG.png)
@@ -402,6 +408,7 @@
 
 ## Excadrill
 * [Excadrill-Voh](https://i.imgur.com/MjAVeh9.png)
+* [Excadrill-DragonQueen](https://imgur.com/6GrpHDv)
 
 ## Feraligatr
 * [Feraligatr-Voh](https://i.imgur.com/hvxXCo5.png)
@@ -459,12 +466,13 @@
 * [Garchomp-Cen](https://imgur.com/vX6oGd8)
 * [Garchomp-Mega-Cen](https://imgur.com/oCmS7GV)
 * [Garchomp-Blitz](https://imgur.com/KSU98HV)
+* [Garchomp-DragonQueen](https://imgur.com/hqqXGPP)
 
 ## Gardevoir
 * [Gardevoir-Shap](https://i.imgur.com/8OFoqfQ.png)
 * [Gardevoir-Lone](https://i.imgur.com/0m2KWiK.png)
-* [Gardevoir-Dshan](https://i.imgur.com/BIx6VMl.png)
-* [Gardevoir-Mega-Dshan](https://i.imgur.com/6qsTmKw.png)
+* [Gardevoir-Dshannon](https://imgur.com/eAx3wT7)
+* [Gardevoir-Mega-Dshannon](https://imgur.com/pnE1Q0y)
 * [Gardevoir-Blitz](https://imgur.com/jV4CVYE)
 * [Gardevoir-Mega-Blitz](https://imgur.com/R04JtzE)
 * [Gardevoir-Momo](https://imgur.com/H7mGacx)
@@ -502,6 +510,7 @@
 
 ## Gliscor
 * [Gliscor-Primalcynd](https://imgur.com/gBqW84W)
+* [Gliscor-DragonQueen](https://imgur.com/LiscPsj)
 
 ## Gogoat
 * [Gogoat-Blitz](https://imgur.com/ty4DbzE)
@@ -575,6 +584,9 @@
 ## Horsea
 * [Horsea-Voh](https://imgur.com/f5p5Ucs)
 
+## Hydreigon
+* [Hydreigon-DragonQueen](https://imgur.com/cUFUdhz)
+
 ## Infernape
 * [Infernape-Voh](https://i.imgur.com/zNqSm4s.png)
 
@@ -644,6 +656,7 @@
 
 ## Lapras
 * [Lapras-Voh](https://i.imgur.com/8HcRbiJ.png)
+* [Lapras-DragonQueen](https://imgur.com/3i2o7ON)
 
 ## Larvesta
 * [Larvesta-Voh](https://imgur.com/vF73fWP)
@@ -733,6 +746,9 @@
 ## Marowak
 * [Marowak-Alolan-Primalcynd](https://i.imgur.com/QOGvQ8U.png)
 * [Marowak-Alolan-Cen](https://imgur.com/P1qW4Fm)
+
+## Mawile
+* [Mawile-DragonQueen](https://imgur.com/KCSZyic)
 
 ## Meganium
 * [Meganium-Voh](https://i.imgur.com/FTfBbmT.png)
@@ -900,6 +916,9 @@
 ## Poochyena
 * [Poochyena-Voh](https://imgur.com/Vf0NFPB)
 
+## Porygon2
+* [Porygon2-DragonQueen](https://imgur.com/Q40eJ2Q)
+
 ## Porygon-Z
 * [Porygon-Z-Blitz](https://imgur.com/aCgQucF)
 
@@ -931,7 +950,7 @@
 ## Rampardos
 * [Rampardos-Blitz](https://imgur.com/TEwA6wZ)
 * [Rampardos-Primalcynd](https://imgur.com/WaT3oT9)
-* [Rampardos-dshannon](https://imgur.com/q9P4fw8)
+* [Rampardos-Dshannon](https://imgur.com/gcM2hzu)
 
 ## Rapidash
 * [Rapidash-Voh](https://i.imgur.com/D7hM48t.png)
@@ -1301,6 +1320,8 @@
 ## Venusaur
 * [Venusaur-Primalcynd](https://imgur.com/7hCTaft)
 * [Venusaur-Mega-Primalcynd](https://imgur.com/cBHcdTs)
+* [Venusaur-DragonQueen](https://imgur.com/nFJidXq)
+* [Venusaur-Mega-DragonQueen](https://imgur.com/P6mm0Pj)
 
 ## Victini
 * [Victini-Momo](https://imgur.com/8P03IFx)
