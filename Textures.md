@@ -41,7 +41,7 @@
 * [Accelgor-Blitz](https://imgur.com/7VoTnk3)
 
 ## Aegislash
-* [Aegislash-Star](https://i.imgur.com/EqIHtbS.png)
+* [Aegislash-Star](https://imgur.com/RaoFIR6)
 
 ## Aerodactyl
 * [Aerodactyl-Primalcynd](https://imgur.com/b1afIwZ)
@@ -64,7 +64,7 @@
 * [Alakazam-Mega-Momo](https://imgur.com/bZsykhs)
 
 ## Altaria
-* [Altaria-Star](https://i.imgur.com/JhwaGni.png)
+* [Altaria-Star](https://imgur.com/OJAsvGh)
 * [Altaria-Voh](https://i.imgur.com/wq1MTdp.png)
 * [Altaria-Mega-Voh](https://i.imgur.com/HT5pWhM.png)
 * [Altaria-Blitz](https://imgur.com/bVRQuVP)
@@ -76,7 +76,7 @@
 * [Ambipom-Shap](https://imgur.com/xCdIskn)
 
 ## Amoonguss
-* [Amoonguss-Star](https://i.imgur.com/JizraX2.png)
+* [Amoonguss-Star](https://imgur.com/7Sze5Vq)
 
 ## Ampharos
 * [Ampharos-Primalcynd](https://imgur.com/BlwPftX)
@@ -166,7 +166,7 @@
 * [Blissey-Voh2](https://imgur.com/rMovnKV)
 
 ## Boldore
-* [Boldore-Star](https://i.imgur.com/odhev2f.png)
+* [Boldore-Star](https://imgur.com/3YFl47o)
 
 ## Braviary
 * [Braviary-Voh](https://i.imgur.com/LxQP0ES.png)
@@ -203,7 +203,7 @@
 * [Celesteela-Primalcynd](https://i.imgur.com/LYrwxe7.png)
 
 ## Chandelure
-* [Chandelure-Star](https://i.imgur.com/OBZwvUO.png)
+* [Chandelure-Star](https://imgur.com/wsIdhzF)
 
 ## Chansey
 * [Chansey-Voh](https://i.imgur.com/c81MyDM.png)
@@ -403,8 +403,8 @@
 * [Escavalier-Blitz](https://imgur.com/hFOr4RU)
 
 ## Espeon
-* [Espeon-Star](https://i.imgur.com/DFaARp7.png)
-* [Espeon-Skilv](https://i.imgur.com/BDhNZxF.png)
+* [Espeon-Star](https://imgur.com/9Rz32O0)
+* [Espeon-Skilv](https://imgur.com/PYLFHcG)
 
 ## Espurr
 * [Espurr-Star](https://imgur.com/zZW2kJ1)
@@ -443,7 +443,7 @@
 * [Flygon-Blitz](https://imgur.com/2lowgIX)
 
 ## Foongus
-* [Foongus-Star](https://i.imgur.com/F2snztO.png)
+* [Foongus-Star](https://imgur.com/4lSa8NX)
 
 ## Forretress
 * [Forretress-Voh](https://i.imgur.com/6Bt6qJB.png)
@@ -481,7 +481,7 @@
 * [Gardevoir-Momo](https://imgur.com/rVhmULj)
 
 ## Gastly
-* [Gastly-Star](https://i.imgur.com/qsBpX4o.png)
+* [Gastly-Star](https://imgur.com/E18A1Ns)
 
 ## Gastrodon
 * [Gastrodon-West-Cen](https://imgur.com/4r967CK)
@@ -499,12 +499,12 @@
 * [Gible-Cen](https://imgur.com/FCUcCHg)
 
 ## Gigalith
-* [Gigalith-Star](https://i.imgur.com/Td5N2Cp.png)
+* [Gigalith-Star](https://imgur.com/ay7qfhw)
 * [Gigalith-Blitz](https://imgur.com/p1TxcRe)
 * [Gigalith-Shap](https://i.imgur.com/81K5k6Z.png)
 
 ## Glaceon
-* [Glaceon-Skil](https://i.imgur.com/3DRH0GQ.png)
+* [Glaceon-Skil](https://imgur.com/ztQzJ77)
 * [Glaceon-Primalcynd](https://i.imgur.com/jGDEFGp.png)
 
 ## Glalie
@@ -582,7 +582,7 @@
 * [Hitmonlee-Voh](https://i.imgur.com/GzvBaJk.png)
 
 ## Ho-oh
-* [Ho-oh-Star](https://i.imgur.com/FBRXf2r.png)
+* [Ho-oh-Star](https://imgur.com/i7GvDv6)
 
 ## Hoopa
 * [Hoopa-Confined-Lone](https://imgur.com/p28GL68)
@@ -658,7 +658,7 @@
 * [Kyogre-Primal-Voh](https://i.imgur.com/NipvEDL.png)
 
 ## Lampent
-* [Lampent-Star](https://i.imgur.com/tWXBfob.png)
+* [Lampent-Star](https://imgur.com/8NQY4D8)
 
 ## Lapras
 * [Lapras-Voh](https://i.imgur.com/8HcRbiJ.png)
@@ -684,7 +684,7 @@
 * [Linoone-Voh](https://i.imgur.com/iE3SQ0g.png)
 
 ## Litwick
-* [Litwick-Star](https://i.imgur.com/hswIuth.png)
+* [Litwick-Star](https://imgur.com/K0bj2lw)
 
 ## Lopunny
 * [Lopunny-Voh](https://i.imgur.com/dw9CLxf.png)
@@ -886,14 +886,14 @@
 * [Palkia-Voh](https://i.imgur.com/AujPEwl.png)
 
 ## Palossand
-* [Palossand-Star](https://imgur.com/c7L8jzl)
+* [Palossand-Star](https://imgur.com/gpzddT4)
 * [Palossand-Primalcynd](https://imgur.com/uA9obBO)
 
 ## Paras
-* [Paras-Star](https://imgur.com/usbRKWd)
+* [Paras-Star](https://imgur.com/NLAa97Y)
 
 ## Parasect
-* [Parasect-Star](https://imgur.com/yX5LQ3h)
+* [Parasect-Star](https://imgur.com/MArFNNM)
 
 ## Phantump
 * [Phantump-Shap](https://i.imgur.com/I7cPNIQ.png)
@@ -1006,7 +1006,7 @@
 * [Rillaboom-Primalcynd](https://imgur.com/jY4aRxJ)
 
 ## Roggenrola
-* [Roggenrola-Star](https://imgur.com/dkpRLRL)
+* [Roggenrola-Star](https://imgur.com/lDbilzc)
 
 ## Roselia
 * [Roselia-Voh](https://imgur.com/ulbEvKz)
@@ -1049,7 +1049,7 @@
 ## Salamence
 * [Salamence-Voh](https://i.imgur.com/nqUNs4X.png)
 * [Salamence-Mega-Voh](https://i.imgur.com/hhI4SSp.png)
-* [Salamence-Mega-Star](https://i.imgur.com/7xvIt9f.png)
+* [Salamence-Mega-Star](https://imgur.com/7VMHquj)
 * [Salamence-Shap](https://i.imgur.com/gGdYyjJ.png)
 * [Salamence-Mega-Shap](https://i.imgur.com/QRAMCft.png)
 
@@ -1067,7 +1067,7 @@
 * [Sandile-Voh](https://imgur.com/KmQLCXI)
 
 ## Sandygast
-* [Sandygast-Star](https://imgur.com/h2DSbZn)
+* [Sandygast-Star](https://imgur.com/CdFBCbP)
 * [Sandygast-Primalcynd](https://imgur.com/RnE6wac)
 
 ## Sceptile
@@ -1178,12 +1178,12 @@
 * [Stakataka-Rhodri](https://imgur.com/g1Uj7fr)
 
 ## Starmie
-* [Starmie-Star](https://i.imgur.com/nqmOSA4.png)
+* [Starmie-Star](https://imgur.com/hECZAhj)
 * [Starmie-Voh](https://i.imgur.com/uWGCfhj.png)
 * [Starmie-Shap](https://imgur.com/0JvQXaX)
 
 ## Staryu
-* [Staryu-Star](https://imgur.com/uYWtOQ3)
+* [Staryu-Star](https://imgur.com/0AhXtNK)
 * [Staryu-Voh](https://imgur.com/LhZCfU5)
 
 ## Staraptor
@@ -1309,7 +1309,7 @@
 
 ## Umbreon
 * [Umbreon-Shap](https://i.imgur.com/JLgL2hL.png)
-* [Umbreon-Skilv](https://i.imgur.com/RrHgUbY.png)
+* [Umbreon-Skilv](https://imgur.com/dVTLsVV)
 
 ## Unown
 * [Unown-Primalcynd](https://imgur.com/hnbTfUL)
@@ -1320,16 +1320,16 @@
 * [Ursaring-Primalcynd2](https://imgur.com/zKiC7pm)
 
 ## Vanillish
-* [Vanillish-Star](https://i.imgur.com/W7FXK5O.png)
+* [Vanillish-Star](https://imgur.com/ot2psp9)
 * [Vanillish-Shap](https://i.imgur.com/1tieStU.png)
 
 ## Vanillite
 * [Vanillite-Shap](https://i.imgur.com/w4Y9NNE.png)
-* [Vanillite-Star](https://imgur.com/tR2LIPc)
+* [Vanillite-Star](https://imgur.com/amYlyQd)
 
 ## Vanilluxe
 * [Vanilluxe-Shap](https://i.imgur.com/spoKqcr.png)
-* [Vanilluxe-Star](https://imgur.com/cfLoNtT)
+* [Vanilluxe-Star](https://imgur.com/v9qv99k)
 
 ## Vaporeon
 * [Vaporeon-Denraiden](https://imgur.com/TDKqbZD)
@@ -1392,7 +1392,7 @@
 * [Weavile-Momo](https://imgur.com/ye8UMv0)
 
 ## Weedle
-* [Weedle-Star](https://i.imgur.com/ylUA4Go.png)
+* [Weedle-Star](https://imgur.com/nDg1VJA)
 
 ## Whimsicott
 * [Whimsicott-Blitz](https://imgur.com/0iDSWFh)
@@ -1421,11 +1421,11 @@
 * [Yveltal-Cen](https://imgur.com/uGQfTgo)
 
 ## Zangoose
-* [Zangoose-Star](https://i.imgur.com/AiASh9E.png)
+* [Zangoose-Star](https://imgur.com/fhyirAj)
 * [Zangoose-Blitz](https://imgur.com/FS56qid)
 
 ## Zapdos
-* [Zapdos-Star](https://i.imgur.com/3lvV7bv.png)
+* [Zapdos-Star](https://imgur.com/9GnAv21)
 
 ## Zebstrika
 * [Zebstrika-Primalcynd](https://i.imgur.com/NhpYCfU.png)
