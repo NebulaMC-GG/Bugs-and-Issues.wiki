@@ -37,7 +37,7 @@
 ## Plots commands
 - `/plot create (price)` - Creates a plot for the town members to buy/claim. Only the plot owner can edit their own plot. This supports both 2D and 3D modes. If there is no price entered, the plot will be free. Money from bought plots will go into the town bank.
 
-- `/plot create open (price)` - Creates a plot for the anyone, even outsiders from a town, to purchase.
+- `/plot create (price) open` - Creates a plot for the anyone, even outsiders from a town, to purchase.
 
 - `/plot claim/buy` - Claims or buys the plot.
 
