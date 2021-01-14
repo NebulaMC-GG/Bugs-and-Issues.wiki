@@ -30,7 +30,7 @@ The following quests start in or around Agni.
 |Icy Delights|Paul|-597 39 -57|7|None|
 |Just Keep Smithing|Marek|-568 39 -107|7|None|
 |The Cheery Trainer|Grace|-570 43 -162|7|None|
-|The Jewel Thief||-578 46 -150|7|None|
+|The Jewel Thief|Audrey|-578 46 -150|7|None|
 |The Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
 |The Sand Must Flow|Storekeeper Justin|-561 42 -125|7|None|
 |The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
