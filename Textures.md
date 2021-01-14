@@ -60,8 +60,8 @@
 ## Alakazam
 * [Alakazam-Primalcynd](https://imgur.com/BEkHlGO)
 * [Alakazam-Mega-Primalcynd](https://imgur.com/HyNgWzg)
-* [Alakazam-Momo](https://imgur.com/BALo5BM)
-* [Alakazam-Mega-Momo](https://imgur.com/MXIFuBZ)
+* [Alakazam-Momo](https://imgur.com/CWGp9ul)
+* [Alakazam-Mega-Momo](https://imgur.com/bZsykhs)
 
 ## Altaria
 * [Altaria-Star](https://i.imgur.com/JhwaGni.png)
@@ -94,7 +94,7 @@
 
 ## Arcanine
 * [Arcanine-Blitz](https://imgur.com/qjqEQVT)
-* [Arcanine-Momo](https://imgur.com/g3tCknm)
+* [Arcanine-Momo](https://imgur.com/KdXQNJf)
 
 ## Archen
 * [Archen-Primalcynd](https://imgur.com/nl1CPBQ)
@@ -118,7 +118,7 @@
 ## Azumarill
 * [Azumarill-Voh](https://i.imgur.com/Zop3kYS.png)
 * [Azumarill-Mcconnell](https://imgur.com/TNbwYU0)
-* [Azumarill-Momo](https://imgur.com/1ytKpgi)
+* [Azumarill-Momo](https://imgur.com/E4zA6nA)
 
 ## Bagon
 * [Bagon-Voh](https://i.imgur.com/dpAayFP.png)
@@ -146,6 +146,7 @@
 
 ## Beldum
 * [Beldum-Voh](https://i.imgur.com/gB4cQrv.png)
+* [Beldum-Mentalist](https://imgur.com/09OO1N5)
 
 ## Bewear
 * [Bewear-Shap](https://i.imgur.com/UpAhOvx.png)
@@ -289,7 +290,7 @@
 * [Cryogonal-Primalcynd](https://imgur.com/Pj8ppuW)
 
 ## Darmanitan
-* [Darmanitan-Momo](https://imgur.com/jKLYQI4)
+* [Darmanitan-Normal-Momo](https://imgur.com/si1JPbU)
 
 ## Decidueye
 * [Decidueye-Primalcynd](https://imgur.com/Uh1jKs8)
@@ -418,7 +419,7 @@
 * [Ferroseed-Blitz](https://imgur.com/mu05Q1s)
 
 ## Ferrothorn
-* [Ferrothorn-Poofca](https://i.imgur.com/qmPaY2a.png)
+* [Ferrothorn-Poofca](https://imgur.com/YUPaQrq)
 * [Ferrothorn-Blitz](https://imgur.com/MCiT0nX)
 
 ## Flaaffy
@@ -458,8 +459,8 @@
 ## Gallade
 * [Gallade-Blitz](https://imgur.com/jhhZuaa)
 * [Gallade-Mega-Blitz](https://imgur.com/jbP7gIq)
-* [Gallade-Momo](https://imgur.com/BaKdV33)
-* [Gallade-Mega-Momo](https://imgur.com/Secmw32)
+* [Gallade-Momo](https://imgur.com/h8q9ljP)
+* [Gallade-Mega-Momo](https://imgur.com/10igICB)
 
 ## Garchomp
 * [Garchomp-Voh](https://i.imgur.com/B5d4SoV.png)
@@ -476,7 +477,7 @@
 * [Gardevoir-Mega-Dshannon](https://imgur.com/pnE1Q0y)
 * [Gardevoir-Blitz](https://imgur.com/jV4CVYE)
 * [Gardevoir-Mega-Blitz](https://imgur.com/R04JtzE)
-* [Gardevoir-Momo](https://imgur.com/H7mGacx)
+* [Gardevoir-Momo](https://imgur.com/rVhmULj)
 
 ## Gastly
 * [Gastly-Star](https://i.imgur.com/qsBpX4o.png)
@@ -536,7 +537,7 @@
 ## Greninja
 * [Greninja-Blitz](https://imgur.com/7oqnS21)
 * [Greninja-Ash-Blitz](https://imgur.com/pZSS6fC)
-* [Greninja-Momo](https://imgur.com/tGOdXGN)
+* [Greninja-Momo](https://imgur.com/YgZCXjl)
 
 ## Groudon
 * [Groudon-Blitz](https://imgur.com/42owwjq)
@@ -707,7 +708,7 @@
 
 ## Luxray
 * [Luxray-Blitz](https://imgur.com/o8Epen6)
-* [Luxray-Momo](https://imgur.com/PCcWmOI)
+* [Luxray-Momo](https://imgur.com/i5YGOX6)
 
 ## Lycanroc
 * [Lycanroc-Midday-Shap](https://i.imgur.com/EskYJkk.png)
@@ -762,7 +763,7 @@
 
 ## Meloetta
 * [Meloetta-Aria-Shap](https://i.imgur.com/Vhl2Uoy.png)
-* [Meloetta-Aria-Nyan](https://imgur.com/9WOuJS0)
+* [Meloetta-Aria-Nyan](https://imgur.com/AgGVFEa)
 
 ## Meowstic
 * [Meowstic-male-Primalcynd](https://imgur.com/Oz5jM9y)
@@ -771,15 +772,18 @@
 ## Metagross
 * [Metagross-Voh](https://i.imgur.com/jDcJzi9.png)
 * [Metagross-Mega-Voh](https://i.imgur.com/jctSB84.png)
+* [Metagross-Mentalist](https://imgur.com/kqgq8aC)
+* [Metagross-Mega-Mentalist](https://imgur.com/nDuSl1d)
 
 ## Metang
 * [Metang-Voh](https://imgur.com/7b0kmiK)
+* [Metang-Mentalist](https://imgur.com/KMEk7yU)
 
 ## Mew
 * [Mew-Primal](https://i.imgur.com/OnrScAY.png)
 
 ## Mewtwo
-* [Mewtwo-Nyan](https://imgur.com/bFLcOOK)
+* [Mewtwo-Nyan](https://imgur.com/uPs2xJI)
 * [Mewtwo-Mega-X-Shap](https://i.imgur.com/PaIrZl4.png)
 
 ## Mienshao
@@ -810,7 +814,7 @@
 
 ## Moltres
 * [Moltres-Voh](https://i.imgur.com/QhVllrd.png)
-* [Moltres-Momo](https://imgur.com/AG0k7bN)
+* [Moltres-Momo](https://imgur.com/RYVYiGg)
 
 ## Morelull
 * [Morelull-Voh](https://imgur.com/1eGuoiM)
@@ -964,7 +968,7 @@
 
 ## Rapidash
 * [Rapidash-Voh](https://i.imgur.com/D7hM48t.png)
-* [Rapidash-Momo](https://imgur.com/mSZ6kJW)
+* [Rapidash-Normal-Momo](https://imgur.com/pgQDvvn)
 
 ## Raticate
 * [Raticate-Primalcynd](https://i.imgur.com/UqWR5RD.png)
@@ -1003,7 +1007,7 @@
 * [Roserade-Voh](https://i.imgur.com/J6OzTlX.png)
 * [Roserade-Primalcynd](https://imgur.com/UryCyGu)
 * [Roserade-Blitz](https://imgur.com/X2HB6jW)
-* [Roserade-Momo](https://imgur.com/tnoAa7G)
+* [Roserade-Momo](https://imgur.com/VTv6Jix)
 
 ## Rotom
 * [Rotom-Mow-Shap](https://i.imgur.com/qCSyYK8.png)
@@ -1067,7 +1071,7 @@
 * [Scizor-Mega-Voh](https://i.imgur.com/G8bzhl9.png)
 * [Scizor-Blitz](https://imgur.com/vOvuAC0)
 * [Scizor-Mega-Blitz](https://imgur.com/ZSsxca8)
-* [Scizor-Momo](https://imgur.com/ntL2FYz)
+* [Scizor-Momo](https://imgur.com/Yzda0Qg)
 
 ## Scolipede
 * [Scolipede-Voh](https://i.imgur.com/XhvQZmh.png)
@@ -1089,7 +1093,7 @@
 * [Seadra-Voh](https://imgur.com/DVExKS2)
 
 ## Sharpedo
-* [Sharpedo-Momo](https://imgur.com/5vLL8EP)
+* [Sharpedo-Momo](https://imgur.com/3AhV0Jc)
 
 ## Shaymin
 * [Shaymin-Land-Shap](https://i.imgur.com/NRxHAeG.png)
@@ -1118,7 +1122,7 @@
 * [Shiinotic-Primalcynd](https://imgur.com/QbYIfG7)
 
 ## Shuckle
-* [Shuckle-Momo](https://imgur.com/YuLFPCI)
+* [Shuckle-Momo](https://imgur.com/AhTTpOU)
 
 ## Shuppet
 * [Shuppet-Mcconnell](https://imgur.com/rFqRzws)
@@ -1185,7 +1189,7 @@
 * [Stufful-Shap](https://i.imgur.com/ZBnzfyO.png)
 
 ## Suicune
-* [Suicune-Momo](https://imgur.com/E8u1tOl)
+* [Suicune-Momo](https://imgur.com/xpXxCOP)
 * [Suicune-Latius](https://imgur.com/cc2wDjn)
 
 ## Swablu
@@ -1278,7 +1282,7 @@
 
 ## Typhlosion
 * [Typhlosion-PrimalCynd](https://imgur.com/AdQx9Yu)
-* [Typhlosion-Momo](https://imgur.com/rsRWDzD)
+* [Typhlosion-Momo](https://imgur.com/uzdFoyC)
 
 ## Tyranitar
 * [Tyranitar-Voh](https://imgur.com/Dvp4eG2)
@@ -1286,8 +1290,8 @@
 * [Tyranitar-Mega-Shap](https://i.imgur.com/Qm47Wae.png)
 * [Tyranitar-Primalcynd](https://imgur.com/eqiHccu)
 * [Tyranitar-Mega-Primalcynd](https://imgur.com/uGH9rDm)
-* [Tyranitar-Mentalist](https://imgur.com/iD0MSBh)
-* [Tyranitar-Mega-Mentalist](https://imgur.com/vgGLtCg)
+* [Tyranitar-Mentalist](https://imgur.com/Q6CBR3T)
+* [Tyranitar-Mega-Mentalist](https://imgur.com/NbSEwCJ)
 * [Tyranitar-Blitz](https://imgur.com/eV112XI)
 * [Tyranitar-Mega-Blitz](https://imgur.com/EOGwjKk)
 
@@ -1339,7 +1343,7 @@
 * [Venusaur-Mega-DragonQueen](https://imgur.com/P6mm0Pj)
 
 ## Victini
-* [Victini-Momo](https://imgur.com/8P03IFx)
+* [Victini-Momo](https://imgur.com/izCukJI)
 
 ## Vigoroth
 * [Vigoroth-Voh](https://imgur.com/vh38Hpx)
@@ -1377,7 +1381,7 @@
 
 ## Weavile
 * [Weavile-Shap](https://i.imgur.com/WXPJJXJ.png)
-* [Weavile-Momo](https://imgur.com/ADbCeUS)
+* [Weavile-Momo](https://imgur.com/ye8UMv0)
 
 ## Weedle
 * [Weedle-Star](https://i.imgur.com/ylUA4Go.png)
@@ -1420,4 +1424,4 @@
 
 ## Zoroark
 * [Zoroark-Shap](https://i.imgur.com/TJxGy99.png)
-* [Zoroark-Momo](https://imgur.com/Ixj4ib0)
+* [Zoroark-Momo](https://imgur.com/LcuwKKp)
