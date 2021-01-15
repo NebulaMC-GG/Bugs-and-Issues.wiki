@@ -1134,9 +1134,6 @@
 ## Smeargle
 * [Smeargle-Shap](https://imgur.com/mMpovFP)
 
-## Snorlax
-* [Snorlax-Mcconnell](https://i.imgur.com/owBgnXk.png)
-
 ## Sobble
 * [Sobble-Primalcynd](https://imgur.com/JzAzUVZ)
 
@@ -1238,9 +1235,6 @@
 ## Torterra
 * [Torterra-Voh](https://imgur.com/fiaexCo)
 * [Torterra-Cen](https://imgur.com/j82YvXh)
-
-## Totodile
-* [Totodile-Voh](https://imgur.com/nBhdyNt)
 
 ## Toxapex
 * [Toxapex-Voh](https://imgur.com/PnTr1SK)
