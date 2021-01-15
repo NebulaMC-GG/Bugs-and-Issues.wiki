@@ -33,10 +33,6 @@
 ## Abra
 * [Abra-Primalcynd](https://imgur.com/lIrXhOc)
 
-## Absol
-* [Absol-Tinemither](https://imgur.com/hAwet7l)
-* [Absol-Mega-Tinemither](https://imgur.com/nu7Z91R)
-
 ## Accelgor
 * [Accelgor-Blitz](https://imgur.com/7VoTnk3)
 
