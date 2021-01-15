@@ -209,7 +209,7 @@
 * [Chandelure-Star](https://imgur.com/wsIdhzF)
 
 ## Chansey
-* [Chansey-Voh](https://imgur.com/ZaTV2wT)
+* [Chansey-Voh](https://imgur.com/8LSM2Pv)
 
 ## Charizard
 * [Charizard-Mega-X-Shap](https://i.imgur.com/UAh3yuS.png)
@@ -285,7 +285,7 @@
 * [Cresselia-Cen](https://imgur.com/caUAkoj)
 
 ## Crobat
-* [Crobat-Voh](https://imgur.com/1TP4mbR)
+* [Crobat-Voh](https://imgur.com/Lkvawh2)
 
 ## Crustle
 * [Crustle-Voh](https://imgur.com/BmTjVj6)
@@ -322,7 +322,7 @@
 * [Dhelmise-Dshannon](https://imgur.com/XTa3BFe)
 
 ## Dialga
-* [Dialga-Voh](https://i.imgur.com/xPBPZLG.png)
+* [Dialga-Voh](https://imgur.com/nsqltUr)
 * [Dialga-Darknega](https://imgur.com/Ez66epr)
 
 ## Diancie
@@ -755,7 +755,7 @@
 * [Manaphy-Primal](https://imgur.com/5IKpJDS)
 
 ## Mareanie
-* [Mareanie-Voh](https://imgur.com/CxtMpOv)
+* [Mareanie-Voh](https://imgur.com/J1tT2ML)
 
 ## Mareep
 * [Mareep-Primalcynd](https://imgur.com/djHNmWH)
@@ -802,7 +802,7 @@
 * [Mienshao-Shap](https://imgur.com/sbPL4j6)
 
 ## Mightyena
-* [Mightyena-Voh](https://imgur.com/p9Xw3DO)
+* [Mightyena-Voh](https://imgur.com/fxWh311)
 
 ## Milotic
 * [Milotic-Blitz](https://imgur.com/owv9yja)
@@ -886,7 +886,7 @@
 * [Oricorio-Sensu-Primalcynd](https://imgur.com/ez2XG9K)
 
 ## Palkia
-* [Palkia-Voh](https://imgur.com/RJCaTdR)
+* [Palkia-Voh](https://imgur.com/FxtfGIc)
 
 ## Palossand
 * [Palossand-Star](https://imgur.com/gpzddT4)
@@ -930,7 +930,7 @@
 * [Poliwhirl-Voh](https://imgur.com/ZSYaD2F)
 
 ## Poliwrath
-* [Poliwrath-Voh](https://imgur.com/pXBsB3h)
+* [Poliwrath-Voh](https://imgur.com/qBWZfpL)
 
 ## Ponyta
 * [Ponyta-Normal-Voh](https://imgur.com/BsYNZE4)
@@ -988,7 +988,7 @@
 * [Regirock-Shap](https://imgur.com/PTXxbUs)
 
 ## Registeel
-* [Registeel-Voh](https://i.imgur.com/Y75ZEQw.png)
+* [Registeel-Voh](https://imgur.com/0OMht6S)
 
 ## Reshiram
 * [Reshiram-Denraiden](https://imgur.com/NL58prt)
@@ -1234,7 +1234,7 @@
 * [Tapu Lele-Latius](https://imgur.com/ufHeE7H)
 
 ## Tauros
-* [Tauros-Voh](https://imgur.com/SvtIExK)
+* [Tauros-Voh](https://imgur.com/RvObliN)
 
 ## Teddiursa
 * [Teddiursa-Voh](https://imgur.com/896vshE)
