@@ -136,9 +136,6 @@
 * [Basculin-Red-Voh](https://imgur.com/HI09Qo6)
 * [Basculin-Red&Blue-Blitz](https://imgur.com/1DHdU4E)
 
-## Bastiodon
-* [Bastiodon-Dshannon](https://imgur.com/MdYnZaW)
-
 ## Bayleef
 * [Bayleef-Voh](https://imgur.com/v8WKuOD)
 
@@ -199,8 +196,11 @@
 * [Camerupt-Shap](https://imgur.com/4RyTRq3)
 * [Camerupt-Mega-Shap](https://imgur.com/mVzlfL9)
 
+## Carnivine
+* [Carnivine-Cen](https://imgur.com/4RyTRq3)
+
 ## Carracosta
-* [Carracosta-Primalcynd](https://imgur.com/1TDsBNw)
+* [Carracosta-Primalcynd](https://imgur.com/K8ZEvA2)
 
 ## Celesteela
 * [Celesteela-Primalcynd](https://imgur.com/6MnIXGq)
@@ -212,7 +212,6 @@
 * [Chansey-Voh](https://imgur.com/8LSM2Pv)
 
 ## Charizard
-* [Charizard-Mega-X-Shap](https://i.imgur.com/UAh3yuS.png)
 * [Charizard-Primalcynd](https://imgur.com/LDERIHk)
 * [Charizard-Mega-Y-Primalcynd](https://imgur.com/ZOLntrJ)
 
@@ -336,7 +335,7 @@
 
 ## Doublade
 * [Doublade-Blitz](https://imgur.com/OEh6uG6)
-* [Doublade-Ceniza](https://imgur.com/3nKKuCo)
+* [Doublade-Cen](https://imgur.com/cTPNEnX)
 
 ## Dragonair
 * [Dragonair-Kraz](https://imgur.com/Owx7Let)
@@ -497,7 +496,6 @@
 * [Gengar-Mega-Voh](https://imgur.com/8u4jYES)
 
 ## Gible
-* [Gible-Textures](https://imgur.com/u2EcCpP)
 * [Gible-Voh](https://imgur.com/kPlLYOP)
 * [Gible-Cen](https://imgur.com/FCUcCHg)
 
@@ -593,9 +591,6 @@
 ## Ho-oh
 * [Ho-oh-Star](https://imgur.com/i7GvDv6)
 
-## Hoopa
-* [Hoopa-Confined-Lone](https://imgur.com/p28GL68)
-
 ## Horsea
 * [Horsea-Voh](https://imgur.com/ZtkbCaP)
 
@@ -610,9 +605,6 @@
 
 ## Ivysaur
 * [Ivysaur-Primalcynd](https://imgur.com/3ARPOzt)
-
-## Joltik
-* [Joltik-Dshan](https://i.imgur.com/LQ6ZRoX.png)
 
 ## Jumpluff
 * [Jumpluff-Primalcynd](https://imgur.com/fUmYSba)
@@ -702,7 +694,6 @@
 ## Lucario
 * [Lucario-Voh](https://imgur.com/dgMulht)
 * [Lucario-Mega-Voh](https://imgur.com/bAKUGsu)
-* [Lucario-Textures](https://imgur.com/xSxn4CT)
 
 ## Lugia
 * [Lugia-Kraz](https://imgur.com/NnWAKqZ)
@@ -773,10 +764,6 @@
 ## Meganium
 * [Meganium-Voh](https://imgur.com/p2gcXjF)
 
-## Meloetta
-* [Meloetta-Aria-Shap](https://i.imgur.com/Vhl2Uoy.png)
-* [Meloetta-Aria-Nyan](https://imgur.com/AgGVFEa)
-
 ## Meowstic
 * [Meowstic-male-Primalcynd](https://imgur.com/6wRU16r)
 * [Meowstic-female-Primalcynd](https://imgur.com/oS3gqse)
@@ -796,7 +783,6 @@
 
 ## Mewtwo
 * [Mewtwo-Nyan](https://imgur.com/uPs2xJI)
-* [Mewtwo-Mega-X-Shap](https://i.imgur.com/PaIrZl4.png)
 
 ## Mienshao
 * [Mienshao-Shap](https://imgur.com/sbPL4j6)
@@ -839,9 +825,6 @@
 
 ## Muk
 * [Muk-Textures](https://imgur.com/WmK0FK4)
-
-## Musharna
-* [Musharna-Voh](https://i.imgur.com/CU1S6zV.png)
 
 ## Natu
 * [Natu-Cen](https://imgur.com/1ccszBt)
@@ -921,7 +904,7 @@
 * [Pinsir-Mega-Voh](https://imgur.com/6FhGqiE)
 
 ## Piplup
-* [Piplup-Ceniza](https://imgur.com/b6JHpmh)
+* [Piplup-Cen](https://imgur.com/5OpLwKZ)
 
 ## Poliwag
 * [Poliwag-Voh](https://imgur.com/fFeRBed)
@@ -951,7 +934,7 @@
 * [Primeape-Primalcynd](https://imgur.com/oaNXmop)
 
 ## Prinplup
-* [Prinplup-Ceniza](https://imgur.com/X37W9tB)
+* [Prinplup-Ceniza](https://imgur.com/aTpYkeh)
 
 ## Pyroar
 * [Pyroar-Female-Primalcynd](https://imgur.com/sPUB6Tg)
@@ -972,7 +955,6 @@
 ## Rampardos
 * [Rampardos-Blitz](https://imgur.com/TEwA6wZ)
 * [Rampardos-Primalcynd](https://imgur.com/JcTqmfL)
-* [Rampardos-Dshannon](https://imgur.com/gcM2hzu)
 
 ## Rapidash
 * [Rapidash-Normal-Voh](https://imgur.com/r6r1MF1)
@@ -1132,9 +1114,6 @@
 ## Shuckle
 * [Shuckle-Momo](https://imgur.com/AhTTpOU)
 
-## Shuppet
-* [Shuppet-Mcconnell](https://imgur.com/rFqRzws)
-
 ## Sigilyph
 * [Sigilyph-Voh](https://imgur.com/kSuog48)
 * [Sigilyph-Primalcynd](https://imgur.com/JM1DYrn)
@@ -1208,7 +1187,7 @@
 * [Swampert-Mega-Voh](https://imgur.com/3OvAiuI)
 
 ## Swellow
-* [Swellow-Ceniza](https://imgur.com/fZxZABX)
+* [Swellow-Cen](https://imgur.com/KINvPAW)
 
 ## Swinub
 * [Swinub-Voh](https://imgur.com/45Zlzjh)
@@ -1372,10 +1351,6 @@
 * [Volcanion-Voh](https://imgur.com/9YuEC60)
 
 ## Volcarona
-* [Volcarona-Voh](https://i.imgur.com/1PHweeL.png)
-* [Volcarona-Denraiden](https://i.imgur.com/lw59E2v.png)
-* [Volcarona-Blitz](https://imgur.com/ygQUufK)
-* [Volcarona-Momo](https://imgur.com/j1zbWlZ)
 
 ## Vulpix
 * [Vulpix-Alolan-Shap](https://imgur.com/the88Ro)
