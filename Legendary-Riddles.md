@@ -87,7 +87,7 @@ A young boy missing as of late, chosen by a spirit to fulfill his fate. The land
 ***
 
 ### Mew & Mewtwo (Human Nature)
-Frozen aperture, abandoned and feared, The price of curiosity, humans revered. A blinking alarm, winds blowing westwards, For the toll of Human Nature, is sacrilege to all
+Frozen aperture, abandoned and feared. The price of curiosity, humans revered. A blinking alarm, winds blowing westwards. For the toll of Human Nature is sacrilege to all.
 ***
 
 ### Moltres (Avenging Flames)
