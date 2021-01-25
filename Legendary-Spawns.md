@@ -53,8 +53,8 @@
 |[Tapu Koko](https://pixelmonmod.com/wiki/index.php?title=Tapu_Koko)|Jungle|Day|Land||
 |[Tapu Lele](https://pixelmonmod.com/wiki/index.php?title=Tapu_Lele)|Jungle|Night|Land||
 |[Terrakion](https://pixelmonmod.com/wiki/index.php?title=Terrakion)|Forest Hills|Night|Land||
-|[Thundurus](https://pixelmonmod.com/wiki/index.php?title=Thundurus)|Plains|Day|Land|Stormy|
-|[Tornadus](https://pixelmonmod.com/wiki/index.php?title=Tornadus)|Plains|Day|Land|Rain|
+|[Thundurus](https://pixelmonmod.com/wiki/index.php?title=Thundurus)|Plains|Morning|Land|Stormy|
+|[Tornadus](https://pixelmonmod.com/wiki/index.php?title=Tornadus)|Plains|Afternoon|Land|Rain|
 |[Type: Null](https://pixelmonmod.com/wiki/index.php?title=Type:_Null)|Jungle M|Day|Land||
 |[Uxie](https://pixelmonmod.com/wiki/index.php?title=Uxie)|Roofed Forest|Night|Water||
 |[Victini](https://pixelmonmod.com/wiki/index.php?title=Victini)|Doesn't Spawn||||||
