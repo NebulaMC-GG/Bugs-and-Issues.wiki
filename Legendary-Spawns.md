@@ -26,8 +26,8 @@
 |[Kyurem](https://pixelmonmod.com/wiki/index.php?title=Kyurem)|Ice Plains|Night|Land||
 |[Landorus](https://pixelmonmod.com/wiki/index.php?title=Landorus)|Mesa Plateau|Night|Land||
 |[Latias](https://pixelmonmod.com/wiki/index.php?title=Latias)|Ocean|Day|Air||
-|[Latios](https://pixelmonmod.com/wiki/index.php?title=Latios)|Ocean|Day|Air||
-|[Lugia](https://pixelmonmod.com/wiki/index.php?title=Lugia)|Deep Ocean|Night||
+|[Latios](https://pixelmonmod.com/wiki/index.php?title=Latios)|Ocean|Night|Air||
+|[Lugia](https://pixelmonmod.com/wiki/index.php?title=Lugia)|Deep Ocean|Night|Air|
 |[Magearna](https://pixelmonmod.com/wiki/index.php?title=Magearna)|Mushroom Island|Day|Land||
 |[Manaphy](https://pixelmonmod.com/wiki/index.php?title=Manaphy)|Ocean|Dawn/Dusk|Water|Clear Weather|
 |[Marshadow](https://pixelmonmod.com/wiki/index.php?title=Marshadow)|Swampland/M|Night|Land||
