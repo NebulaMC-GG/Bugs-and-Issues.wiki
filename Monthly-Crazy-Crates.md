@@ -5,4 +5,10 @@ All Crazy Critters are banned from Gyms/E4. Crazy Pokémon are classified as OU 
 Monthly Crazy Pokémon can be found below.
 
 * April 2020 - No Crazy Pokémon this month due to the Stratos/Terra merger.
+* [May 2020](https://pokepast.es/07656c282061ea7b)
+* [June 2020]()
+* [July 2020]()
+* [August 2020]()
+* [September 2020]()
+* [October 2020]()
 * [February 2021](https://pokepast.es/e9948d427cc997c1)
