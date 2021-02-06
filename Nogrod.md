@@ -10,7 +10,7 @@ A mountainous town dictated by a large series of underground caves. The cavernou
 ## Notable Features
  
 ### Ground Gym
-Nogrod is home to the ground type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokémon will all be level 30. Challenger's Pokémon may be up to level 35. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Dark Gym in Kuan-Ti.
+Nogrod is home to the ground type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokémon will all be level 30. Challenger's Pokémon may be up to level 35. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the dark gym in Kuan-Ti.
 
 Ground type Pokémon are weak to water, grass, and ice type attacks. Keep this in mind when building a team to take on the gym.
 
