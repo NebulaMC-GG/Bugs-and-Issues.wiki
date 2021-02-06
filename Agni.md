@@ -9,17 +9,10 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 
 ## Notable Features
 
-### Ground Gym
-Agni is home to the ground type Gym, located in the north of the town. The gym's pokémon will all be level 20. Challenger's pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will receive the Quake Badge, which is needed to challenge the Electric Gym in Nogrod.
+### Fire Gym
+Agni is home to the fire type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the ground gym in Nogrod.
 
-Ground pokémon are weak against Ice, Water, and Grass attacks. Keep that in mind when building a team to take on the gym.
-### Gym Leaders:
-
-|||
-|:--------:|:-------:|
-|ForbiddenLullaby|ZackieKun|
-|Ranger17|miningmonk|
-|ElementalMP|AdmiralCrunch|
+Fire Pokémon are weak against water, rock, and ground attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 25)
 * Quake Badge
