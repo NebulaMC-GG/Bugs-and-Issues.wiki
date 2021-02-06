@@ -10,15 +10,9 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 ## Notable Features
 
 ### Dark Gym
-Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must also have the Blank Badge from Nogrod's gym to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will receive the Rumble Badge, which is needed to challenge the Water Gym in Ione.
+Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the water/normal gym in Ione.
 
-Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
-
-### Gym Leaders
-|||
-|:--------:|:-------:|
-|Owski2002|McConnell2111|
-|Ikaro72|
+Dark type Pokémon are weak against bug, fairy and fighting attacks. Keep this in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 45)
 * Fog Badge
