@@ -16,8 +16,11 @@ Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type
 ### Gym Leaders
 |||
 |:--------:|:-------:|
-|ElementalMP|AdmiralCrunch|
-|KingAcidx|
+|Doughnutchicken|PrinceLokii|
+|Xr_y|ElementalMP|
+|_Dogi|Bluespider20|
+|Katadreme|ZipperMan500|
+|Drxyl|Sapphire_bb_|
 
 ### Normal Rewards (Level Limit 95)
 * Legend Badge
