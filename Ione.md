@@ -17,9 +17,11 @@ Water type Pokémon are weak against Grass and Electric attacks. Keep that in mi
 ### Gym Leaders
 |||
 |:--------:|:-------:|
-|Rasseaxa|OrangeSodaPop|
-|TheDovahkiin74|FibbiCrunch|
-|Rasgnarok|GundilfTheGreat|
+|KudoRikuto|Doughnutchicken|
+|RapidFlames|_Dogi|
+|SwaggyComboes|Bluespider20|
+|ZipperMan500|PrinceLokiii|
+|l3rnt|Katadreme|
 
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
@@ -52,10 +54,10 @@ ___
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool)|SPECIAL DEFENSE|1|232, 60, -545|
-|[Marill](https://pixelmonmod.com/wiki/index.php?title=Marill)|HEALTH POINT|2|141, 97, -556|
-|[Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag)|SPEED|1|153, 94, -638|
-|[Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad)|SPECIAL DEFENSE|1|183, 76, -550|
+|[Marill](https://pixelmonmod.com/wiki/index.php?title=Marill)|HEALTH POINT|2|823, 60, -84|
+|[Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool)|SPECIAL DEFENSE|1|734, 64, -138|
+|[Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad)|SPECIAL DEFENSE|1|794, 60, -144|
+|[Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag)|SPEED|1|778, 64, -111|
 ___
 ## Economy
 
