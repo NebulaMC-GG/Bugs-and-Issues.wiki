@@ -16,10 +16,9 @@ Water type Pokémon are weak against Grass and Electric attacks. Keep that in mi
 
 ### Gym Leaders
 |||
-|:--------:|:-------:|
 |KudoRikuto|Doughnutchicken|
 |RapidFlames|_Dogi|
-|SwaggyComboes|Bluespider20|
+|SwaggyCombos|Bluespider20|
 |ZipperMan500|PrinceLokiii|
 |l3rnt|Katadreme|
 
