@@ -10,27 +10,28 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ## Notable Features
 
 ### Fire Gym
-Agni is home to the fire type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the ground gym in Nogrod.
+Agni is home to the Fire type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the ground gym in Nogrod.
 
 Fire Pokémon are weak against water, rock, and ground attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 25)
-* Quake Badge
+* Heat Badge
 * ₽5,000
-* [TM87 Bulldoze](https://pixelmonmod.com/wiki/index.php?title=Bulldoze)
+* [TR02 Flamethrower](https://pixelmonmod.com/wiki/index.php?title=Flamethrower)
 * [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 * [Choice Band](https://pixelmonmod.com/wiki/index.php?title=Choice_Band)
 * [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* [Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
-* [Smooth Rock](https://pixelmonmod.com/wiki/index.php?title=Smooth_Rock)
-* Garchompite
+* Houndoomite
+* [Galarian TM15:Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
+* [Heat Rock](https://pixelmonmod.com/wiki/index.php?title=Heat_Rock)
+
 ___
 
 ### Pokémon Spawning
-These will not be the only wild pokémon you will see in Agni, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of. 
+These will not be the only wild Pokémon you will see in Agni, but the following are Pokémon that have a spawner in the town or that you will otherwise see the most of. 
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
