@@ -15,7 +15,7 @@ Ione is home to the water type gym, located at the top edge of town. The gym's P
 Water type Pokémon are weak against Grass and Electric attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
-|||
+|Gym Leaders|Wildcards|
 |---|---|
 |KudoRikuto|Bluespider20|
 |l3rnt|_Dogi|
