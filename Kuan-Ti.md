@@ -10,21 +10,33 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 ## Notable Features
 
 ### Dark Gym
-Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the water/normal gym in Ione.
+Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Water/Normal gym in Ione.
 
-Dark type Pokémon are weak against bug, fairy and fighting attacks. Keep this in mind when building a team to take on the gym.
+Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
+
+### Gym Leaders
+|Gym Leaders|Wildcards|
+|---|---|
+|Dendromorph|Bluespider20|
+|lexjo|_Dogi|
+|lolsikinz|Doughnutchicken|
+|RudolfShmitler|Katadreme|
+|SweetEZ|PrinceLokiii|
+|Xr_y|ZipperMan500|
 
 ### Normal Rewards (Level Limit 45)
 * Fog Badge
 * ₽9,000
-* [Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
+* [TR95: Throat Chop](https://pixelmonmod.com/wiki/index.php?title=Throat_Chop)
 * [Focus Sash](https://pixelmonmod.com/wiki/index.php?title=Focus_Sash)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Taunt](https://pixelmonmod.com/wiki/index.php?title=Taunt)
-* [Flame Orb](https://pixelmonmod.com/wiki/index.php?title=Flame_Orb)
 * Sablenite
+* [TM164: Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
+* [Flame Orb](https://pixelmonmod.com/wiki/index.php?title=Flame_Orb)
+
 ___
 
 ### Pokémon Spawning
