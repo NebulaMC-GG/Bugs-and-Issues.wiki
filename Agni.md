@@ -12,7 +12,23 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 ### Fire Gym
 Agni is home to the Fire type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the ground gym in Nogrod.
 
-Fire Pokémon are weak against water, rock, and ground attacks. Keep that in mind when building a team to take on the gym.
+Fire Pokémon are weak against Water, Rock, and Ground attacks. Keep that in mind when building a team to take on the gym.
+
+### Gym Leaders
+|Gym Leaders|Wildcards|
+|---|---|
+|Ceniza_|Bluespider20|
+|DiddyTheKid|_Dogi|
+|Enderlord360|Doughnutchicken|
+|godverdoeme|Katadreme|
+|lolsikinz|PrinceLokiii|
+|mc5303|ZipperMan500|
+|Menno516||
+|Ranger17||
+|RapidFlames||
+|ZeebLUL||
+
+
 
 ### Normal Rewards (Level Limit 25)
 * Heat Badge
