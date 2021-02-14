@@ -8,32 +8,36 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 
 ## Notable Features
 
-### Dragon/Steel Gym
-Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokémon will all be level 90. Challenger's Pokémon may be up to level 95. A player must also have the Psychic Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Zephyr Badge, which is needed to enter the Elite 4.
+### Dragon / Steel Gym
+Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokémon will all be level 90. Challenger's Pokémon may be up to level 95. A player must also have the Feather Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Legend Badge, which is needed to enter the Elite 4.
 
 Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokémon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
-|||
-|:--------:|:-------:|
-|Doughnutchicken|PrinceLokii|
-|Xr_y|ElementalMP|
-|_Dogi|Bluespider20|
-|Katadreme|ZipperMan500|
-|Drxyl|Sapphire_bb_|
+|Gym Leaders|Wildcards|
+|---|---|
+|ElementalMP|Bluespider20|
+|Sapphire_bb|_Dogi|
+|Xr_y|Doughnutchicken|
+||Katadreme|
+||PrinceLokiii|
+||ZipperMan500|
+
 
 ### Normal Rewards (Level Limit 95)
 * Legend Badge
 * ₽15,000
-* [TM91 Flash Cannon](https://pixelmonmod.com/wiki/index.php?title=Flash_Cannon)
-* [Shed Shell](https://pixelmonmod.com/wiki/index.php?title=Shed_Shell)
 * Shiny Voucher
+* [TR79: Heavy Slam](https://pixelmonmod.com/wiki/index.php?title=Heavy_Slam)
+* [Shed Shell](https://pixelmonmod.com/wiki/index.php?title=Shed_Shell)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Dragon Claw](https://pixelmonmod.com/wiki/index.php?title=Dragon_Claw)
-* [Red Card](https://pixelmonmod.com/wiki/index.php?title=Red_Card)
 * Charizardite X
+* [TR24: Outrage](https://pixelmonmod.com/wiki/index.php?title=Outrage)
+* [Red Card](https://pixelmonmod.com/wiki/index.php?title=Red_Card)
+
 ___
 
 ### NPCs 
