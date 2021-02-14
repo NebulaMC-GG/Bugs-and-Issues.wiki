@@ -9,27 +9,33 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ## Notable Features
 
 ### Ghost Gym
-Skadi is home to the combo Ghost and Normal type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Bug/Rock Gym in Arvandor.
+Skadi is home to the combo Ghost and Ice type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Bug/Fairy Gym in Arvandor.
 
 Ghost type Pokémon are weak against Dark and Ghost attacks. Normal type Pokémon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
-|||
-|:--------:|:-------:|
-|Katadreme|Shade_Drezin|
-|McConnell2111|
+|Gym Leaders|Wildcards|
+|---|---|
+|DiddyTheKid|Bluespider20|
+|Epix120|_Dogi|
+|lexjo|Doughnutchicken|
+|notsensitive|Katadreme|
+||PrinceLokiii|
+||ZipperMan500|
 
 ### Normal Rewards (Level Limit 65)
 * Relic Badge
 * ₽12,000
-* [TM30 Shadow Ball](https://pixelmonmod.com/wiki/index.php?title=Shadow_Ball)
+* [TM30: Shadow Ball](https://pixelmonmod.com/wiki/index.php?title=Shadow_Ball)
 * [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Will-o-Wisp](https://pixelmonmod.com/wiki/index.php?title=Will-O-Wisp)
-* [Weakness Policy](https://pixelmonmod.com/wiki/index.php?title=Weakness_Policy)
 * Banettite
+* [TR05: Ice Beam](https://pixelmonmod.com/wiki/index.php?title=Ice_Beam)
+* [Weakness Policy](https://pixelmonmod.com/wiki/index.php?title=Weakness_Policy)
+
 ___
 
 ### Ice Rock
