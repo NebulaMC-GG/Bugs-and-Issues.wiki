@@ -33,15 +33,16 @@ Fire Pokémon are weak against Water, Rock, and Ground attacks. Keep that in min
 ### Normal Rewards (Level Limit 25)
 * Heat Badge
 * ₽5,000
-* [TR02 Flamethrower](https://pixelmonmod.com/wiki/index.php?title=Flamethrower)
+* [TR02: Flamethrower](https://pixelmonmod.com/wiki/index.php?title=Flamethrower)
 * [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
 * [Choice Band](https://pixelmonmod.com/wiki/index.php?title=Choice_Band)
 * [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
 * Houndoomite
-* [Galarian TM15:Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
+* [Galarian TM15: Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
 * [Heat Rock](https://pixelmonmod.com/wiki/index.php?title=Heat_Rock)
 
 ___
