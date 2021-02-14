@@ -27,14 +27,16 @@ Water type Pokémon are weak against Grass and Electric attacks. Keep that in mi
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
 * ₽11,000
-* [TM55 Scald](https://pixelmonmod.com/wiki/index.php?title=Scald)
+* [TM27 Return](https://pixelmonmod.com/wiki/index.php?title=Return)
 * [Life Orb](https://pixelmonmod.com/wiki/index.php?title=Life_Orb)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
-* [HM07 Waterfall](https://pixelmonmod.com/wiki/index.php?title=Waterfall)
+* Champion Crate Key
+* Swampertite 
+* [TR98 Liquidation](https://pixelmonmod.com/wiki/index.php?title=Liquidation)
 * [Damp Rock](https://pixelmonmod.com/wiki/index.php?title=Damp_Rock)
-* Gyaradosite
+
 ___
 
 ### NPCs 
