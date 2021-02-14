@@ -8,28 +8,34 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 
 ## Notable Features
 
-### Posion/Flying Gym
-Tesla is home to the Poison/Flying type gym, located in the building with smoke coming out of it on the top floor. The gym's Pokémon will all be level 80. Challenger's Pokémon may be up to level 85. A player must also have the Fairy Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Psychic Badge, which is needed to challenge the Dragon/Steel Gym in Highrift.
+### Electric/Flying Gym
+Tesla is home to the Electric/Flying type gym, located in the building with smoke coming out of it on the top floor. The gym's Pokémon will all be level 80. Challenger's Pokémon may be up to level 85. A player must also have the Insect Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Feather Badge, which is needed to challenge the Dragon/Steel Gym in Highrift.
 
-Poison type Pokémon are weak against Ground and Psychic attacks. Flying type Pokémon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
+Electric type Pokémon are weak against Ground attacks. Flying type Pokémon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
-|||
-|:--------:|:-------:|
-|OrangeSodaPop|TheDovahkiin74|
-|MaliciousMe|Ranger17|
+|Gym Leaders|Wildcards|
+|---|---|
+|lexjo|Bluespider20|
+|MammaDatter|_Dogi|
+|Menno516|Doughnutchicken|
+|Ranger17|Katadreme|
+|Xr_y|PrinceLokiii|
+||ZipperMan500|
 
 ### Normal Rewards (Level Limit 85)
-* Toxic Badge
+* Feather Badge
 * ₽14,000
-* [TM34 Sludge Wave](https://pixelmonmod.com/wiki/index.php?title=Sludge_Wave)
+* [TR08: Thunderbolt](https://pixelmonmod.com/wiki/index.php?title=Thunderbolt)
 * [Air Balloon](https://pixelmonmod.com/wiki/index.php?title=Air_Balloon)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Acrobatics](https://pixelmonmod.com/wiki/index.php?title=Acrobatics)
-* [Power Herb](https://pixelmonmod.com/wiki/index.php?title=Power_Herb)
 * Charizardite Y
+* [TR89: Hurricane](https://pixelmonmod.com/wiki/index.php?title=Hurricane)
+* [Power Herb](https://pixelmonmod.com/wiki/index.php?title=Power_Herb)
+
 ___
 
 ## NPCs
