@@ -12,28 +12,35 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 
 ## Notable Features
 
-### Bug/Rock Gym
-Arvandor is home to the combo Bug and Rock type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Rain Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Fairy Badge, which is needed to challenge the Poison/Flying Gym in Tesla.
+### Bug/Fairy Gym
+Arvandor is home to the combo Bug and Rock type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Relic Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Insect Badge, which is needed to challenge the Electric/Flying Gym in Tesla.
 
 Bug type Pokémon are weak against Flying, Fire and Rock attacks. Rock type Pokémon are weak to Fighting, Ground, Steel, Grass and Water attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
-|||
-|:--------:|:-------:|
-|P1TT|Rasseaxa|
-|miningmonk|
+|Gym Leaders|Wildcards|
+|---|---|
+|Epix120|Bluespider20|
+|Colthefurret|_Dogi|
+|RudolfShmitler|Doughnutchicken|
+|SweetEZ|Katadreme|
+||PrinceLokiii|
+||ZipperMan500|
+
 
 ### Normal Rewards (Level Limit 75)
-* Bug Badge
+* Insect Badge
 * ₽13,000
-* [U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn)
+* [TM89: U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn)
 * [Leftovers](https://pixelmonmod.com/wiki/index.php?title=Leftovers)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge)
-* [Sitrus Berry](https://pixelmonmod.com/wiki/index.php?title=Sitrus_Berry)
 * Beedrillite
+* [TR90: Play Rough](https://pixelmonmod.com/wiki/index.php?title=Play_Rough)
+* [Sitrus Berry](https://pixelmonmod.com/wiki/index.php?title=Sitrus_Berry)
+
 ___
 
 ### NPCs 
