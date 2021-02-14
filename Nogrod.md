@@ -10,21 +10,33 @@ A mountainous town dictated by a large series of underground caves. The cavernou
 ## Notable Features
  
 ### Ground Gym
-Nogrod is home to the ground type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokémon will all be level 30. Challenger's Pokémon may be up to level 35. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the dark gym in Kuan-Ti.
+Nogrod is home to the Ground type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokémon will all be level 30. Challenger's Pokémon may be up to level 35. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the dark gym in Kuan-Ti.
 
-Ground type Pokémon are weak to water, grass, and ice type attacks. Keep this in mind when building a team to take on the gym.
+Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this in mind when building a team to take on the gym.
+
+### Gym Leaders
+|Gym Leaders|Wildcards|
+|---|---|
+|Ampharagon|Bluespider20|
+|Epix120|_Dogi|
+|KudoRikuto|Doughnutchicken|
+|Ranger17|Katadreme|
+|Senturian|PrinceLokiii|
+|Soul3are|ZipperMan500|
 
 ### Normal Rewards (Level Limit 35)
-* Voltage Badge
+* Quake Badge
 * ₽7,000
-* [TM24 Thunderbolt](https://pixelmonmod.com/wiki/index.php?title=Thunderbolt)
+* [TR67: Earth Power](https://pixelmonmod.com/wiki/index.php?title=Earth_Power)
 * [Assault Vest](https://pixelmonmod.com/wiki/index.php?title=Assault_Vest)
 
 ### Advanced Rewards (Level Limit 100)
+* Champion Crate Key
 * ₽20,000
-* [Volt Switch](https://pixelmonmod.com/wiki/index.php?title=Volt_Switch)
+* Garchompite
+* [TR10: Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
 * [Rocky Helmet](https://pixelmonmod.com/wiki/index.php?title=Rocky_Helmet)
-* Manectite
+
 ___
 
 ### NPCs 
