@@ -28,8 +28,6 @@ Fire Pokémon are weak against Water, Rock, and Ground attacks. Keep that in min
 |RapidFlames||
 |ZeebLUL||
 
-
-
 ### Normal Rewards (Level Limit 25)
 * Heat Badge
 * ₽5,000
