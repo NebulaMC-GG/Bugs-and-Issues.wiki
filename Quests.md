@@ -75,22 +75,6 @@ The following quests start in or around Kuan-Ti.
 
 ***
 
-### Ione
-The following quests start in or around Ione.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Chatot Chatter|Leora|168 97 -576|25|None|
-|Icy Reception|Reynard|156 77 -531|25|None|
-|Keen Eye|Chester|139 97 -625|25|None|
-|Remember to Exorcise|Regan|122 97 -563|25|None|
-|Small Fry|Ione Sewer Worker|228 63 -555|25|None|
-|The Mindless Traveler Ch3|Zoey|132 80 -647|25|Completed The Mindless Traveler Ch2|
-|Toxic Crooks|Agostino|172 88 -560|30|Completed The Pirate's Treasure|
-|Under the Murky Depths|Fred the Fisherman|222 73 -565|25|None|
-
-***
-
 ### Skadi
 The following quests start in or around Skadi.
 
@@ -104,6 +88,20 @@ The following quests start in or around Skadi.
 |The Forgotten Witch||406 73 -927|30|None|
 |Where the Grass is Greener Ch2|Wilda|469 72 -1018|30|Completed Where the Grass is Greener Ch1|
 |Winged Nightmare|Cora|608 124 -1026|30|None|
+
+***
+
+### Ione
+The following quests start in or around Ione.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Chatot Chatter|Leora|742 83 -170|25|None|
+|Picture Perfect|Chester|763 83 -51|25|None|
+|Remember to Exorcise|Regan|770 83 -62|25|None|
+|Small Fry|Ione Sewer Worker|670 63 -87|25|None|
+|Toxic Crooks|Agostino|817 66 -128|30|Completed The Pirate's Treasure|
+|Under the Murky Depths|Fred the Fisherman|819 69 -188|25|None|
 
 ***
 
