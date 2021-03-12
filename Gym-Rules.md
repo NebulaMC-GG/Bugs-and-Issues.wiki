@@ -72,7 +72,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 **COMPETITIVE TIPS**
 
 You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
-1. HP - Marill (Ione: 143, 97, -558)
+1. HP - Marill (Ione: 734, 64, -138)
 2. Attack - Herdier (Highrift: 142, 81, 991)
 3. Defence - Sandslash (Agni: -641, 38, -126)
 4. Special Attack - Sunflora (Arvandor: 875, 70, 657)
