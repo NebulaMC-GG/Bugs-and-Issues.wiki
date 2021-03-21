@@ -27,46 +27,48 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 7. No Dynamaxing
 
 **BANNED POKEMON** 
-1. Gengar-Mega
+1. Alakazam-Mega
 2. Blaziken (includes mega)
-3. Kangaskhan-Mega
-4. Lucario-Mega
-5. Metagross-Mega
-6. Salamence-Mega
-7. Arceus
-8. Deoxys
-9. Dialga
-10. Genesect
-11. Giratina
-12. Groudon
-13. Ho-Oh
-14. Hoopa-Unbound
-15. Kyogre
-16. Kyurem-White
-17. Lugia
-18. Lunala
-19. Marshadow
-20. Mewtwo
-21. Naganadel
-22. Necrozma Dawn Wings/Dusk Mane
-23. Palkia
-24. Pheromosa
-25. Reshiram
-26. Shaymin-Sky
-27. Solgaleo
-28. Xerneas
-29. Yveltal
-30. Zekrom
-31. All Zygarde Forms
-32. Rayquaza (yes this includes mega)
-33. Melmetal
-34. Galarian Darmanitan
-35. Kartana
-36. Battle Bond Greninja
-37. Rillaboom
-38. Kyurem-Black
-39. Darkrai
-40. Alakazam-Mega
+3. Gengar-Mega
+4. Kangaskhan-Mega
+5. Lucario-Mega
+6. Metagross-Mega
+7. Salamence-Mega
+8. Arceus
+9. Darkrai
+10. Deoxys
+11. Dialga
+12. Genesect
+13. Giratina
+14. Groudon
+15. Ho-Oh
+16. Hoopa-Unbound
+17. Kartana
+18. Kyogre
+19. Kyurem-Black
+20. Kyurem-White
+21. Lugia
+22. Lunala
+23. Marshadow
+24. Melmetal
+25. Mewtwo
+26. Naganadel
+27. Necrozma Dawn Wings/Dusk Mane
+28. Palkia
+29. Pheromosa
+30. Rayquaza (includes Mega)
+31. Reshiram
+32. Shaymin-Sky
+33. Solgaleo
+34. Xerneas
+35. Yveltal
+36. Zekrom
+37. Zygarde (All forms)
+38. Battle Bond Greninja
+39. Cinderace
+40. Rillaboom
+41. Galarian Darmanitan
+
 
 
 **COMPETITIVE TIPS**
