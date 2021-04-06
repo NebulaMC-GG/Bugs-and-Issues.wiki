@@ -10,6 +10,7 @@ The following quests start in or around Nyr.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
+|Choosing Wisely|Any Guild Representative|-61 73 -203|0|Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps|
 |Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|Be in the Vulpe Guild|
 |Help at the Pokecenter|Jess|-28 76 -271|0|None|
 |Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
