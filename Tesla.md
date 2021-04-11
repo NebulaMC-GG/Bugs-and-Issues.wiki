@@ -16,10 +16,10 @@ Electric type Pokémon are weak against Ground attacks. Flying type Pokémon are
 ### Gym Leaders
 |Gym Leaders|Wildcards|
 |---|---|
-|lexjo|Bluespider20|
-|MammaDatter|Doughnutchicken|
-|Menno516|Katadreme|
-|Ranger17|lexjo|
+|MammaDatter|Bluespider20|
+|Menno516|Doughnutchicken|
+|Ranger17|Katadreme|
+||lexjo|
 ||__Project|
 ||ZipperMan500|
 
