@@ -18,11 +18,11 @@ Water type Pokémon are weak against Grass and Electric attacks. Keep that in mi
 |Gym Leaders|Wildcards|
 |---|---|
 |KudoRikuto|Bluespider20|
-|l3rnt|_Dogi|
-|RapidFlames|Doughnutchicken|
-|SwaggyCombos|Katadreme|
-||PrinceLokiii|
-||ZipperMan500|
+|BurritoHusky|Doughnutchicken|
+|DrPhil405|Katadreme|
+|l3rnt|lexjo|
+|RapidFlames|__Project|
+|SwaggyCombos|ZipperMan500|
 
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
