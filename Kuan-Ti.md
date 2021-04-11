@@ -18,11 +18,11 @@ Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this i
 |Gym Leaders|Wildcards|
 |---|---|
 |Dendromorph|Bluespider20|
-|lexjo|_Dogi|
 |lolsikinz|Doughnutchicken|
 |RudolfShmitler|Katadreme|
-|SweetEZ|PrinceLokiii|
-|Xr_y|ZipperMan500|
+|SweetEZ|lexjo|
+||__Project|
+||ZipperMan500|
 
 ### Normal Rewards (Level Limit 45)
 * Fog Badge
