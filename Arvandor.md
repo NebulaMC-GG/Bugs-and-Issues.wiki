@@ -15,16 +15,16 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 ### Bug / Fairy Gym
 Arvandor is home to the combo Bug and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Relic Badge from Skadi's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Insect Badge, which is needed to challenge the Electric/Flying Gym in Tesla.
 
-Bug type Pokémon are weak against Flying, Fire and Rock attacks. Rock type Pokémon are weak to Fighting, Ground, Steel, Grass and Water attacks. Keep that in mind when building a team to take on the gym.
+Bug type Pokémon are weak against Flying, Fire and Rock attacks. Fairy type Pokémon are weak to Poison and Steel attacks. Keep that in mind when building a team to take on the gym.
 
 ### Gym Leaders
 |Gym Leaders|Wildcards|
 |---|---|
-|Epix120|Bluespider20|
-|Colthefurret|_Dogi|
-|RudolfShmitler|Doughnutchicken|
-|SweetEZ|Katadreme|
-||PrinceLokiii|
+|ColTheFurret|Bluespider20|
+|Epix120|Doughnutchicken|
+|RudolfShmitler|Katadreme|
+|SweetEZ|lexjo|
+||__Project|
 ||ZipperMan500|
 
 
