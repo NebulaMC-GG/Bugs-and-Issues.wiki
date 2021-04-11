@@ -17,10 +17,10 @@ Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type
 |Gym Leaders|Wildcards|
 |---|---|
 |ElementalMP|Bluespider20|
-|Sapphire_bb|_Dogi|
-|Xr_y|Doughnutchicken|
-||Katadreme|
-||PrinceLokiii|
+|l3rnt|Doughnutchicken|
+|Sapphire_bb|Katadreme|
+|SweetEZ|lexjo|
+||__Project|
 ||ZipperMan500|
 
 
