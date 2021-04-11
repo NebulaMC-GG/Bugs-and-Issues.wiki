@@ -17,10 +17,10 @@ Electric type Pokémon are weak against Ground attacks. Flying type Pokémon are
 |Gym Leaders|Wildcards|
 |---|---|
 |lexjo|Bluespider20|
-|MammaDatter|_Dogi|
-|Menno516|Doughnutchicken|
-|Ranger17|Katadreme|
-|Xr_y|PrinceLokiii|
+|MammaDatter|Doughnutchicken|
+|Menno516|Katadreme|
+|Ranger17|lexjo|
+||__Project|
 ||ZipperMan500|
 
 ### Normal Rewards (Level Limit 85)
