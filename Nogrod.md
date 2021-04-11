@@ -18,11 +18,13 @@ Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this i
 |Gym Leaders|Wildcards|
 |---|---|
 |Ampharagon|Bluespider20|
-|Epix120|_Dogi|
-|KudoRikuto|Doughnutchicken|
-|Ranger17|Katadreme|
-|Senturian|PrinceLokiii|
-|Soul3are|ZipperMan500|
+|Epix120|Doughnutchicken|
+|KamiLuca|Katadreme|
+|KudoRikuto|lexjo|
+|l3rnt|__Project|
+|Ranger17|ZipperMan500|
+|Senturian||
+|Soul3are||
 
 ### Normal Rewards (Level Limit 35)
 * Quake Badge
