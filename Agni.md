@@ -18,9 +18,10 @@ Fire Pokémon are weak against Water, Rock, and Ground attacks. Keep that in min
 |Gym Leaders|Wildcards|
 |---|---|
 |Ceniza_|Bluespider20|
-|DiddyTheKid|_Dogi|
+|DiddyTheKid|__Project|
 |Enderlord360|Doughnutchicken|
 |godverdoeme|Katadreme|
+|lexjo||
 |lolsikinz|ZipperMan500|
 |mc5303||
 |Menno516||
