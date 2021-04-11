@@ -10,7 +10,7 @@ With a central water pump in the middle of the town, flowing all the way down fr
 Formerly sitting atop the gleaming ocean, the council of Ione have decided on a more defensive formation for their new location. Built based on the stairs, connecting stairways were built between each level to ensure that the stairways may be removed to segregate the threat based on height.
 
 ### Water / Normal Gym
-Ione is home to the water type gym, located at the top edge of town. The gym's Pokémon will all be level 50. Challenger's Pokémon may be up to level 55. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Ice Gym in Skadi.
+Ione is home to the water type gym, located at the top edge of town. The gym's Pokémon will all be level 50. Challenger's Pokémon may be up to level 55. A player must also have the Relic Badge from Kuan-ti's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Ghost/Rock Gym in Skadi.
 
 Water type Pokémon are weak against Grass and Electric attacks. Keep that in mind when building a team to take on the gym.
 
