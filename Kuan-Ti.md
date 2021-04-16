@@ -10,7 +10,7 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 ## Notable Features
 
 ### Dark Gym
-Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Water/Normal gym in Ione.
+Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Rock gym in Skadi.
 
 Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
