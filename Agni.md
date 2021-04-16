@@ -18,12 +18,11 @@ Fire type Pokémon are weak against Water, Rock, and Ground attacks. Keep that i
 |Gym Leaders|Wildcards|
 |---|---|
 |Ceniza_|Bluespider20|
-|DiddyTheKid|__Project|
-|Enderlord360|Doughnutchicken|
-|godverdoeme|Katadreme|
-|lexjo|ZipperMan500|
-|lolsikinz||
-|mc5303||
+|DiddyTheKid|Doughnutchicken|
+|Enderlord360|Katadreme|
+|godverdoeme|lexjo|
+|lolsikinz|__Project|
+|mc5303|ZipperMan500|
 |Menno516||
 |Ranger17||
 |RapidFlames||
