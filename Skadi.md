@@ -9,7 +9,7 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ## Notable Features
 
 ### Ghost / Rock Gym
-Skadi is home to the combo Ghost and Rock type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 60. Challenger's Pokemon may be up to level 65. A player must also have the Rumble Badge from Ione's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, which is needed to challenge the Bug/Fairy Gym in Arvandor.
+Skadi is home to the combo Ghost and Rock type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Fog Badge from Kuanti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, will be able to challenge the Water/Normal Gym in Ione.
 
 Ghost type Pokémon are weak against Dark and Ghost attacks. Rock type Pokémon are weak against Fighting, Water, Grass, Ground and Steel attacks. Keep that in mind when building a team to take on the gym.
 
