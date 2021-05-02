@@ -77,8 +77,8 @@ You should EV train all your Pokemon. EV training can be summed up as defeating 
 1. HP - Marill (Ione: 734, 64, -138)
 2. Attack - Herdier (Highrift: 142, 81, 991)
 3. Defence - Torkoal (Agni: -551, 38, -66)
-4. Special Attack - Maractus (Agni: 875, 70, 657)
-5. Special Defence - Ledian (Arvandor: -605, 37, -154)
+4. Special Attack - Maractus (Agni: -605, 37, -154)
+5. Special Defence - Ledian (Arvandor: 932, 59, 519)
 6. Speed - Basculin - (Agni: -609, 29, -97)
 
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
