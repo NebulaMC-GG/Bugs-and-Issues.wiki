@@ -2,67 +2,80 @@
 
 | **Legend** | **Biome** | **Time** | **Spawn Type** | **Conditions** |
 | ------------- | ------------- |--|--|--|
-|[Arceus](https://pixelmonmod.com/wiki/index.php?title=Arceus)|Plains|Night|Land||
-|[Articuno](https://pixelmonmod.com/wiki/index.php?title=Articuno)|Ice Mountains|Night|Air||
-|[Azelf](https://pixelmonmod.com/wiki/index.php?title=Azelf)|Forest|Day|Water||
+|[Arceus](https://pixelmonmod.com/wiki/index.php?title=Arceus)|Sunflower Plains|Day|Land||
+|[Articuno](https://pixelmonmod.com/wiki/index.php?title=Articuno)|Frozen Ocean|Night|Air||
+|[Articuno-Galar](https://pixelmonmod.com/wiki/index.php?title=Articuno)|Ice Plains|Night|Air||
+|[Azelf](https://pixelmonmod.com/wiki/index.php?title=Azelf)|Birch Forest|Day|Water||
+|[Calyrex](https://pixelmonmod.com/wiki/index.php?title=Calyrex)|Cold Taiga|Day|Land||
 |[Celebi](https://pixelmonmod.com/wiki/index.php?title=Celebi)|Forest|Night|Land||
-|[Cobalion](https://pixelmonmod.com/wiki/index.php?title=Cobalion)|Forest Hills|Dawn/Dusk|Land||
+|[Cobalion](https://pixelmonmod.com/wiki/index.php?title=Cobalion)|Taiga Hills|Day|Land||
 |[Cosmog](https://pixelmonmod.com/wiki/index.php?title=Cosmog)|Sunflower Plains|Night|Land||
-|[Cresselia](https://pixelmonmod.com/wiki/index.php?title=Cresselia)|Birch Forest/M|Night|Land||
+|[Cresselia](https://pixelmonmod.com/wiki/index.php?title=Cresselia)|Birch Forest M|Night|Land||
 |[Darkrai](https://pixelmonmod.com/wiki/index.php?title=Darkrai)|Roofed Forest M|Night|Land||
-|[Deoxys](https://pixelmonmod.com/wiki/index.php?title=Deoxys)|Mushroom Island|Night|Land||
+|[Deoxys](https://pixelmonmod.com/wiki/index.php?title=Deoxys)|Stone Beach|Night|Land||
 |[Dialga](https://pixelmonmod.com/wiki/index.php?title=Dialga)|Taiga|Day|Land||
 |[Diancie](https://pixelmonmod.com/wiki/index.php?title=Diancie)|All|Day|Underground|Max Y=24|
-|[Entei](https://pixelmonmod.com/wiki/index.php?title=Entei)|Taiga Hills|Day|Land||
-|[Genesect](https://pixelmonmod.com/wiki/index.php?title=Genesect)|Roofed Forest M|Day|Land||
-|[Giratina](https://pixelmonmod.com/wiki/index.php?title=Giratina)|Hell (Nether)|Night|Land||
+|[Entei](https://pixelmonmod.com/wiki/index.php?title=Entei)|Taiga Hills|Night|Land||
+|[Eternatus](https://pixelmonmod.com/wiki/index.php?title=Eternatus)|Swampland M|Day|Land||
+|[Genesect](https://pixelmonmod.com/wiki/index.php?title=Genesect)|Jungle M|Night|Land||
+|[Giratina](https://pixelmonmod.com/wiki/index.php?title=Giratina)|Roofed Forest|Night|Land||
+|[Glastrier](https://pixelmonmod.com/wiki/index.php?title=Glastrier)|Ice Plains|Day|Land||
 |[Groudon](https://pixelmonmod.com/wiki/index.php?title=Groudon)|Desert|Day|Land|Clear Weather|
 |[Heatran](https://pixelmonmod.com/wiki/index.php?title=Heatran)|Mesa|Day|Underground|Near Lava, Max Y=50|
-|[Ho-Oh](https://pixelmonmod.com/wiki/index.php?title=Ho-Oh)|Mesa Plateau|Day|Air||
+|[Ho-Oh](https://pixelmonmod.com/wiki/index.php?title=Ho-Oh)|Mega Taiga Hills/Spruce/Redwood|Day|Air||
 |[Hoopa](https://pixelmonmod.com/wiki/index.php?title=Hoopa)|Desert|Night|Land||
-|[Jirachi](https://pixelmonmod.com/wiki/index.php?title=Jirachi)|Extreme Hills - All|Night|Land||
+|[Jirachi](https://pixelmonmod.com/wiki/index.php?title=Jirachi)|Extreme Hills+|Night|Land||
 |[Keldeo](https://pixelmonmod.com/wiki/index.php?title=Keldeo)|River|Day|Land||
-|[Kyogre](https://pixelmonmod.com/wiki/index.php?title=Kyogre)|Deep Ocean|Day|Water|Rain, Max Y=40|
-|[Kyurem](https://pixelmonmod.com/wiki/index.php?title=Kyurem)|Ice Plains|Night|Land||
+|[Kubfu](https://pixelmonmod.com/wiki/index.php?title=Kubfu)|Extreme Hills M|Day|Land||
+|[Kyogre](https://pixelmonmod.com/wiki/index.php?title=Kyogre)|Ocean|Night|Water|Rain/Storm|
+|[Kyurem](https://pixelmonmod.com/wiki/index.php?title=Kyurem)|Ice Plains Spikes|Night|Land||
 |[Landorus](https://pixelmonmod.com/wiki/index.php?title=Landorus)|Mesa Plateau|Night|Land||
 |[Latias](https://pixelmonmod.com/wiki/index.php?title=Latias)|Ocean|Day|Air||
-|[Latios](https://pixelmonmod.com/wiki/index.php?title=Latios)|Ocean|Night|Air||
+|[Latios](https://pixelmonmod.com/wiki/index.php?title=Latios)|Frozen Ocean|Day|Air||
 |[Lugia](https://pixelmonmod.com/wiki/index.php?title=Lugia)|Deep Ocean|Night|Air|
 |[Magearna](https://pixelmonmod.com/wiki/index.php?title=Magearna)|Mushroom Island|Day|Land||
-|[Manaphy](https://pixelmonmod.com/wiki/index.php?title=Manaphy)|Ocean|Dawn/Dusk|Water|Clear Weather|
-|[Marshadow](https://pixelmonmod.com/wiki/index.php?title=Marshadow)|Swampland/M|Night|Land||
+|[Manaphy](https://pixelmonmod.com/wiki/index.php?title=Manaphy)|Deep Ocean|Day|Water|Clear Weather|
+|[Marshadow](https://pixelmonmod.com/wiki/index.php?title=Marshadow)|Swampland M|Night|Land||
 |[Meloetta](https://pixelmonmod.com/wiki/index.php?title=Meloetta)|Flower Forest|Night|Land||
 |[Meltan](https://pixelmonmod.com/wiki/index.php?title=Meltan)|All|Night|Underground|Max Y=24|
-|[Mesprit](https://pixelmonmod.com/wiki/index.php?title=Mesprit)|Birch Forest/M|Day|Surface Water||
-|[Mew](https://pixelmonmod.com/wiki/index.php?title=Mew)|Jungle Hills|Night|Land||
-|[Mewtwo](https://pixelmonmod.com/wiki/index.php?title=Mewtwo)|Jungle M|Night|Land||
-|[Moltres](https://pixelmonmod.com/wiki/index.php?title=Moltres)|Desert Hills|Night|Air||
-|[Necrozma](https://pixelmonmod.com/wiki/index.php?title=Necrozma)|Swampland/M|Day|Land||
+|[Mesprit](https://pixelmonmod.com/wiki/index.php?title=Mesprit)|Birch Forest M|Day|Surface Water||
+|[Mew](https://pixelmonmod.com/wiki/index.php?title=Mew)|Jungle Hills|Day|Land||
+|[Mewtwo](https://pixelmonmod.com/wiki/index.php?title=Mewtwo)|Cold Taiga Hills/M|Night|Land||
+|[Moltres](https://pixelmonmod.com/wiki/index.php?title=Moltres)|Desert Hills/M|Night|Air||
+|[Moltres-Galar](https://pixelmonmod.com/wiki/index.php?title=Moltres)|Ice Mountains|Night|Air||
+|[Necrozma](https://pixelmonmod.com/wiki/index.php?title=Necrozma)|Swampland|Day|Land||
 |[Palkia](https://pixelmonmod.com/wiki/index.php?title=Palkia)|Taiga|Night|Land||
 |[Raikou](https://pixelmonmod.com/wiki/index.php?title=Raikou)|Savanna|Day|Land||
-|[Rayquaza](https://pixelmonmod.com/wiki/index.php?title=Rayquaza)|Sunflower Plains|Day|Air||
-|[Regice](https://pixelmonmod.com/wiki/index.php?title=Regice)|Ice Plains Spikes|Day|Underground|Max Y=50|
-|[Regigigas](https://pixelmonmod.com/wiki/index.php?title=Regigigas)|Savanna M|Day|Underground|Max Y=50|
-|[Regirock](https://pixelmonmod.com/wiki/index.php?title=Regirock)|Mesa|Night|Underground|Max Y=50|
-|[Registeel](https://pixelmonmod.com/wiki/index.php?title=Registeel)|Extreme Hills - All|Night|Underground|Max Y=50|
+|[Rayquaza](https://pixelmonmod.com/wiki/index.php?title=Rayquaza)|Extreme Hills +|Day|Air||
+|[Regice](https://pixelmonmod.com/wiki/index.php?title=Regice)|Ice Plains Spikes|Day|Land||
+|[Regidrago](https://pixelmonmod.com/wiki/index.php?title=Regidrago)|Extreme Hills M|Night|Land||
+|[Regieleki](https://pixelmonmod.com/wiki/index.php?title=Regice)|Mesa Plateau|Day|Land||
+|[Regigigas](https://pixelmonmod.com/wiki/index.php?title=Regigigas)|Ice Mountains|Day|Land||
+|[Regirock](https://pixelmonmod.com/wiki/index.php?title=Regirock)|Mesa|Night|Land||
+|[Registeel](https://pixelmonmod.com/wiki/index.php?title=Registeel)|Extreme Hills|Night|Land||
 |[Reshiram](https://pixelmonmod.com/wiki/index.php?title=Reshiram)|Mega Taiga|Day|Land||
 |[Shaymin](https://pixelmonmod.com/wiki/index.php?title=Shaymin)|Flower Forest|Day|Land||
-|[Suicune](https://pixelmonmod.com/wiki/index.php?title=Suicune)|Beach/Stone/Cold Beach|Night|Land||
-|[Tapu Bulu](https://pixelmonmod.com/wiki/index.php?title=Tapu_Bulu)|Jungle Hills|Day|Land||
-|[Tapu Fini](https://pixelmonmod.com/wiki/index.php?title=Tapu_Fini)|Jungle|Dawn/Dusk|Land|Near Water|
-|[Tapu Koko](https://pixelmonmod.com/wiki/index.php?title=Tapu_Koko)|Jungle|Day|Land||
+|[Spectrier](https://pixelmonmod.com/wiki/index.php?title=Spectrier)|Swampland|Night|Land||
+|[Suicune](https://pixelmonmod.com/wiki/index.php?title=Suicune)|River|Night|Land||
+|[Tapu Bulu](https://pixelmonmod.com/wiki/index.php?title=Tapu_Bulu)|Jungle|Day|Land||
+|[Tapu Fini](https://pixelmonmod.com/wiki/index.php?title=Tapu_Fini)|Jungle Hills|Night|Surface Water||
+|[Tapu Koko](https://pixelmonmod.com/wiki/index.php?title=Tapu_Koko)|Jungle Edge/Edge M|Day|Land||
 |[Tapu Lele](https://pixelmonmod.com/wiki/index.php?title=Tapu_Lele)|Jungle|Night|Land||
-|[Terrakion](https://pixelmonmod.com/wiki/index.php?title=Terrakion)|Forest Hills|Night|Land||
-|[Thundurus](https://pixelmonmod.com/wiki/index.php?title=Thundurus)|Plains|Morning|Land|Stormy|
-|[Tornadus](https://pixelmonmod.com/wiki/index.php?title=Tornadus)|Plains|Afternoon|Land|Rain|
+|[Terrakion](https://pixelmonmod.com/wiki/index.php?title=Terrakion)|Cold Taiga Hills/M|Day|Land||
+|[Thundurus](https://pixelmonmod.com/wiki/index.php?title=Thundurus)|Plains|Night|Land|Rain/Storm|
+|[Tornadus](https://pixelmonmod.com/wiki/index.php?title=Tornadus)|Plains|Day|Land|Rain/Storm|
 |[Type: Null](https://pixelmonmod.com/wiki/index.php?title=Type:_Null)|Jungle M|Day|Land||
-|[Uxie](https://pixelmonmod.com/wiki/index.php?title=Uxie)|Roofed Forest|Night|Water||
-|[Victini](https://pixelmonmod.com/wiki/index.php?title=Victini)|Doesn't Spawn||||||
-|[Virizion](https://pixelmonmod.com/wiki/index.php?title=Virizion)|Forest Hills|Day|Land||
-|[Volcanion](https://pixelmonmod.com/wiki/index.php?title=Volcanion)|Desert Hills|Day|Land||
+|[Uxie](https://pixelmonmod.com/wiki/index.php?title=Uxie)|Birch Forest|Night|Surface Water||
+|[Victini](https://pixelmonmod.com/wiki/index.php?title=Victini)|Knut Boat Only||||||
+|[Virizion](https://pixelmonmod.com/wiki/index.php?title=Virizion)|Roofed Forest M|Day|Land||
+|[Volcanion](https://pixelmonmod.com/wiki/index.php?title=Volcanion)|Desert Hills/M|Day|Land||
 |[Xerneas](https://pixelmonmod.com/wiki/index.php?title=Xerneas)|Roofed Forest|Day|Land||
-|[Yveltal](https://pixelmonmod.com/wiki/index.php?title=Yveltal)|Cold Taiga/M|Night|Air||
-|[Zapdos](https://pixelmonmod.com/wiki/index.php?title=Zapdos)|Savanna M|Night|Air||
+|[Yveltal](https://pixelmonmod.com/wiki/index.php?title=Yveltal)|Cold Taiga|Night|Air||
+|[Zacian](https://pixelmonmod.com/wiki/index.php?title=Zacian)|Forest|Day|Land||
+|[Zamazenta](https://pixelmonmod.com/wiki/index.php?title=Zamazenta)|Forest Hills|Night|Land||
+|[Zapdos](https://pixelmonmod.com/wiki/index.php?title=Zapdos)|Savanna M/Plateau|Night|Air||
+|[Zapdos-Galar](https://pixelmonmod.com/wiki/index.php?title=Zapdos)|Savanna M/Plateau|Day|Land||
+|[Zarude](https://pixelmonmod.com/wiki/index.php?title=Zarude)|Jungle Edge/Edge M|Night|Tree Top||
 |[Zekrom](https://pixelmonmod.com/wiki/index.php?title=Zekrom)|Mega Taiga|Night|Land||
-|[Zeraora](https://pixelmonmod.com/wiki/index.php?title=Zeraora)|Savanna|Day|Land||
-|[Zygarde](https://pixelmonmod.com/wiki/index.php?title=Zygarde)|Extreme Hills - All|Day|Land||
+|[Zeraora](https://pixelmonmod.com/wiki/index.php?title=Zeraora)|Savanna|Night|Land||
+|[Zygarde](https://pixelmonmod.com/wiki/index.php?title=Zygarde)|Extreme Hills|Day|Land||
