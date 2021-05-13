@@ -69,6 +69,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 39. Cinderace
 40. Rillaboom
 41. Galarian Darmanitan
+42. Dracovish
 
 
 
