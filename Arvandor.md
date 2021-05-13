@@ -31,7 +31,7 @@ Bug type Pokémon are weak against Flying, Fire and Rock attacks. Fairy type Pok
 ### Normal Rewards (Level Limit 75)
 * Insect Badge
 * ₽13,000
-* [TM89: U-Turn](https://pixelmonmod.com/wiki/index.php?title=U-turn)
+* [TR61: Bug Buzz](https://pixelmonmod.com/wiki/index.php?title=Bug_Buzz)
 * [Leftovers](https://pixelmonmod.com/wiki/index.php?title=Leftovers)
 
 ### Advanced Rewards (Level Limit 100)
