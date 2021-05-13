@@ -27,14 +27,14 @@ Water type Pokémon are weak against Grass and Electric attacks. Normal type Pok
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
 * ₽11,000
-* [TM27 Return](https://pixelmonmod.com/wiki/index.php?title=Return)
+* [TR00: Swords Dance](https://pixelmonmod.com/wiki/index.php?title=Swords_Dance)
 * [Life Orb](https://pixelmonmod.com/wiki/index.php?title=Life_Orb)
 
 ### Advanced Rewards (Level Limit 100)
 * ₽20,000
 * Champion Crate Key
 * Swampertite 
-* [TR98 Liquidation](https://pixelmonmod.com/wiki/index.php?title=Liquidation)
+* [TR98: Liquidation](https://pixelmonmod.com/wiki/index.php?title=Liquidation)
 * [Damp Rock](https://pixelmonmod.com/wiki/index.php?title=Damp_Rock)
 
 ___
