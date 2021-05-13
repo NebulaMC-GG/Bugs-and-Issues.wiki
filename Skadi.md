@@ -33,7 +33,7 @@ Ghost type Pokémon are weak against Dark and Ghost attacks. Rock type Pokémon 
 * Champion Crate Key
 * ₽20,000
 * Banettite
-* [TR05: Ice Beam](https://pixelmonmod.com/wiki/index.php?title=Ice_Beam)
+* [TR75: Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge)
 * [Weakness Policy](https://pixelmonmod.com/wiki/index.php?title=Weakness_Policy)
 
 ___
