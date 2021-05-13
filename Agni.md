@@ -40,7 +40,7 @@ Fire type Pokémon are weak against Water, Rock, and Ground attacks. Keep that i
 * Champion Crate Key
 * ₽20,000
 * Houndoomite
-* [Galarian TM15: Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
+* [TR:15 Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
 * [Heat Rock](https://pixelmonmod.com/wiki/index.php?title=Heat_Rock)
 
 ___
