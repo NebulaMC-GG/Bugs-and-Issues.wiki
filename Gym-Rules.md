@@ -71,6 +71,8 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 41. Galarian Darmanitan
 42. Dracovish
 43. Magearna
+44. Zacian
+45. Zamazenta
 
 
 
