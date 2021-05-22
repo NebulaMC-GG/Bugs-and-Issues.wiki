@@ -52,7 +52,7 @@ These will not be the only wild Pokémon you will see in Agni, but the following
 |:--------:|:-------:|:----:|:----:|
 |[Maractus](https://pixelmonmod.com/wiki/index.php?title=Marctus)|SPECIAL ATTACK|2|-605, 37, -154|
 |[Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin)|SPEED|2|-609, 29, -97|
-|[Sandslash](https://pixelmonmod.com/wiki/index.php?title=Sandslash)|DEFENSE|2|-650, 38, -121|
+|[Hippopotas](https://pixelmonmod.com/wiki/index.php?title=Hippopotas)|DEFENSE|1|-650, 38, -121|
 |[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1|-631, 36, -39|
 |[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1|-585, 36, -105|
 |[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1|-564, 47, -40|
@@ -64,17 +64,17 @@ ___
 Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player mind badges as currency for his services.
 
 #### Moves
-| **Move** | **Attack Type** | **Typing** | **Power** | **Accuracy** | **Effect** | **Cost** |
+| **Move** | **Typing** | **P/S** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
-|Blast Burn|Special|Fire|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 MB |
-|Drill Run|Physical|Ground|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 MB |
-|Earth Power|Special|Ground|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 MB |
-|Fire Pledge|Special|Fire|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 MB|
-|Fire Punch|Physical|Fire|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
-|Heat Wave|Special|Fire|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
-|Stomping Tantrum|Physical|Ground|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
-|Burning Jealousy|Special|Fire|70|100%|The user attacks with energy from jealousy. This leaves all opposing Pokémon that have had their stats boosted during the turn with a burn.| 3 MB|
-|Scorching Sands|Special|Ground|70|100%|The user throws scorching sand at the target to attack. This may also leave the target with a burn.| 3MB
+|Blast Burn|Fire|Special|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 MB |
+|Drill Run|Ground|Physical|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 MB |
+|Earth Power|Ground|Special|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 MB |
+|Fire Pledge|Fire|Special|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 MB|
+|Fire Punch|Fire|Physical|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
+|Heat Wave|Fire|Special|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
+|Stomping Tantrum|Ground|Physical|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
+|Burning Jealousy|Fire|Special|70|100%|The user attacks with energy from jealousy. This leaves all opposing Pokémon that have had their stats boosted during the turn with a burn.| 3 MB|
+|Scorching Sands|Ground|Special|70|100%|The user throws scorching sand at the target to attack. This may also leave the target with a burn.| 3MB
 ___
 
 ## Economy
