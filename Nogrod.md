@@ -48,13 +48,15 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 
 #### Moves Taught
 <!--images here later maybe description of each move? Fix Agni's to do so too?-->
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Iron Defense|Status|Steel|--|--|The user hardens its body's surface like iron, sharply raising its Defense stat.|1 MB|
-|Iron Head|Physical| Steel| 80 |100% |30% chance to cause the target to flinch|3 MB|
-|Iron Tail|Physical| Steel| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 MB|
-|Stealth Rock|Status|Rock|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 MB|
-|Meteor Beam|Special|Rock|120|90%|In this two-turn attack, the user gathers space power and boosts its Sp. Atk stat, then attacks the target on the next turn.|4 MB|
+|Iron Defense|Steel|Status|--|--|The user hardens its body's surface like iron, sharply raising its Defense stat.|1 MB|
+|Iron Head|Steel|Physical| 80 |100% |30% chance to cause the target to flinch|3 MB|
+|Iron Tail|Steel|Physical| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 MB|
+|Stealth Rock|Rock|Status|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 MB|
+|Meteor Beam|Rock|Special|120|90%|In this two-turn attack, the user gathers space power and boosts its Sp. Atk stat, then attacks the target on the next turn.|2 MB|
+|Steel Beam|Steel|Special|140|95%|The user fires a beam of steel that it collected from its entire body. This also damages the user.|4 MB|
+|Steel Roller|Steel|Physical|130|100%|	The user attacks while destroying the terrain. This move fails when the ground hasn't turned into a terrain.|2 MB|
 ___
 
 ### Pokémon Spawning
