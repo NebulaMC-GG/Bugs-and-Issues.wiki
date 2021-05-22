@@ -51,7 +51,7 @@ ___
 425, 79, -985
 
 #### Moves Offered
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Type** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |Foul Play|Dark|Physical|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 MB|
 |Ice Punch|Ice|Physical|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 MB|
