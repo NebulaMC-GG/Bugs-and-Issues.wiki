@@ -17,17 +17,6 @@ Arvandor is home to the combo Bug and Fairy type Gym, located towards the left s
 
 Bug type Pokémon are weak against Flying, Fire and Rock attacks. Fairy type Pokémon are weak to Poison and Steel attacks. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|ColTheFurret|Bluespider20|
-|Epix120|Doughnutchicken|
-|RudolfShmitler|Katadreme|
-|SweetEZ|lexjo|
-||__Project|
-||ZipperMan500|
-
-
 ### Normal Rewards (Level Limit 75)
 * Insect Badge
 * ₽13,000
@@ -49,19 +38,19 @@ ___
 847, 91, 583
 
 #### Moves Taught
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Bug Bite|Physical|Bug|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.|2 MB|
-|Frenzy Plant|Special|Grass|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 MB|
-|Giga Drain|Special|Grass|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 MB|
-|Grass Pledge|Special|Grass|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 MB|
-|Seed Bomb|Physical|Grass|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 MB|
-|Signal Beam|Special|Bug|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
-|Synthesis|Status|Grass|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
-|Worry Seed|Status|Grass|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
-|Misty Explosion|Special|Fairy|100|100%|The user attacks everything around it and faints upon using this move. This move's power is increased on Misty Terrain.|3 MB
-|Grassy Glide|Physical|Grass|70|100%|Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.|4 MB|
-|Skitter Smack|Physical|Bug|70|90%|The user skitters behind the target to attack. This also lowers the target's Sp. Atk stat.|3 MB|
+|Bug Bite|Bug|Physical|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.|2 MB|
+|Frenzy Plant|Grass|Special|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 MB|
+|Giga Drain|Grass|Special|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 MB|
+|Grass Pledge|Grass|Special|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 MB|
+|Seed Bomb|Grass|Physical|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 MB|
+|Signal Beam|Bug|Special|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
+|Synthesis|Grass|Status|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
+|Worry Seed|Grass|Status|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
+|Misty Explosion|Fairy|Special|100|100%|The user attacks everything around it and faints upon using this move. This move's power is increased on Misty Terrain.|3 MB
+|Grassy Glide|Grass|Physical|70|100%|Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.|4 MB|
+|Skitter Smack|Bug|Physical|70|90%|The user skitters behind the target to attack. This also lowers the target's Sp. Atk stat.|3 MB|
 ___
 
 ### Pokémon Spawning
@@ -71,7 +60,7 @@ ___
 |[Paras](https://pixelmonmod.com/wiki/index.php?title=Paras)|ATTACK|1|984, 70, 503|
 |[Morelull](https://pixelmonmod.com/wiki/index.php?title=Morelull)|SPECIAL DEFENSE|1|984, 70, 503|
 |[Ledian](https://pixelmonmod.com/wiki/index.php?title=Ledian)|SPECIAL DEFENSE|2|932, 69, 519|
-|[Sunflora](https://pixelmonmod.com/wiki/index.php?title=Sunflora)|SPECIAL ATTACK|2|871, 68, 660|
+|[Jigglypuff](https://pixelmonmod.com/wiki/index.php?title=Jigglypuff)|HP|2|871, 68, 660|
 |[Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta)|SPEED|1|984, 70, 503|
 ___
 
