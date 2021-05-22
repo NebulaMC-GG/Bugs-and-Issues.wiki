@@ -53,15 +53,16 @@ ___
 #### Moves Offered
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Foul Play|Physical|Dark|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 MB|
-|Ice Punch|Physical|Ice|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 MB|
-|Icy Wind|Special|Ice|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 MB|
-|Knock Off|Physical|Dark|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 MB|
-|Snatch|Status|Dark|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 MB|
-|Spite|Status|Ghost|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 MB|
-|Throat Chop|Physical|Dark|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 MB|
-|Lash Out|Physical|Dark|75|100%|The user lashes out to vent its frustration toward the target. If its stats were lowered during the turn, the power of this move is doubled.|3 MB|
+|Foul Play|Dark|Physical|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 MB|
+|Ice Punch|Ice|Physical|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 MB|
+|Icy Wind|Ice|Special|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 MB|
+|Knock Off|Dark|Physical|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 MB|
+|Snatch|Dark|Status|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 MB|
+|Spite|Ghost|Status|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 MB|
+|Throat Chop|Dark|Physical|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 MB|
+|Lash Out|Dark|Physical|75|100%|The user lashes out to vent its frustration toward the target. If its stats were lowered during the turn, the power of this move is doubled.|3 MB|
 |Triple Axel|Ice|Physical|20|90%|A consecutive three-kick attack that becomes more powerful with each successful hit.|3 MB|
+|Poltergeist|Ghost|Physical|110|90%|The user attacks the target by controlling the target's item. The move fails if the target doesn't have an item.|4 MB|
 ___
 
 ### Pokémon Spawning
