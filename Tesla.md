@@ -13,16 +13,6 @@ Tesla is home to the Electric/Flying type gym, located in the building with smok
 
 Electric type Pokémon are weak against Ground attacks. Flying type Pokémon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|MammaDatter|Bluespider20|
-|Menno516|Doughnutchicken|
-|Ranger17|Katadreme|
-||lexjo|
-||__Project|
-||ZipperMan500|
-
 ### Normal Rewards (Level Limit 85)
 * Feather Badge
 * ₽14,000
@@ -44,17 +34,16 @@ ___
 -44, 132, 441
 
 #### Moves Taught
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Electroweb|Special|Electric|55|95%|The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stat.|2 MB|
-|Gastro Acid|Status|Poison|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 MB|
-|Gunk Shot|Physical|Poison|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 MB|
-|Magnet Rise|Status|Electric|--|--|The user levitates using electrically generated magnetism for five turns.|2 MB|
-|Shock Wave|Special|Electric|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 MB|
-|Thunder Punch|Physical|Electric|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 MB|
-|Rising Voltage|Special|Electric|70|100%|The user attacks with electric voltage rising from the ground. This move's power doubles when the target is on Electric Terrain.|4 MB|
-|Corrosive Gas|Status|Poison|--|100%|The user surrounds everything around it with highly acidic gas and melts away items they hold.|1 MB|
-|Shell Side Arm|Special|Poison|90|100%|This move inflicts physical or special damage, whichever will be more effective. This may also poison the target.|3 MB|
+|Electroweb|Electric|Special|55|95%|The user attacks and captures opposing Pokémon using an electric net. This lowers their Speed stat.|2 MB|
+|Gastro Acid|Poison|Status|--|100%|The user hurls up its stomach acids on the target. The fluid eliminates the effect of the target's Ability.|2 MB|
+|Gunk Shot|Poison|Physical|120|80%|The user shoots filthy garbage at the target to attack. This may also poison the target.|3 MB|
+|Magnet Rise|Electric|Status|--|--|The user levitates using electrically generated magnetism for five turns.|2 MB|
+|Shock Wave|Electric|Special|60|--|The user strikes the target with a quick jolt of electricity. This attack never misses.|2 MB|
+|Thunder Punch|Electric|Physical|75|100|The target is punched with an electrified fist. This may also leave the target with paralysis.|3 MB|
+|Rising Voltage|Electric|Special|70|100%|The user attacks with electric voltage rising from the ground. This move's power doubles when the target is on Electric Terrain.|4 MB|
+|Corrosive Gas|Poison|Status|--|100%|The user surrounds everything around it with highly acidic gas and melts away items they hold.|1 MB|
 ___
 
 ### Pokémon Spawning
@@ -63,7 +52,6 @@ ___
 |:--------:|:-------:|:----:|:----:|
 |[Growlithe](https://pixelmonmod.com/wiki/index.php?title=Growlithe)|ATTACK|1|-59, 101, 453|
 |[Girafarig](https://pixelmonmod.com/wiki/index.php?title=Girafarig)|SPECIAL ATTACK|2|13, 155, 521|
-|[Grimer](https://pixelmonmod.com/wiki/index.php?title=Grimer)|HEALTH POINT|1|-5, 101, 483|
 |[Pikachu](https://pixelmonmod.com/wiki/index.php?title=Pikachu)|SPEED|1|6, 115, 519|
 |[Raichu](https://pixelmonmod.com/wiki/index.php?title=Raichu)|SPEED|2|6, 115, 519|
 ___
