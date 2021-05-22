@@ -14,16 +14,6 @@ Ione is home to the water type gym, located at the top edge of town. The gym's P
 
 Water type Pokémon are weak against Grass and Electric attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|BurritoHusky|Bluespider20|
-|DrPhil405|Doughnutchicken|
-|KudoRikuto|Katadreme|
-|l3rnt|lexjo|
-|RapidFlames|__Project|
-|SwaggyCombos|ZipperMan500|
-
 ### Normal Rewards (Level Limit 55)
 * Rain Badge
 * ₽11,000
@@ -44,13 +34,14 @@ ___
 755 102 -74
 
 #### Moves Taught
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Aqua Tail|Physical|Water|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 MB|
+|Aqua Tail|Water|Physical|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 MB|
 |Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 MB|
-|Liquidation|Physical|Water|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 MB|
-|Water Pledge|Special|Water|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 MB|
-|Water Pulse|Special|Water|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 MB|
+|Liquidation|Water|Physical|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 MB|
+|Water Pledge|Water|Special|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 MB|
+|Water Pulse|Water|Special|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 MB|
+|Flip Turn|Water|Physical|60|100%|	After making its attack, the user rushes back to switch places with a party Pokémon in waiting.|3 MB|
 ___
 
 ### Pokémon Spawning
