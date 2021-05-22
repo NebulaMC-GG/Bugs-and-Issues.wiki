@@ -14,18 +14,6 @@ Nogrod is home to the Ground type gym, located on the north wall of the large, o
 
 Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|Ampharagon|Bluespider20|
-|Epix120|Doughnutchicken|
-|KamiLuca|Katadreme|
-|KudoRikuto|lexjo|
-|l3rnt|__Project|
-|Ranger17|ZipperMan500|
-|Senturian||
-|Soul3are||
-
 ### Normal Rewards (Level Limit 35)
 * Quake Badge
 * ₽7,000
