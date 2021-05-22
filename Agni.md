@@ -14,20 +14,6 @@ Agni is home to the Fire type gym, located in the north of the town. The gym's P
 
 Fire type Pokémon are weak against Water, Rock, and Ground attacks. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|Ceniza_|Bluespider20|
-|DiddyTheKid|Doughnutchicken|
-|Enderlord360|Katadreme|
-|godverdoeme|lexjo|
-|lolsikinz|__Project|
-|mc5303|ZipperMan500|
-|Menno516||
-|Ranger17||
-|RapidFlames||
-|ZeebLUL||
-
 ### Normal Rewards (Level Limit 25)
 * Heat Badge
 * ₽5,000
