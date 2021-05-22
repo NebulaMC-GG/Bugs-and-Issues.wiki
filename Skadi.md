@@ -13,16 +13,6 @@ Skadi is home to the combo Ghost and Rock type Gym, located a fair bit east of t
 
 Ghost type Pokémon are weak against Dark and Ghost attacks. Rock type Pokémon are weak against Grass, Water, Fighting, Ground and Steel attacks. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|DiddyTheKid|Bluespider20|
-|Epix120|Doughnutchicken|
-|godverdoeme|Katadreme|
-|notsensitive|lexjo|
-||__Projet|
-||ZipperMan500|
-
 ### Normal Rewards (Level Limit 65)
 * Relic Badge
 * ₽12,000
