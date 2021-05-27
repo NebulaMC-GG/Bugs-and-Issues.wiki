@@ -313,6 +313,7 @@ The following quests do not start in any town.
     <td>-273 68 -310</td>
     <td>15</td>
     <td>-"Choosing Wisely" Completion
+
 -"Under the Sea" Completion
 </td>
     <td>Trouble arises in Nyr as an ocean spirit seems to be wreaking havoc. Can you get to the bottom of the cause?</td>
@@ -331,6 +332,7 @@ The following quests do not start in any town.
     <td>-1289 69 382</td>
     <td>150</td>
     <td>-“Toxic Crooks” Completion
+
 -“The Arbiter’s Downfall” Completion
 </td>
     <td>A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.</td>
@@ -357,6 +359,7 @@ The following quests do not start in any town.
     <td>-663 40 -51</td>
     <td>120</td>
     <td>-”Fallen But Not Forgotten” Completion
+
 -”The Monarch’s Labyrinth” Completion
 </td>
     <td>Old towns fall, new towns arise. When the dragons awake, the grounds shall quake.</td>
@@ -367,6 +370,7 @@ The following quests do not start in any town.
     <td>238 75 -1230</td>
     <td>140</td>
     <td>-”Fallen but not Forgotten” Completion
+
 -”As the Ground Quakes” Completion
 </td>
     <td>Vanha has not escaped disaster after the capture of Groudon, something is stirring in the deep. You've heard of a place in the frozen north of the continent that can help you learn more...</td>
@@ -377,6 +381,7 @@ The following quests do not start in any town.
     <td>-656 41 -65</td>
     <td>30</td>
     <td>-”Rogue Kangaskhan” Completion
+
 -”Sand Must Flow” Completion
 </td>
     <td>The police are looking for a missing child in Agni. Please inquire if you have any information on Menma’s location, or if you'd like to volunteer to help find him.</td>
@@ -435,6 +440,7 @@ The following quests do not start in any town.
     <td>359 69 -566</td>
     <td>90</td>
     <td>-“That’s Not My Doll” Completion
+
 -“Winged Nightmare” Completion
 </td>
     <td>Between Water and Ice is where it begins. Stories of haunted mansions starts with an Inn.</td>
@@ -517,6 +523,7 @@ The following quests do not start in any town.
     <td>655 127 -1152</td>
     <td>140</td>
     <td>-”Fallen But Not Forgotten” Completion
+
 -”The Monarch’s Labyrinth” Completion
 </td>
     <td>As usual, arcane happenings have been sighted in Skadi. Perhaps you should go there and see what the problem is this time.</td>
@@ -527,6 +534,7 @@ The following quests do not start in any town.
     <td>109 102 -609</td>
     <td>140</td>
     <td>-”Fallen But Not Forgotten” Completion
+
 -”The Sunbrite Conspiracy” Completion
 </td>
     <td>As thanks for stopping the corruption of Walter, the Redleaf family have invited you over to their house in Ione. You should visit them.</td>
@@ -545,8 +553,11 @@ The following quests do not start in any town.
     <td>399 73 -862</td>
     <td>60</td>
     <td>-”Heartfelt Gift” Completion
+
 -”Winged Nightmare” Completion
+
 -”Pickaxe for a Miner” Completion
+
 -”Avenging Flames” Completion
 </td>
     <td>The windmill seldom turns, with blades all frozen. Lush land, forever bound in ice, leaves souls shattered and broken. The Jungle is gone, its green terrain stolen, the bird of frost will bow to the one who is chosen.</td>
@@ -557,6 +568,7 @@ The following quests do not start in any town.
     <td>-74 105 461</td>
     <td>75</td>
     <td>-"A Gold Experience" Completion
+
 -"A Soul for a Soul" Completion
 </td>
     <td>All of a sudden, ocean life near Tesla has started dying out. The Lux Association sends out a desperate cry for help- any experienced divers need apply.</td>
@@ -575,6 +587,7 @@ The following quests do not start in any town.
     <td>151 63 1090</td>
     <td>175</td>
     <td>-”Fallen Warriors” Completed
+
 -”Fallen Warriors Hidden” Completed
 </td>
     <td>Solve Rylos's riddle about Terrakion in the Arvandorium Library.</td>
@@ -585,6 +598,7 @@ The following quests do not start in any town.
     <td>979 62 -143</td>
     <td>140</td>
     <td>-”Fallen Warriors” Completed
+
 -”Fallen Warriors Hidden” Completed
 </td>
     <td>Solve Rylos's riddle about Keldeo in the Arvandorium Library.</td>
@@ -595,6 +609,7 @@ The following quests do not start in any town.
     <td>843 55 741</td>
     <td>175</td>
     <td>-”Fallen Warriors” Completed
+
 -”Fallen Warriors Hidden” Completed
 </td>
     <td>Solve Rylos's riddle about Virizion in the Arvandorium Library.</td>
