@@ -618,7 +618,7 @@ The following quests do not start in any town.
   <tr>
     <td>Memento Mori</td>
     <td>Darkrai</td>
-    <td>145, 96, 1004</td>
+    <td>145 96 1004</td>
     <td>113</td>
     <td>-”Remember to Exorcise” Completion</td>
     <td>Burdened is the bridge of Life and Death, by weight of Dragon's claw. Side with the mortal who cheats his end, or be allied with it's Lord.</td>
