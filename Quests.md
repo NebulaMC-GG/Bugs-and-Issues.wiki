@@ -96,6 +96,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 </p>
    <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
 </details>
+
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
