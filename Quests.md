@@ -100,18 +100,77 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 ***
 
 ### Agni
-The following quests start in or around Agni.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Breath of a Dragon|Marv|-643 46 -189|7|None|
-|Icy Delights|Paul|-597 39 -57|7|None|
-|Just Keep Smithing|Marek|-568 39 -107|7|None|
-|The Cheery Trainer|Grace|-570 43 -162|7|None|
-|The Jewel Thief|Audrey|-578 46 -150|7|None|
-|The Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
-|The Sand Must Flow|Storekeeper Justin|-561 42 -125|7|None|
-|The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
+<details> 
+  <summary>The following quests start in or around Agni.</summary>
+   <p>
+ <table>
+  <tr>
+    <th>Quest</th>
+    <th>Starting NPC</th>
+    <th>Starting Location</th>
+    <th>Required Quest Points</th>
+    <th>Requirements</th>
+  </tr>
+  <tr>
+    <td>Breath of a Dragon</td>
+    <td>Marv</td>
+    <td>-643 46 -189</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Icy Delights</td>
+    <td>Paul</td>
+    <td>-597 39 -57</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Just Keep Smithing</td>
+    <td>Marek</td>
+    <td>-568 39 -107</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Cheery Trainer</td>
+    <td>Grace</td>
+    <td>-570 43 -162</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Jewel Thief</td>
+    <td>Audrey</td>
+    <td>-578 46 -150</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Mindless Traveler Ch1</td>
+    <td>Adam</td>
+    <td>-552 48 -48</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Sand Must Flow</td>
+    <td>Storekeeper Justin</td>
+    <td>-561 42 -125</td>
+    <td>7</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Way of the Gym</td>
+    <td>Admiral the Pleb</td>
+    <td>-628 44 -202</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+</table> 
+</p>
+   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
+</details>
 
 ***
 
