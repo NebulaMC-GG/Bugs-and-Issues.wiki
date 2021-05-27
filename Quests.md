@@ -614,6 +614,15 @@ The following quests do not start in any town.
     <td>150</td>
     <td>-“For the Greater Good” Completion</td>
     <td>Uncover Gisei's secrets, theres more than meets the eye.</td>
+  </tr>
+  <tr>
+    <td>Memento Mori</td>
+    <td>Darkrai</td>
+    <td>145, 96, 1004</td>
+    <td>113</td>
+    <td>-”Remember to Exorcise” Completion</td>
+    <td>Burdened is the bridge of Life and Death, by weight of Dragon's claw. Side with the mortal who cheats his end, or be allied with it's Lord.</td>
+  </tr>
 </table> 
 </p>
    <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
