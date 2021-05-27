@@ -8,7 +8,6 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
   <summary>These quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
    <p>
  <table>
- <center>
   <tr>
     <th>Quest</th>
     <th>Starting NPC</th>
@@ -93,7 +92,6 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>15</td>
     <td>Completed The Pirate's Treasure</td>
   </tr>
-</center>
 </table> 
 </p>
 </details>
