@@ -6,7 +6,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 ### Nyr
 <details> 
   <summary>Thesee quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
-   <p>A1: | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+   <p>| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
