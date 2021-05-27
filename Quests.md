@@ -282,7 +282,7 @@ The following quests do not start in any town.
  <table>
   <tr>
     <th>Quest</th>
-    <th>Starting NPC</th>
+    <th>Legendary</th>
     <th>Starting Location</th>
     <th>Required Quest Points</th>
     <th>Requirements</th>
