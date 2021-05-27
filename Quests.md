@@ -100,77 +100,18 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 ***
 
 ### Agni
-<details> 
-  <summary>The following quests start in or around Agni.</summary>
-   <p>
- <table>
-  <tr>
-    <th>Quest</th>
-    <th>Starting NPC</th>
-    <th>Starting Location</th>
-    <th>Required Quest Points</th>
-    <th>Requirements</th>
-  </tr>
-  <tr>
-    <td>Breath of a Dragon</td>
-    <td>Marv</td>
-    <td>-643 46 -189</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Icy Delights</td>
-    <td>Paul</td>
-    <td>-597 39 -57</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Just Keep Smithing</td>
-    <td>Marek</td>
-    <td>-568 39 -107</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Cheery Trainer</td>
-    <td>Grace</td>
-    <td>-570 43 -162</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Jewel Thief</td>
-    <td>Audrey</td>
-    <td>-578 46 -150</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Mindless Traveler Ch1</td>
-    <td>Adam</td>
-    <td>-552 48 -48</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Sand Must Flow</td>
-    <td>Storekeeper Justin</td>
-    <td>-561 42 -125</td>
-    <td>7</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Way of the Gym</td>
-    <td>Admiral the Pleb</td>
-    <td>-628 44 -202</td>
-    <td>0</td>
-    <td>None</td>
-  </tr>
-</table> 
-</p>
-   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
-</details>
+The following quests start in or around Agni.
+
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Breath of a Dragon|Marv|-643 46 -189|7|None|
+|Icy Delights|Paul|-597 39 -57|7|None|
+|Just Keep Smithing|Marek|-568 39 -107|7|None|
+|The Cheery Trainer|Grace|-570 43 -162|7|None|
+|The Jewel Thief|Audrey|-578 46 -150|7|None|
+|The Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
+|The Sand Must Flow|Storekeeper Justin|-561 42 -125|7|None|
+|The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
 
 ***
 
@@ -352,90 +293,289 @@ The following quests do not start in any town.
     <td>A Blank Mind</td>
     <td>Celebi</td>
     <td>915 70 592</td>
-    <td>0</td>
+    <td>90</td>
     <td>None</td>
     <td>A woman driven from Arvandor, her husband now filled with rage. A Fairy sighting is the cause, but can the husband change?</td>
   </tr>
   <tr>
-    <td>Bright New Day</td>
-    <td>Paul Dickens</td>
-    <td>-153 68 -246</td>
-    <td>0</td>
+    <td>A Pure Heart</td>
+    <td>Shaymin</td>
+    <td>907 71 606</td>
+    <td>110</td>
     <td>None</td>
-    <td>None</td>
+    <td>There is turmoil in Arvandor again, but this time it's over flowers?</td>
   </tr>
   <tr>
-    <td>Choosing Wisely</td>
-    <td>Any Guild Representative</td>
-    <td>-61 73 -203</td>
-    <td>0</td>
-    <td>Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Flight of the Light Brigade</td>
-    <td>Coraline Tennyson</td>
-    <td>-139 52 -296</td>
-    <td>30</td>
-    <td>Be in the Vulpe Guild</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Help at the Pokecenter</td>
-    <td>Jess</td>
-    <td>-28 76 -271</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Murkrow Invasion</td>
-    <td>Gregor Shostakovitch</td>
-    <td>-112 65 -364</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Heart of the Cards</td>
-    <td>Jacob</td>
-    <td>-110 67 -352</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Pirate's Treasure</td>
-    <td>Donald</td>
-    <td>-274 67 -307</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>The Woodworker</td>
-    <td>Lumberjack Noah</td>
-    <td>-206 66 -183</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Trainers Way of Life</td>
-    <td>Professor Ras</td>
-    <td>-124 95 -303</td>
-    <td>0</td>
-    <td>None</td>
-    <td>None</td>
-  </tr>
-  <tr>
-    <td>Under The Sea</td>
-    <td>Donald</td>
-    <td>-274 67 -307</td>
+    <td>A Soul for a Soul</td>
+    <td>Phione</td>
+    <td>-273 68 -310</td>
     <td>15</td>
-    <td>Completed The Pirate's Treasure</td>
     <td>None</td>
+    <td>Trouble arises in Nyr as an ocean spirit seems to be wreaking havoc. Can you get to the bottom of the cause?</td>
   </tr>
+  <tr>
+    <td>A Sparkling Mutation</td>
+    <td>Diancie</td>
+    <td>-139 52 -296</td>
+    <td>60</td>
+    <td>None</td>
+    <td>The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.</td>
+  </tr>
+  <tr>
+    <td>A Whale of a Tale</td>
+    <td>Lugia</td>
+    <td>-1289 69 382</td>
+    <td>150</td>
+    <td>None</td>
+    <td>A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.</td>
+  </tr>
+  <tr>
+    <td>Amalgamating Hardware</td>
+    <td>Meltan</td>
+    <td>-803 43 -698</td>
+    <td>30</td>
+    <td>None</td>
+    <td>A miner has encountered a new, and odd, situation in the Nogrod Mines.</td>
+  </tr>
+  <tr>
+    <td>An Ideal World</td>
+    <td>Zekrom</td>
+    <td>106 81 997</td>
+    <td>75</td>
+    <td>None</td>
+    <td>Trouble brews in Highrift: a family is under siege by unknown assailants, and darker secrets linger just beneath the surface.</td>
+  </tr>
+  <tr>
+    <td>As the Ground Quakes</td>
+    <td>Groudon</td>
+    <td>-663 40 -51</td>
+    <td>120</td>
+    <td>None</td>
+    <td>Old towns fall, new towns arise. When the dragons awake, the grounds shall quake.</td>
+  </tr>
+  <tr>
+    <td>As the Ocean Roars</td>
+    <td>Kyogre</td>
+    <td>238 75 -1230</td>
+    <td>140</td>
+    <td>None</td>
+    <td>Vanha has not escaped disaster after the capture of Groudon, something is stirring in the deep. You've heard of a place in the frozen north of the continent that can help you learn more...</td>
+  </tr>
+  <tr>
+    <td>Avenging Flames</td>
+    <td>Moltres</td>
+    <td>-656 41 -65</td>
+    <td>30</td>
+    <td>None</td>
+    <td>The police are looking for a missing child in Agni. Please inquire if you have any information on Menma’s location, or if you'd like to volunteer to help find him.</td>
+  </tr>
+  <tr>
+    <td>Burning Ambitions</td>
+    <td>Ho-oh</td>
+    <td>-628 37 -29</td>
+    <td>120</td>
+    <td>None</td>
+    <td>A wealthy man paid for the capture of The Guardian of the Skies. It will make a fine addition to their collection unless you tell him otherwise. The scorching sun hasn't made this criminal talk yet, getting the tycoon's location out of him is your best bet.</td>
+  </tr>
+  <tr>
+    <td>Cataclysmic Nature</td>
+    <td>Zeraora</td>
+    <td>-49 83 603</td>
+    <td>65</td>
+    <td>None</td>
+    <td>A small explosion was heard downhill from the Tesla Gym...</td>
+  </tr>
+  <tr>
+    <td>Enter the Dojo</td>
+    <td>Azelf</td>
+    <td>-246 126 -1008</td>
+    <td>45</td>
+    <td>None</td>
+    <td>The Tao of Azelf has many followers. Their most devoted have gathered in a dojo near Kuan-Ti.</td>
+  </tr>
+  <tr>
+    <td>Fallen but not Forgotten</td>
+    <td>Rayquaza</td>
+    <td>220 164 123</td>
+    <td>150</td>
+    <td>None</td>
+    <td>In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.</td>
+  </tr>
+  <tr>
+    <td>Flute of the Pure Note</td>
+    <td>Jirachi</td>
+    <td>895 71 527</td>
+    <td>60</td>
+    <td>None</td>
+    <td>The owner of the Arvandor music store needs help with an ex-employee.</td>
+  </tr>
+  <tr>
+    <td>For the Greater Good</td>
+    <td>Cobalion</td>
+    <td>-600 121 -777</td>
+    <td>150</td>
+    <td>None</td>
+    <td>A man unhinged, on the edge of breaking. Xuman awaits, betting on his gambit.</td>
+  </tr>
+  <tr>
+    <td>Ghostbusters!</td>
+    <td>Marshadow</td>
+    <td>359 69 -566</td>
+    <td>90</td>
+    <td>None</td>
+    <td>Between Water and Ice is where it begins. Stories of haunted mansions starts with an Inn.</td>
+  </tr>
+  <tr>
+    <td>Human Nature</td>
+    <td>Mew / Mewtwo</td>
+    <td>228 83 -926</td>
+    <td>100</td>
+    <td>None</td>
+    <td>Frozen aperture, abandoned and feared. The price of curiosity, humans revered. A blinking alarm, winds blowing westwards. For the toll of Human Nature is sacrilege to all.</td>
+  </tr>
+  <tr>
+    <td>Imprisoned</td>
+    <td>Hoopa</td>
+    <td>608 125 -1025</td>
+    <td>120</td>
+    <td>None</td>
+    <td>Where the spirits thrive, neither dead nor alive. Where a Djinn waits to be freed, with the power to clench any mans greed.</td>
+  </tr>
+  <tr>
+    <td>Life and Destruction</td>
+    <td>Xerneas / Yveltal</td>
+    <td>870 68 666</td>
+    <td>130</td>
+    <td>None</td>
+    <td>Whether it be the birth of new life, or the relentless tide of death, these beasts will shape the future of nature's solemn breath.</td>
+  </tr>
+  <tr>
+    <td>Nyctophobia</td>
+    <td>Necrozma</td>
+    <td>233 171 160</td>
+    <td>50</td>
+    <td>None</td>
+    <td>A long forgotten creature rises again...</td>
+  </tr>
+  <tr>
+    <td>Ode to Destruction</td>
+    <td>Solgaleo</td>
+    <td>233 171 164</td>
+    <td>75</td>
+    <td>None</td>
+    <td>Hunt down the force of will, the voice in Ner-Gal awaits.</td>
+  </tr>
+  <tr>
+    <td>Paean of Affliction</td>
+    <td>Lunala</td>
+    <td>227 171 166</td>
+    <td>75</td>
+    <td>None</td>
+    <td>Hunt down the force of mind, the voice in Ner-Gal awaits.</td>
+  </tr>
+  <tr>
+    <td>Passion is Key</td>
+    <td>Mesprit</td>
+    <td>742 87 710</td>
+    <td>75</td>
+    <td>None</td>
+    <td>Some strange noises have been heard coming from the Spiral Cave.</td>
+  </tr>
+  <tr>
+    <td>Project-TALLOW</td>
+    <td>Magearna</td>
+    <td>-43 132 437</td>
+    <td>100</td>
+    <td>None</td>
+    <td>Dr. Natha has been recieving some disturbing contact lately.</td>
+  </tr>
+  <tr>
+    <td>The Arbiter's Downfall</td>
+    <td>Zapdos</td>
+    <td>-47 103 570</td>
+    <td>80</td>
+    <td>None</td>
+    <td>Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.</td>
+  </tr>
+  <tr>
+    <td>The Betrayer's Oubliette</td>
+    <td>Giratina</td>
+    <td>655 127 -1152</td>
+    <td>140</td>
+    <td>None</td>
+    <td>As usual, arcane happenings have been sighted in Skadi. Perhaps you should go there and see what the problem is this time.</td>
+  </tr>
+  <tr>
+    <td>The Helix Foundation</td>
+    <td>Deoxys</td>
+    <td>109 102 -609</td>
+    <td>140</td>
+    <td>None</td>
+    <td>As thanks for stopping the corruption of Walter, the Redleaf family have invited you over to their house in Ione. You should visit them.</td>
+  </tr>
+  <tr>
+    <td>The Heroes Aligned</td>
+    <td>Latias / Latios</td>
+    <td>138 113 1078</td>
+    <td>130</td>
+    <td>None</td>
+    <td>After besting Groudon, there are people who have found out about your triumphs. In Highrift, there are people looking for your type of expertise.</td>
+  </tr>
+  <tr>
+    <td>The Monarch's Labyrinth</td>
+    <td>Articuno</td>
+    <td>399 73 -862</td>
+    <td>60</td>
+    <td>None</td>
+    <td>The windmill seldom turns, with blades all frozen. Lush land, forever bound in ice, leaves souls shattered and broken. The Jungle is gone, its green terrain stolen, the bird of frost will bow to the one who is chosen.</td>
+  </tr>
+  <tr>
+    <td>The Sickly Prince</td>
+    <td>Manaphy</td>
+    <td>-74 105 461</td>
+    <td>75</td>
+    <td>None</td>
+    <td>All of a sudden, ocean life near Tesla has started dying out. The Lux Association sends out a desperate cry for help- any experienced divers need apply.</td>
+  </tr>
+  <tr>
+    <td>Trials of a Magma Storm</td>
+    <td>Heatran</td>
+    <td>-1186 63 456</td>
+    <td>110</td>
+    <td>None</td>
+    <td>The E4 town is near to ruin! The mayor needs your help to deal with their impending doom!</td>
+  </tr>
+  <tr>
+    <td>Warrior of Animosity</td>
+    <td>Terrakion</td>
+    <td>151 63 1090</td>
+    <td>175</td>
+    <td>None</td>
+    <td>Solve Rylos's riddle about Terrakion in the Arvandorium Library.</td>
+  </tr>
+  <tr>
+    <td>Warrior of Heroism</td>
+    <td>Keldeo</td>
+    <td>979 62 -143</td>
+    <td>140</td>
+    <td>None</td>
+    <td>Solve Rylos's riddle about Keldeo in the Arvandorium Library.</td>
+  </tr>
+  <tr>
+    <td>Warrior of Serenity/td>
+    <td>Virizion</td>
+    <td>843 55 741</td>
+    <td>175</td>
+    <td>None</td>
+    <td>Solve Rylos's riddle about Virizion in the Arvandorium Library.</td>
+  </tr>
+  <tr>
+    <td>Withering Knowledge</td>
+    <td>Uxie</td>
+    <td>-588 112 -764</td>
+    <td>150</td>
+    <td>None</td>
+    <td>Uncover Gisei's secrets, theres more than meets the eye.</td>
 </table> 
 </p>
    <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
