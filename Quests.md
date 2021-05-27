@@ -1,13 +1,14 @@
-<style>
-th {text-align: center;}
-td {text-align: center;}
-</style>
 # Quests
 One of the unique features on Terra is our quests! To make the map more interactive, we've added LOTS of NPCs around the map with quests for our players to do. Whether it's stopping Team Rocket or just helping people with their problems, quests are what make Oblique stand out from the rest! Best of all, you are rewarded after completing a quest. Prizes include cash, quest points, items, and sometimes Pokemon! Legendary quests give a textured legend from the quest!
 
 Below are _most_ of the quests on Terra. Some quests require pre-reqs before doing them. Quests in _italics_ are legendary quests!
 
 ### Nyr
+<html>
+<style>
+th {text-align: center;}
+td {text-align: center;}
+</style>
 <details> 
   <summary>These quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
    <p>
@@ -99,6 +100,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 </table> 
 </p>
 </details>
+</html>
 
 ***
 
