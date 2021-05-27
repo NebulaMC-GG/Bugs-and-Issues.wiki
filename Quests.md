@@ -596,10 +596,7 @@ The following quests do not start in any town.
     <td>Keldeo</td>
     <td>979 62 -143</td>
     <td>140</td>
-    <td>-”Fallen Warriors” Completed
-
--”Fallen Warriors Hidden” Completed
-</td>
+    <td>-”Fallen Warriors” Completed</td>
     <td>Solve Rylos's riddle about Keldeo in the Arvandorium Library.</td>
   </tr>
   <tr>
