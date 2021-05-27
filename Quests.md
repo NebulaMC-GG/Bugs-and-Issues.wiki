@@ -302,7 +302,9 @@ The following quests do not start in any town.
     <td>Shaymin</td>
     <td>907 71 606</td>
     <td>110</td>
-    <td>None</td>
+    <td>-”A Blank Mind” Completion
+-”Help at the Pokecenter” Completion
+</td>
     <td>There is turmoil in Arvandor again, but this time it's over flowers?</td>
   </tr>
   <tr>
