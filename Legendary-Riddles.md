@@ -141,3 +141,10 @@ Thunderer of the Heavens, Soon to be chained by Despair, To free it from a Shell
 ### Zeraora (Cataclysmic Nature)
 The corruption of the land, runs deep within, Their morality of man, twisted and grim. The strongest of fighters, are mere thralls, For their cataclysmic nature, will spell their fall.
 ***
+
+### Darkrai (Memento Mori)
+Burdened is the bridge of Life and Death,
+by weight of Dragon's claw. 
+Side with the mortal who cheats his end,
+or be allied with it's Lord.
+***
