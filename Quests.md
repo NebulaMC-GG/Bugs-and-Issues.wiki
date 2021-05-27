@@ -5,7 +5,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 
 ### Nyr
 <details> 
-  <summary>Thesee quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
+  <summary>These quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
    <p>
  <table>
   <tr>
