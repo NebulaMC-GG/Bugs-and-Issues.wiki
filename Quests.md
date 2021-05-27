@@ -292,10 +292,10 @@ The following quests do not start in any town.
   <tr>
     <td>A Blank Mind</td>
     <td>Celebi</td>
-    <td>-185 63 -358</td>
+    <td>915 70 592</td>
     <td>0</td>
     <td>None</td>
-    <td>None</td>
+    <td>A woman driven from Arvandor, her husband now filled with rage. A Fairy sighting is the cause, but can the husband change?</td>
   </tr>
   <tr>
     <td>Bright New Day</td>
