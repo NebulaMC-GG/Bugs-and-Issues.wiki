@@ -97,20 +97,6 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
    <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
 </details>
 
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
-|:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|An Uplifting Experience|Kathrine|-185 63 -358|0|None|
-|Bright New Day|Paul Dickens|-153 68 -246|0|None|
-|Choosing Wisely|Any Guild Representative|-61 73 -203|0|Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps|
-|Flight of the Light Brigade|Coraline Tennyson|-139 52 -296|30|Be in the Vulpe Guild|
-|Help at the Pokecenter|Jess|-28 76 -271|0|None|
-|Murkrow Invasion|Gregor Shostakovitch|-112 65 -364|0|None|
-|The Heart of the Cards|Jacob|-110 67 -352|0|None|
-|The Pirate's Treasure|Donald|-274 67 -307|0|None|
-|The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
-|Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
-|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|
-
 ***
 
 ### Agni
