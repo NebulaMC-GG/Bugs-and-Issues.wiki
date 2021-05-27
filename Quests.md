@@ -30,32 +30,67 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>None</td>
   </tr>
   <tr>
-    <td>An Uplifting Experience</td>
-    <td>Kathrine</td>
-    <td>-185 63 -358</td>
+    <td>Choosing Wisely</td>
+    <td>Any Guild Representative</td>
+    <td>-61 73 -203</td>
+    <td>0</td>
+    <td>Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps</td>
+  </tr>
+  <tr>
+    <td>Flight of the Light Brigade</td>
+    <td>Coraline Tennyson</td>
+    <td>-139 52 -296</td>
+    <td>30</td>
+    <td>Be in the Vulpe Guild</td>
+  </tr>
+  <tr>
+    <td>Help at the Pokecenter</td>
+    <td>Jess</td>
+    <td>-28 76 -271</td>
     <td>0</td>
     <td>None</td>
   </tr>
   <tr>
-    <td>An Uplifting Experience</td>
-    <td>Kathrine</td>
-    <td>-185 63 -358</td>
+    <td>Murkrow Invasion</td>
+    <td>Gregor Shostakovitch</td>
+    <td>-112 65 -364</td>
     <td>0</td>
     <td>None</td>
   </tr>
   <tr>
-    <td>An Uplifting Experience</td>
-    <td>Kathrine</td>
-    <td>-185 63 -358</td>
+    <td>The Heart of the Cards</td>
+    <td>Jacob</td>
+    <td>-110 67 -352</td>
     <td>0</td>
     <td>None</td>
   </tr>
   <tr>
-    <td>An Uplifting Experience</td>
-    <td>Kathrine</td>
-    <td>-185 63 -358</td>
+    <td>The Pirate's Treasure</td>
+    <td>Donald</td>
+    <td>-274 67 -307</td>
     <td>0</td>
     <td>None</td>
+  </tr>
+  <tr>
+    <td>The Woodworker</td>
+    <td>Lumberjack Noah</td>
+    <td>-206 66 -183</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Trainers Way of Life</td>
+    <td>Professor Ras</td>
+    <td>-124 95 -303</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Under The Sea</td>
+    <td>Donald</td>
+    <td>-274 67 -307</td>
+    <td>15</td>
+    <td>Completed The Pirate's Treasure</td>
   </tr>
 </table> 
 </p>
