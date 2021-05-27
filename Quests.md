@@ -600,7 +600,7 @@ The following quests do not start in any town.
     <td>Solve Rylos's riddle about Keldeo in the Arvandorium Library.</td>
   </tr>
   <tr>
-    <td>Warrior of Serenity<td>
+    <td>Warrior of Serenity</td>
     <td>Virizion</td>
     <td>843 55 741</td>
     <td>175</td>
