@@ -608,10 +608,7 @@ The following quests do not start in any town.
     <td>Virizion</td>
     <td>843 55 741</td>
     <td>175</td>
-    <td>-”Fallen Warriors” Completed
-
--”Fallen Warriors Hidden” Completed
-</td>
+    <td>-”Fallen Warriors” Completed</td>
     <td>Solve Rylos's riddle about Virizion in the Arvandorium Library.</td>
   </tr>
   <tr>
