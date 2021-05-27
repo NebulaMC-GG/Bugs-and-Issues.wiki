@@ -4,9 +4,9 @@ One of the unique features on Terra is our quests! To make the map more interact
 Below are _most_ of the quests on Terra. Some quests require pre-reqs before doing them. Quests in _italics_ are legendary quests!
 
 ### Nyr
-The following quests start in or around Nyr.
-
-| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+<details> 
+  <summary>Thesee quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
+   <p>A1: | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
@@ -18,7 +18,9 @@ The following quests start in or around Nyr.
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
-|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|
+|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|</p>
+   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
+</details>
 
 ***
 
