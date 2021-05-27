@@ -277,41 +277,109 @@ The following quests do not start in any town.
 ***
 
 ### Legendary Quests
-Here is a list of the legendary quests available on the server. Locations are in the riddles under the Legendary Riddles tab.
-
-| **Quest**                   | **Legendary Pokemon** | **Required Quest Points**  | **Requirements**                    |
-|:---------------------------:|:-------------------------:|:-----------------------------:|:----------------------------:|
-|_A Blank Mind_|Celebi|90|Completed _Passion is Key_|
-|_A Pure Heart_|Shaymin|120|Completed _Life and Destruction_ and Help at the Pokecenter|
-|_A Soul for a Soul_|Phione|15|Completed _The Pirate's Treasure_ and _Under the Sea_|
-|_A Sparkling Mutation_|Diancie|60|Completed Anniversary Surprise|
-|_A Whale of a Tale_|Lugia|150|Level 30 fishing, completed Toxic Crooks, A Little Touch of Color, and The Arbiter's Downfall|
-|_An Ideal World_|Zekrom|145|None|
-|_As the Ground Quakes_|Groudon|120|Completed _Fallen but not Forgotten_, _The Monarch's Labyrinth_|
-|_As the Ocean Roars_|Kyogre|140|Completed _As the Ground Quakes_|
-|_Avenging Flames_|Moltres|110|Completed Cheery Trainer and The Sand Must Flow|
-|_Burning Ambitions_|Ho-Oh|120|Completed A Little Touch of Color|
-|_Cataclysmic Nature_|Zeraora|65|None|
-|_Enter the Dojo_|Azelf|120|None|
-|_Fallen but not Forgotten_|Rayquaza|150|None|
-|_Flute of the Pure Note_|Jirachi|135|None|
-|_For the Greater Good_|Cobalion|150|Completed Vengeance at its Finest|
-|_Ghostbusters!_|Marshadow|100|Completed _That's Not My Doll_ and _Winged Nightmare_|
-|_Human Nature_|Mew and Mewtwo|100|None|
-|_Imprisoned_|Hoopa|120|None|
-|_Life and Destruction_|Xerneus & Yveltal|100|Completed _A Blank Mind_|
-|_Nyctophobia_|Necrozma|50|None|
-|_Passion is Key_|Mespirit|135|None|
-|_The Arbiter's Downfall_|Zapdos|140|Completed _The Monarch's Labyrinth_|
-|_The Betrayer's Oubliette_|Giratina|140|Completed _Fallen but not Forgotten_, and _The Monarch's Labyrinth_|
-|_The Helix Foundation_|Deoxys|140|Completed _Fallen but not Forgotten_, and _The Sunbrite Conspiracy_|
-|_The Heroes Aligned_|Latias and Latios|130|Completed _As the Ground Quakes_|
-|_The Monarch's Labyrinth_|Articuno|125|Completed Pickaxe for a Miner, Heartfelt Gift, Winged Nightmare, and _Avenging Flames_|
-|_The Sickly Prince_|Manaphy|75|Completed _A Gold Experience_, and _A Soul for a Soul_|
-|_Trials of a Magma Storm_|Heatran|110|Level 30 catching|
-|_Warrior of Animosity_|Terrakion|150|Completed _Fallen Warriors_|
-|_Warrior of Heroism_|Keldeo|175|Completed _Fallen Warriors_|
-|_Warrior of Serenity_|Virizion|175|Completed _Fallen Warriors_|
-|_Withering Knowledge_|Uxie|175|Completed _For the Greater Good_|
+<details> 
+  <summary>Here is a list of the legendary quests available on the server. Locations are in the riddles under the Legendary Riddles tab.</summary>
+   <p>
+ <table>
+  <tr>
+    <th>Quest</th>
+    <th>Starting NPC</th>
+    <th>Starting Location</th>
+    <th>Required Quest Points</th>
+    <th>Requirements</th>
+    <th>Riddle</th>
+  </tr>
+  <tr>
+    <td>A Blank Mind</td>
+    <td>Celebi</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Bright New Day</td>
+    <td>Paul Dickens</td>
+    <td>-153 68 -246</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Choosing Wisely</td>
+    <td>Any Guild Representative</td>
+    <td>-61 73 -203</td>
+    <td>0</td>
+    <td>Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Flight of the Light Brigade</td>
+    <td>Coraline Tennyson</td>
+    <td>-139 52 -296</td>
+    <td>30</td>
+    <td>Be in the Vulpe Guild</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Help at the Pokecenter</td>
+    <td>Jess</td>
+    <td>-28 76 -271</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Murkrow Invasion</td>
+    <td>Gregor Shostakovitch</td>
+    <td>-112 65 -364</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Heart of the Cards</td>
+    <td>Jacob</td>
+    <td>-110 67 -352</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Pirate's Treasure</td>
+    <td>Donald</td>
+    <td>-274 67 -307</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>The Woodworker</td>
+    <td>Lumberjack Noah</td>
+    <td>-206 66 -183</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Trainers Way of Life</td>
+    <td>Professor Ras</td>
+    <td>-124 95 -303</td>
+    <td>0</td>
+    <td>None</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Under The Sea</td>
+    <td>Donald</td>
+    <td>-274 67 -307</td>
+    <td>15</td>
+    <td>Completed The Pirate's Treasure</td>
+    <td>None</td>
+  </tr>
+</table> 
+</p>
+   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
+</details>
 
 ***
