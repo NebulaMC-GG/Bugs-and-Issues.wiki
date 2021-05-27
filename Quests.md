@@ -312,7 +312,9 @@ The following quests do not start in any town.
     <td>Phione</td>
     <td>-273 68 -310</td>
     <td>15</td>
-    <td>None</td>
+    <td>-"Choosing Wisely" Completion
+-"Under the Sea" Completion
+</td>
     <td>Trouble arises in Nyr as an ocean spirit seems to be wreaking havoc. Can you get to the bottom of the cause?</td>
   </tr>
   <tr>
@@ -320,7 +322,7 @@ The following quests do not start in any town.
     <td>Diancie</td>
     <td>-139 52 -296</td>
     <td>60</td>
-    <td>None</td>
+    <td>-”Anniversary Surprise” Completion</td>
     <td>The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.</td>
   </tr>
   <tr>
@@ -328,7 +330,9 @@ The following quests do not start in any town.
     <td>Lugia</td>
     <td>-1289 69 382</td>
     <td>150</td>
-    <td>None</td>
+    <td>-“Toxic Crooks” Completion
+-“The Arbiter’s Downfall” Completion
+</td>
     <td>A giant whirlpool in the ocean is causing a lot of commotion. Try to keep pirates and crooks at bay, follow the light to save the day.</td>
   </tr>
   <tr>
@@ -352,7 +356,9 @@ The following quests do not start in any town.
     <td>Groudon</td>
     <td>-663 40 -51</td>
     <td>120</td>
-    <td>None</td>
+    <td>-”Fallen But Not Forgotten” Completion
+-”The Monarch’s Labyrinth” Completion
+</td>
     <td>Old towns fall, new towns arise. When the dragons awake, the grounds shall quake.</td>
   </tr>
   <tr>
@@ -360,7 +366,9 @@ The following quests do not start in any town.
     <td>Kyogre</td>
     <td>238 75 -1230</td>
     <td>140</td>
-    <td>None</td>
+    <td>-”Fallen but not Forgotten” Completion
+-”As the Ground Quakes” Completion
+</td>
     <td>Vanha has not escaped disaster after the capture of Groudon, something is stirring in the deep. You've heard of a place in the frozen north of the continent that can help you learn more...</td>
   </tr>
   <tr>
@@ -368,7 +376,9 @@ The following quests do not start in any town.
     <td>Moltres</td>
     <td>-656 41 -65</td>
     <td>30</td>
-    <td>None</td>
+    <td>-”Rogue Kangaskhan” Completion
+-”Sand Must Flow” Completion
+</td>
     <td>The police are looking for a missing child in Agni. Please inquire if you have any information on Menma’s location, or if you'd like to volunteer to help find him.</td>
   </tr>
   <tr>
@@ -416,7 +426,7 @@ The following quests do not start in any town.
     <td>Cobalion</td>
     <td>-600 121 -777</td>
     <td>150</td>
-    <td>None</td>
+    <td>-"Vengeance at its Finest" Completion</td>
     <td>A man unhinged, on the edge of breaking. Xuman awaits, betting on his gambit.</td>
   </tr>
   <tr>
@@ -424,7 +434,9 @@ The following quests do not start in any town.
     <td>Marshadow</td>
     <td>359 69 -566</td>
     <td>90</td>
-    <td>None</td>
+    <td>-“That’s Not My Doll” Completion
+-“Winged Nightmare” Completion
+</td>
     <td>Between Water and Ice is where it begins. Stories of haunted mansions starts with an Inn.</td>
   </tr>
   <tr>
@@ -464,7 +476,7 @@ The following quests do not start in any town.
     <td>Solgaleo</td>
     <td>233 171 164</td>
     <td>75</td>
-    <td>None</td>
+    <td>-"Will of Many" Completion</td>
     <td>Hunt down the force of will, the voice in Ner-Gal awaits.</td>
   </tr>
   <tr>
@@ -472,7 +484,7 @@ The following quests do not start in any town.
     <td>Lunala</td>
     <td>227 171 166</td>
     <td>75</td>
-    <td>None</td>
+    <td>-"Will of Many" Completion</td>
     <td>Hunt down the force of mind, the voice in Ner-Gal awaits.</td>
   </tr>
   <tr>
@@ -496,7 +508,7 @@ The following quests do not start in any town.
     <td>Zapdos</td>
     <td>-47 103 570</td>
     <td>80</td>
-    <td>None</td>
+    <td>-”The Monarch’s Labyrinth” Completion</td>
     <td>Displaced by change, it still seeks power. Chase the Lightning, rage grows by the hour.</td>
   </tr>
   <tr>
@@ -504,7 +516,9 @@ The following quests do not start in any town.
     <td>Giratina</td>
     <td>655 127 -1152</td>
     <td>140</td>
-    <td>None</td>
+    <td>-”Fallen But Not Forgotten” Completion
+-”The Monarch’s Labyrinth” Completion
+</td>
     <td>As usual, arcane happenings have been sighted in Skadi. Perhaps you should go there and see what the problem is this time.</td>
   </tr>
   <tr>
@@ -512,7 +526,9 @@ The following quests do not start in any town.
     <td>Deoxys</td>
     <td>109 102 -609</td>
     <td>140</td>
-    <td>None</td>
+    <td>-”Fallen But Not Forgotten” Completion
+-”The Sunbrite Conspiracy” Completion
+</td>
     <td>As thanks for stopping the corruption of Walter, the Redleaf family have invited you over to their house in Ione. You should visit them.</td>
   </tr>
   <tr>
@@ -520,7 +536,7 @@ The following quests do not start in any town.
     <td>Latias / Latios</td>
     <td>138 113 1078</td>
     <td>130</td>
-    <td>None</td>
+    <td>-"As the Ground Quakes" Completion</td>
     <td>After besting Groudon, there are people who have found out about your triumphs. In Highrift, there are people looking for your type of expertise.</td>
   </tr>
   <tr>
@@ -528,7 +544,11 @@ The following quests do not start in any town.
     <td>Articuno</td>
     <td>399 73 -862</td>
     <td>60</td>
-    <td>None</td>
+    <td>-”Heartfelt Gift” Completion
+-”Winged Nightmare” Completion
+-”Pickaxe for a Miner” Completion
+-”Avenging Flames” Completion
+</td>
     <td>The windmill seldom turns, with blades all frozen. Lush land, forever bound in ice, leaves souls shattered and broken. The Jungle is gone, its green terrain stolen, the bird of frost will bow to the one who is chosen.</td>
   </tr>
   <tr>
@@ -536,7 +556,9 @@ The following quests do not start in any town.
     <td>Manaphy</td>
     <td>-74 105 461</td>
     <td>75</td>
-    <td>None</td>
+    <td>-"A Gold Experience" Completion
+-"A Soul for a Soul" Completion
+</td>
     <td>All of a sudden, ocean life near Tesla has started dying out. The Lux Association sends out a desperate cry for help- any experienced divers need apply.</td>
   </tr>
   <tr>
@@ -552,7 +574,9 @@ The following quests do not start in any town.
     <td>Terrakion</td>
     <td>151 63 1090</td>
     <td>175</td>
-    <td>None</td>
+    <td>-”Fallen Warriors” Completed
+-”Fallen Warriors Hidden” Completed
+</td>
     <td>Solve Rylos's riddle about Terrakion in the Arvandorium Library.</td>
   </tr>
   <tr>
@@ -560,7 +584,9 @@ The following quests do not start in any town.
     <td>Keldeo</td>
     <td>979 62 -143</td>
     <td>140</td>
-    <td>None</td>
+    <td>-”Fallen Warriors” Completed
+-”Fallen Warriors Hidden” Completed
+</td>
     <td>Solve Rylos's riddle about Keldeo in the Arvandorium Library.</td>
   </tr>
   <tr>
@@ -568,7 +594,9 @@ The following quests do not start in any town.
     <td>Virizion</td>
     <td>843 55 741</td>
     <td>175</td>
-    <td>None</td>
+    <td>-”Fallen Warriors” Completed
+-”Fallen Warriors Hidden” Completed
+</td>
     <td>Solve Rylos's riddle about Virizion in the Arvandorium Library.</td>
   </tr>
   <tr>
@@ -576,7 +604,7 @@ The following quests do not start in any town.
     <td>Uxie</td>
     <td>-588 112 -764</td>
     <td>150</td>
-    <td>None</td>
+    <td>-“For the Greater Good” Completion</td>
     <td>Uncover Gisei's secrets, theres more than meets the eye.</td>
 </table> 
 </p>
