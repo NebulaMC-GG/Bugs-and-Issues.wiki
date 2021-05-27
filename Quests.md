@@ -6,7 +6,62 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 ### Nyr
 <details> 
   <summary>Thesee quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
-   <p>| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
+   <p>
+ <table>
+  <tr>
+    <th>Quest</th>
+    <th>Starting NPC</th>
+    <th>Starting Location</th>
+    <th>Required Quest Points</th>
+    <th>Requirements</th>
+  </tr>
+  <tr>
+    <td>An Uplifting Experience</td>
+    <td>Kathrine</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>Bright New Day</td>
+    <td>Paul Dickens</td>
+    <td>-153 68 -246</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>An Uplifting Experience</td>
+    <td>Kathrine</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>An Uplifting Experience</td>
+    <td>Kathrine</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>An Uplifting Experience</td>
+    <td>Kathrine</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+  <tr>
+    <td>An Uplifting Experience</td>
+    <td>Kathrine</td>
+    <td>-185 63 -358</td>
+    <td>0</td>
+    <td>None</td>
+  </tr>
+</table> 
+</p>
+   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
+</details>
+| **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |An Uplifting Experience|Kathrine|-185 63 -358|0|None|
 |Bright New Day|Paul Dickens|-153 68 -246|0|None|
@@ -18,9 +73,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
 |The Pirate's Treasure|Donald|-274 67 -307|0|None|
 |The Woodworker|Lumberjack Noah|-206 66 -183|0|None|
 |Trainers Way of Life|Professor Ras|-124 95 -303|0|None|
-|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|</p>
-   <a href="https://docs.microsoft.com/en-us/dotnet/api/system.idisposable?view=net-5.0">IDisposable</a>
-</details>
+|Under The Sea|Donald|-274 67 -307|15|Completed The Pirate's Treasure|
 
 ***
 
