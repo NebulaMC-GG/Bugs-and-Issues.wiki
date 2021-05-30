@@ -312,9 +312,7 @@ The following quests do not start in any town.
     <td>Phione</td>
     <td>-273 68 -310</td>
     <td>15</td>
-    <td>-"Choosing Wisely" Completion
-
--"Under the Sea" Completion
+    <td>-"Under the Sea" Completion
 </td>
     <td>Trouble arises in Nyr as an ocean spirit seems to be wreaking havoc. Can you get to the bottom of the cause?</td>
   </tr>
