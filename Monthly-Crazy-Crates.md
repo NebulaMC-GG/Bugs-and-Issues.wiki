@@ -13,3 +13,6 @@ Monthly Crazy Pokémon can be found below.
 * [October 2020](https://pokepast.es/8d73d64bd8767a62)
 * [February 2021](https://pokepast.es/e9948d427cc997c1)
 * [March 2021](https://pokepast.es/84ad84e70ee928ee)
+* [April 2021]()
+* [May 2021](https://pokepast.es/21bc7fe3333c896f)
+* [June 2021](https://pokepast.es/8e72b3ac10a20bf5)
