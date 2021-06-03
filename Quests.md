@@ -83,7 +83,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>Lumberjack Noah</td>
     <td>-206 66 -183</td>
     <td>1</td>
-    <td>The Woodworker</td>
+    <td>Completed "The Woodworker"</td>
   </tr>
   <tr>
     <td>Trainers Way of Life</td>
