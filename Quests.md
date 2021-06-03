@@ -79,6 +79,13 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>None</td>
   </tr>
   <tr>
+    <td>Home for Pidgey</td>
+    <td>Lumberjack Noah</td>
+    <td>-206 66 -183</td>
+    <td>1</td>
+    <td>The Woodworker</td>
+  </tr>
+  <tr>
     <td>Trainers Way of Life</td>
     <td>Professor Ras</td>
     <td>-124 95 -303</td>
