@@ -196,8 +196,7 @@ The following quests start in or around Arvandor.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |A Noxious Request|Nurse Kimberly|906 78 662|35|None|
 |Baker's Dozen|Richard|834 72 486|35|None|
-|Fallen Warriors|Rylos|970 72 419|35|Completed "A Blank Mind"
-Completed ”For the Greater Good”|
+|Fallen Warriors|Rylos|970 72 419|35|Completed "A Blank Mind" Completed ”For the Greater Good”|
 |Lost in the Woods|Mr Mire|869 77 658|35|None|
 |Much Needed Supplies|Melfie|851 80 566|35|None|
 |The Mindless Traveler Ch3|Inspector Kenny|818 95 595|35|Completed "The Mindless Traveler Ch. 2"|
