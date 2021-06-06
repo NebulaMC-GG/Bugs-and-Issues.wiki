@@ -326,7 +326,7 @@ The following quests do not start in any town.
   <tr>
     <td>A Sparkling Mutation</td>
     <td>Diancie</td>
-    <td>-139 52 -296</td>
+    <td>-658 107 -696</td>
     <td>60</td>
     <td>-”Anniversary Surprise” Completion</td>
     <td>The friend that you have helped before requires aid once more. But where trouble brews, a change occurs and there can never be twos.</td>
