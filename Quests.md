@@ -544,7 +544,7 @@ The following quests do not start in any town.
   <tr>
     <td>The Helix Foundation</td>
     <td>Deoxys</td>
-    <td>109 102 -609</td>
+    <td>755 102 -161</td>
     <td>140</td>
     <td>-”Fallen But Not Forgotten” Completion
 
