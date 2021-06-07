@@ -166,6 +166,7 @@ The following quests start in or around Skadi.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rogue Kangaskhan|
 |Heartfelt Gift|Bale|411 70 -867|30|None|
+|Luminary of the Stars|Leo|586 130 -968|30|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|30|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|30|None|
 |That's Not My Doll|Annie|492 72 -1003|30|None|
