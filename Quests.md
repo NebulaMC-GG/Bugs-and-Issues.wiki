@@ -182,7 +182,7 @@ The following quests start in or around Ione.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Chatot Chatter|Lucia|742 83 -170|25|None|
-|Mama Megamoth|ATLAS|824 70 -45 83 -170|25|None|
+|Mama Megamoth|ATLAS|824 70 -45 83 -170|30|None|
 |Picture Perfect|Chester|763 83 -51|25|None|
 |Remember to Exorcise|Regan|770 83 -62|25|None|
 |Small Fry|Ione Sewer Worker|670 63 -87|25|None|
