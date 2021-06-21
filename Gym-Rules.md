@@ -29,7 +29,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 
 **BANNED POKEMON** 
 1. Alakazam-Mega
-2. Mega blaziken
+2. Blaziken-Mega
 3. Gengar-Mega
 4. Kangaskhan-Mega
 5. Lucario-Mega
