@@ -28,6 +28,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 8. Moody 
 
 9.Arena trap and Shadow tag
+
 10. Legacy UB movesets
 
 **BANNED POKEMON** 
