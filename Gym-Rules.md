@@ -27,6 +27,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 7. No Dynamaxing
 8. Moody 
 9. Legacy UB movesets
+
 **BANNED POKEMON** 
 1. Alakazam-Mega
 2. Blaziken-Mega
