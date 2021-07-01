@@ -26,7 +26,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
 8. Moody 
-
+9. Legacy UB movesets
 **BANNED POKEMON** 
 1. Alakazam-Mega
 2. Blaziken-Mega
