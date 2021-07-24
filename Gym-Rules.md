@@ -3,17 +3,16 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 **RULES**
 1. Players may re-fight a gym once every 12 hours, excluding Fire normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
-3. Players must show the previous gym's badge to fight the next one, and the normal badge of a gym to challenge advanced.
-4. Selling of gym badges is forbidden.
-5. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms.
-6. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
-7. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
-8. Using the bag option is banned.
-9. Z-Moves are only allowed in advanced Vanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
-10. Causing an infinite battle is banned.
-11. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
-12. Legendary Pokemon and Ultra Beasts are banned in all normal Vhanha gym fights.
-13. Players may use 1 legendary/mythical/ultra beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
+3. Selling of gym badges is forbidden.
+4. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms (excluding ace example Vanha fire level 25 for player).
+5. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
+6. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
+7. Using the bag option is banned.
+8. Z-Moves are only allowed in advanced Vanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
+9. Causing an infinite battle is banned.
+10. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
+11. Legendary Pokemon and Ultra Beasts are banned in all normal Vhanha gym fights.
+12. Players may use 1 legendary/mythical/ultra beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
