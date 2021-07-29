@@ -597,6 +597,14 @@ The following quests do not start in any town.
     <td>The E4 town is near to ruin! The mayor needs your help to deal with their impending doom!</td>
   </tr>
   <tr>
+    <td>Trojan Horse</td>
+    <td>Regieleki</td>
+    <td>730 63 29</td>
+    <td>120</td>
+    <td>None</td>
+    <td>A Fisherman named Joe needs help in Selkie, a small town just south of Ione. Time to go see what he needs!</td>
+  </tr>
+  <tr>
     <td>Warrior of Animosity</td>
     <td>Terrakion</td>
     <td>151 63 1090</td>
