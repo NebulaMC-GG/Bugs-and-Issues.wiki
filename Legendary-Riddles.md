@@ -106,6 +106,10 @@ Where beginnings start, a disaster brews. To get to the heart, question the crew
 In ruins of long past lays the monster of wars long cast. Follow the footprints of the Flute retooled, and enter Ner-gal for secrets to unfold.
 ***
 
+### Regieleki (Trojan Horse)
+An unsuspecting fishing village, the unlikely heart of digital revolution, an old friend schemes beyond the code, plotting his retribution.
+***
+
 ### Shaymin (A Pure Heart)
 A sleeping creature in the flowery woods. But back in Arvandor, they are being sold as goods.
 ***
