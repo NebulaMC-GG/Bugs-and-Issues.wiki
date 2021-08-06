@@ -24,11 +24,10 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
-8. Moody 
-
+8. Moody
 9.Arena trap and Shadow tag
-
 10. Legacy UB movesets
+11. scale shot (as it is currently bugged, increasing speed and reducing defense for every hit)
 
 **BANNED POKEMON** 
 1. Alakazam-Mega
