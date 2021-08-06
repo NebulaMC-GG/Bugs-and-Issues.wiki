@@ -27,7 +27,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 8. Moody
 9.Arena trap and Shadow tag
 10. Legacy UB movesets
-11. scale shot (as it is currently bugged, increasing speed and reducing defense for every hit)
+11. scale shot (as it is currently bugged, increasing speed and reducing defense on every hit instead of only once)
 
 **BANNED POKEMON** 
 1. Alakazam-Mega
