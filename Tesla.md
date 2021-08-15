@@ -51,7 +51,7 @@ ___
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
 |[Growlithe](https://pixelmonmod.com/wiki/index.php?title=Growlithe)|ATTACK|1|-59, 101, 453|
-|[Girafarig](https://pixelmonmod.com/wiki/index.php?title=Girafarig)|SPECIAL ATTACK|2|13, 155, 521|
+|[Girafarig](https://pixelmonmod.com/wiki/index.php?title=Girafarig)|SPECIAL ATTACK|2|-53, 103, 577|
 |[Pikachu](https://pixelmonmod.com/wiki/index.php?title=Pikachu)|SPEED|1|6, 115, 519|
 |[Raichu](https://pixelmonmod.com/wiki/index.php?title=Raichu)|SPEED|2|6, 115, 519|
 ___
