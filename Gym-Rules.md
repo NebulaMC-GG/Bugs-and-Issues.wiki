@@ -77,6 +77,8 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 45. Zamazenta
 46. Urshifu (Single strike)
 47. Eternatus
+48. Caylrex (including forms
+49. Spectrier
 
 
 **COMPETITIVE TIPS**
