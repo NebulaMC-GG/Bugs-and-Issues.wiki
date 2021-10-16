@@ -265,7 +265,6 @@ The following quests do not start in any town.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|A Gathering on Ships|Argus|90 64 -263|0|None|
 |An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Vulpe Guild, Completed Rogue Kangaskhan and The Jewel Thief|
 |Beneath the Sands|Worker Jones|-886 75 -450|7|None|
 |Cold Company|Harry|264 68 -844|25|None|
