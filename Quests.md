@@ -269,11 +269,8 @@ The following quests do not start in any town.
 |Beneath the Sands|Worker Jones|-886 75 -450|7|None|
 |Cold Company|Harry|264 68 -844|25|None|
 |Murmurs||135 70 -313||None|
-|Music under the Mountain||755 101 -637|5|Is in Erudi Guild|
-|On the Road Again|Cletus|-498 65 -477|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect||668 68 25|15|None|
-|Retracing Steps|Vulpe Scout|-350 64 -183|0|None|
 |Rogue Kangaskhan|Helen|-389 127 28|7|None|
 |Runaway Vanguard|Felix|-744 79 -1095|10|Is in Oxus Guild|
 |Secret of the Diggers|Professor Triglet|-574 69 -335|5|None|
