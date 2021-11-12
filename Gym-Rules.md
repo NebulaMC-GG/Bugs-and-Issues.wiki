@@ -25,7 +25,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
 8. Moody
-9.Arena trap and Shadow tag
+9. Arena trap and Shadow tag
 10. Legacy UB movesets
 11. scale shot (as it is currently bugged, increasing speed and reducing defense on every hit instead of only once)
 
