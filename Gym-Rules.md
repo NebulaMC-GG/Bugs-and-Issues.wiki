@@ -79,6 +79,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 47. Eternatus
 48. Caylrex (including forms
 49. Spectrier
+50. Mega-Blastoise
 
 
 **COMPETITIVE TIPS**
