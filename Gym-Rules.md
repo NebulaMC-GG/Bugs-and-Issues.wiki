@@ -3,16 +3,15 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 **RULES**
 1. Players may re-fight a gym once every 12 hours, excluding Fire normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
-3. Selling of gym badges is forbidden.
-4. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms (excluding ace example Vanha fire level 25 for player).
-5. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
-6. Mega Evolution is banned in the Vanha normal gyms and Heill's first two gyms.
-7. Using the bag option is banned.
-8. Z-Moves are only allowed in advanced Vanha and Heill gyms. Attacking Z-moves only. Kommonium Z is banned. 
-9. Causing an infinite battle is banned.
-10. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
-11. Legendary Pokemon and Ultra Beasts are banned in all normal Vhanha gym fights.
-12. Players may use 1 legendary/mythical/ultra beast on their team when fighting Vanha advanced and the 5th and 6th Heill gyms. You may use 2 in the 7th and 8th Heill gym. Please check the banned Pokemon list to see illegal Pokemon. 
+3. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms (excluding ace example Vanha fire level 25 for player).
+4. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
+5. Mega Evolution is banned in the Vanha normal gyms.
+6. Using the bag option is banned.
+7. Z-Moves are only allowed in advanced Vanha gyms. Attacking Z-moves only. Kommonium Z is banned. 
+8. Causing an infinite battle is banned.
+9. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
+10. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
+11. Players may use 1 legendary/mythical/ultra beast on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
@@ -25,7 +24,7 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
 8. Moody
-9. Arena trap and Shadow tag
+9. Arena Trap and Shadow Tag
 10. Legacy UB movesets
 
 **BANNED POKEMON** 
@@ -44,41 +43,40 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 13. Giratina
 14. Groudon
 15. Ho-Oh
-16. Hoopa-Unbound
-17. Kartana
-18. Kyogre
-19. Kyurem-Black
-20. Kyurem-White
-21. Lugia
-22. Lunala
-23. Marshadow
-24. Melmetal
-25. Mewtwo
-26. Naganadel
-27. Necrozma Dawn Wings/Dusk Mane
-28. Palkia
-29. Pheromosa
-30. Rayquaza (includes Mega)
-31. Reshiram
-32. Shaymin-Sky
-33. Solgaleo
-34. Xerneas
-35. Yveltal
-36. Zekrom
-37. Zygarde (All forms)
-38. Battle Bond Greninja
-39. Cinderace
-40. Rillaboom
-41. Galarian Darmanitan
-42. Dracovish
-43. Magearna
-44. Zacian
-45. Zamazenta
-46. Urshifu (Single strike)
-47. Eternatus
-48. Caylrex (including forms
-49. Spectrier
-50. Mega-Blastoise
+16. Kartana
+17. Kyogre
+18. Kyurem-Black
+19. Kyurem-White
+20. Lugia
+21. Lunala
+22. Marshadow
+23. Melmetal
+24. Mewtwo
+25. Naganadel
+26. Necrozma Dawn Wings/Dusk Mane
+27. Palkia
+28. Pheromosa
+29. Rayquaza (includes Mega)
+30. Reshiram
+31. Shaymin-Sky
+32. Solgaleo
+33. Xerneas
+34. Yveltal
+35. Zekrom
+36. Zygarde (All forms)
+37. Battle Bond Greninja
+38. Cinderace
+39. Rillaboom
+40. Galarian Darmanitan
+41. Dracovish
+42. Magearna
+43. Zacian
+44. Zamazenta
+45. Urshifu (Single strike)
+46. Eternatus
+47. Caylrex (including forms
+48. Spectrier
+49. Mega-Blastoise
 
 
 **COMPETITIVE TIPS**
