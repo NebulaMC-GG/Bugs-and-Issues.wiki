@@ -149,7 +149,7 @@ The following quests start in or around Kuan-Ti.
 |Man and Mankey|Tatenda|-418 77 -1262|20|None|
 |Moonlit Memories|Yora|-393 69 -1288|20|None|
 |Stardust Poachers|Samuel|-409 78 -1247|20|None|
-|The Silk Mystery|Officer Quimm|-455 83 -1235|20|None|
+|The Silk Mystery|Officer Quimm|-455 83 -1235|15|None|
 |The Mindless Traveler Ch2|Guru|-475 66 -1257|20|Completed The Mindless Traveler Ch1|
 
 ***
