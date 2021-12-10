@@ -30,20 +30,6 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>None</td>
   </tr>
   <tr>
-    <td>Choosing Wisely</td>
-    <td>Any Guild Representative</td>
-    <td>-61 73 -203</td>
-    <td>0</td>
-    <td>Complete A Gathering on Ships, Pick Your Potion, and Retracing Steps</td>
-  </tr>
-  <tr>
-    <td>Flight of the Light Brigade</td>
-    <td>Coraline Tennyson</td>
-    <td>-139 52 -296</td>
-    <td>30</td>
-    <td>Be in the Vulpe Guild</td>
-  </tr>
-  <tr>
     <td>Help at the Pokecenter</td>
     <td>Jess</td>
     <td>-28 76 -271</td>
@@ -67,7 +53,7 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
   <tr>
     <td>The Pirate's Treasure</td>
     <td>Donald</td>
-    <td>-274 67 -307</td>
+    <td>-274 -311 68</td>
     <td>0</td>
     <td>None</td>
   </tr>
@@ -88,14 +74,14 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
   <tr>
     <td>Trainers Way of Life</td>
     <td>Professor Ras</td>
-    <td>-124 95 -303</td>
+    <td>-132 73 -265</td>
     <td>0</td>
     <td>None</td>
   </tr>
   <tr>
     <td>Under The Sea</td>
     <td>Donald</td>
-    <td>-274 67 -307</td>
+    <td>-274 -311 68</td>
     <td>15</td>
     <td>Completed The Pirate's Treasure</td>
   </tr>
@@ -114,10 +100,10 @@ The following quests start in or around Agni.
 |Icy Delights|Paul|-597 39 -57|7|None|
 |Just Keep Smithing|Marek|-568 39 -107|7|None|
 |The Cheery Trainer|Grace|-570 43 -162|7|None|
-|The Jewel Thief|Audrey|-578 46 -150|7|None|
+|The Jewel Thief|Audrey|-578 45 -150|7|None|
 |The Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
 |The Sand Must Flow|Storekeeper Justin|-561 42 -125|7|None|
-|The Way of the Gym|Admiral the Pleb|-628 44 -202|0|None|
+|The Way of the Gym|"Gym Master" Dough|-626 45 -198|0|None|
 
 ***
 
