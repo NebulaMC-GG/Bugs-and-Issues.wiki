@@ -122,6 +122,7 @@ The following quests start in or around Nogrod.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Anniversary Surprise|Bernard|-658 107 -695|15|None|
 |Bothersome Boldore|Head Miner|-785 44 -701|15|None|
+|Bugs in the System|Sparky|-785 61 -680|10|Bothersome Boldore|
 |Bump in the Night|Jaul the hunter|-683 76 -703|15|None|
 |Minertech5000|Salesman Joran|-722 75 -693|15|None|
 |New in Town|Dmitry|-647 118 -710|15|None|
