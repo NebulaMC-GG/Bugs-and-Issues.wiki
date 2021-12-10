@@ -37,10 +37,25 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>None</td>
   </tr>
   <tr>
+    <td>Home for Pidgey</td>
+    <td>Lumberjack Noah</td>
+    <td>-206 66 -183</td>
+    <td>1</td>
+    <td>Completed "The Woodworker"</td>
+  </tr>
+  <tr>
     <td>Murkrow Invasion</td>
     <td>Gregor Shostakovitch</td>
     <td>-112 65 -364</td>
     <td>0</td>
+    <td>None</td>
+
+</tr>
+  <tr>
+    <td>Pick Your Potion</td>
+    <td>Gwydion</td>
+    <td>-88 67 -295</td>
+    <td>10</td>
     <td>None</td>
   </tr>
   <tr>
@@ -63,13 +78,6 @@ Below are _most_ of the quests on Terra. Some quests require pre-reqs before doi
     <td>-206 66 -183</td>
     <td>0</td>
     <td>None</td>
-  </tr>
-  <tr>
-    <td>Home for Pidgey</td>
-    <td>Lumberjack Noah</td>
-    <td>-206 66 -183</td>
-    <td>1</td>
-    <td>Completed "The Woodworker"</td>
   </tr>
   <tr>
     <td>Trainers Way of Life</td>
@@ -101,7 +109,7 @@ The following quests start in or around Agni.
 |Just Keep Smithing|Marek|-568 39 -107|7|None|
 |The Cheery Trainer|Grace|-570 43 -162|7|None|
 |The Jewel Thief|Audrey|-578 45 -150|7|None|
-|The Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
+|Mindless Traveler Ch1|Adam|-552 48 -48|7|None|
 |The Sand Must Flow|Storekeeper Justin|-561 42 -125|7|None|
 |The Way of the Gym|"Gym Master" Dough|-626 45 -198|0|None|
 
@@ -230,7 +238,7 @@ The following quests start in or around Bastion.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
-|Iron Maiden|Jean-Claude|-22 98 -68|0|None|
+|Iron Maiden|Jean-Claude|-22 98 -68|10|None|
 |War Effort|Captain Angin|-19 116 -57|0|None|
 |Witch Hunt|Ranger John|-80 94 -36|5|None|
 
