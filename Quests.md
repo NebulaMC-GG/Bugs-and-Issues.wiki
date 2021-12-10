@@ -239,7 +239,7 @@ The following quests start in or around Bastion.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Iron Maiden|Jean-Claude|-22 98 -68|10|None|
-|War Effort|Captain Angin|-19 116 -57|0|None|
+|War Effort|Captain Angin|-19 116 -57|15|None|
 |Witch Hunt|Ranger John|-80 94 -36|5|None|
 
 ***
@@ -309,7 +309,7 @@ The following quests do not start in any town.
   <tr>
     <td>A Soul for a Soul</td>
     <td>Phione</td>
-    <td>-273 68 -310</td>
+    <td>-275 68 -309</td>
     <td>15</td>
     <td>-"Under the Sea" Completion
 </td>
