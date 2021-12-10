@@ -238,6 +238,7 @@ The following quests start in or around Bastion.
 
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
+|Earning your Wings|Guard Rob|-32 83 -60|15|None|
 |Iron Maiden|Jean-Claude|-22 98 -68|10|None|
 |War Effort|Captain Angin|-19 116 -57|15|None|
 |Witch Hunt|Ranger John|-80 94 -36|5|None|
