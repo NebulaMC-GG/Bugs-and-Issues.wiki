@@ -239,6 +239,7 @@ The following quests start in or around Bastion.
 | **Quest**            | **Starting NPC** | **Starting Location** | **Required Quest Points**| **Requirements** |
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Earning your Wings|Guard Rob|-32 83 -60|15|None|
+|Establishing a Foothold|Flight Master Helen|-77 83 -29|15|Lay of the Land + Supply Lines|
 |Iron Maiden|Jean-Claude|-22 98 -68|10|None|
 |Lay of the Land|Flight Master Helen|-77 83 -29|15|Earning your Wings|
 |Supply Lines|Deckhand Dillion|-68 83 -24|15|Earning your Wings|
