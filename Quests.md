@@ -161,7 +161,7 @@ The following quests start in or around Skadi.
 |:--------------------:|:----------------:|:---------------------:|:------------------------:|:-------------------:|
 |Avalanche|Ursaring Grylls|513 84 -1035|25|Completed Rogue Kangaskhan|
 |Heartfelt Gift|Bale|411 70 -867|30|None|
-|Luminary of the Stars|Leo|586 130 -968|30|None|
+|Luminary of the Stars|Leo|586 130 -968|20|None|
 |Pickaxe for Miner|Maddox the miner|425 81 -964|30|None|
 |Sunken Heirloom|Gabby Littleway|423 69 -910|30|None|
 |That's Not My Doll|Annie|492 72 -1003|30|None|
@@ -245,7 +245,7 @@ The following quests start in or around Bastion.
 |Lay of the Land|Flight Master Helen|-77 83 -29|15|Earning your Wings|
 |Supply Lines|Deckhand Dillion|-68 83 -24|15|Earning your Wings|
 |War Effort|Captain Angin|-19 116 -57|15|None|
-|Witch Hunt|Ranger John|-80 94 -36|5|None|
+|Witch Hunt|Ranger John|-80 94 -36|15|None|
 
 ***
 
@@ -267,7 +267,7 @@ The following quests do not start in any town.
 |An Unexpected Delivery|Mr. Spuds|-601 18 55|5|Is in Vulpe Guild, Completed Rogue Kangaskhan and The Jewel Thief|
 |Beneath the Sands|Worker Jones|-886 75 -450|7|None|
 |Cold Company|Harry|264 68 -844|25|None|
-|Murmurs||135 70 -313||None|
+|Murmurs||135 70 -313|15|None|
 |Pikachu House|Pika Girl|-450 76 -779|10|None|
 |Practice Makes Perfect||668 68 25|15|None|
 |Rogue Kangaskhan|Helen|-389 127 28|7|None|
