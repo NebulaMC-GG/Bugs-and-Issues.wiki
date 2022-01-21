@@ -48,10 +48,6 @@ ___
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Marill](https://pixelmonmod.com/wiki/index.php?title=Marill)|HEALTH POINT|2|734, 64, -138|
-|[Tentacool](https://pixelmonmod.com/wiki/index.php?title=Tentacool)|SPECIAL DEFENSE|1|823, 60, -84|
-|[Lotad](https://pixelmonmod.com/wiki/index.php?title=Lotad)|SPECIAL DEFENSE|1|794, 60, -144|
-|[Poliwag](https://pixelmonmod.com/wiki/index.php?title=Poliwag)|SPEED|1|778, 64, -111|
 ___
 ## Economy
 
