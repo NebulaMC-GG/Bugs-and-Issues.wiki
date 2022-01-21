@@ -57,10 +57,6 @@ ___
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Paras](https://pixelmonmod.com/wiki/index.php?title=Paras)|ATTACK|1|984, 70, 503|
-|[Morelull](https://pixelmonmod.com/wiki/index.php?title=Morelull)|SPECIAL DEFENSE|1|984, 70, 503|
-|[Ledian](https://pixelmonmod.com/wiki/index.php?title=Ledian)|SPECIAL DEFENSE|2|932, 69, 519|
-|[Jigglypuff](https://pixelmonmod.com/wiki/index.php?title=Jigglypuff)|HP|2|871, 68, 660|
 |[Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta)|SPEED|1|984, 70, 503|
 ___
 
