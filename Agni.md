@@ -36,9 +36,6 @@ These will not be the only wild Pokémon you will see in Agni, but the following
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Oricorio](https://pixelmonmod.com/wiki/Oricorio)|SPECIAL ATTACK|2|-605, 37, -154|
-|[Basculin](https://pixelmonmod.com/wiki/index.php?title=Basculin)|SPEED|2|-609, 29, -97|
-|[Hippopotas](https://pixelmonmod.com/wiki/index.php?title=Hippopotas)|DEFENSE|1|-650, 38, -121|
 |[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1|-631, 36, -39|
 |[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1|-585, 36, -105|
 |[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1|-564, 47, -40|
