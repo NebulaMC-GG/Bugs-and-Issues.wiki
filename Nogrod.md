@@ -50,27 +50,13 @@ ___
 ### Pokémon Spawning
 These will not be the only wild pokémon you will see in Nogrod, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of.
 
-On the surface you can expect to encounter the following pokémon:
-
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
-|[Solrock](https://pixelmonmod.com/wiki/index.php?title=Solrock)|ATTACK|2||
-|[Sentret](https://pixelmonmod.com/wiki/index.php?title=Sentret)|ATTACK|1||
-
 If you venture into the mine shafts beneath the city you will find more pokémon. The mines can be accessed from the cave side of the city. The following pokémon inhabit the mines:
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
 |[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1|-784, 43, -705|
 |[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2|-784, 43, -705|
-|[Elekid](https://pixelmonmod.com/wiki/index.php?title=Elekid)|SPEED|1|-708, 118, -704|
-|[Whismur](https://pixelmonmod.com/wiki/index.php?title=Whismur)|HEALTH POINT|1|-756, 35, -744|
-|[Tynamo](https://pixelmonmod.com/wiki/index.php?title=Tynamo)|SPEED|1|-750, 78, -714|
-|[Lunatone](https://pixelmonmod.com/wiki/index.php?title=Lunatone)|SPECIAL ATTACK|2|-768, 66, -706|
-|[Larvitar](https://pixelmonmod.com/wiki/index.php?title=Larvitar)|ATTACK|1|-786, 31, -755|
 |[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
-|[Diglett](https://pixelmonmod.com/wiki/index.php?title=Diglett)|SPEED|1|-763, 44, -697|
-|[Metapod](https://pixelmonmod.com/wiki/index.php?title=Metapod)|DEFENSE|2|-667, 79, -769|
 ___
 
 ## Economy
