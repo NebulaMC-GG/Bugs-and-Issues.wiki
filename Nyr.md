@@ -29,9 +29,6 @@ The Move Relearner will also charge one (1) Mind Badge per move taught. These ca
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
 |[Slowpoke](https://pixelmonmod.com/wiki/index.php?title=Slowpoke)|HEALTH POINT|1|-156, 63, -231|
-|[Yanma](https://pixelmonmod.com/wiki/index.php?title=Yanma)|SPEED|1|-108, 70, -272|
-|[Caterpie](https://pixelmonmod.com/wiki/index.php?title=Caterpie)|HEALTH POINT|1|-162, 69, -263|
-|[Weedle](https://pixelmonmod.com/wiki/index.php?title=Weedle)|SPEED|1|-162, 69, -263|
 |[Murkrow](https://pixelmonmod.com/wiki/index.php?title=Murkrow)|SPEED|1|-110, 66, -362|
 
 ***
