@@ -64,10 +64,6 @@ ___
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Persian](https://pixelmonmod.com/wiki/index.php?title=Persian)|SPEED EV|2|240, 65, 1042|
-|[Herdier](https://pixelmonmod.com/wiki/index.php?title=Herdier)|ATTACK EV|2|142, 81, 991|
-|[Togetic](https://pixelmonmod.com/wiki/index.php?title=Togetic)|SPECIAL DEFENSE EV|2|112, 110, 1054|
-|[Pineco](https://pixelmonmod.com/wiki/index.php?title=Pineco)|DEFENSE EV|1|181, 95, 1097|
 ___
 
 ## Economy
