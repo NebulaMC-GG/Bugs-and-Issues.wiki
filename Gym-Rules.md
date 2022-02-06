@@ -82,12 +82,12 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 **COMPETITIVE TIPS**
 
 You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
-1. HP - 
-2. Attack - 
-3. Defence - 
-4. Special Attack - 
+1. HP - Slowpoke - (-156, 63, -231)
+2. Attack - Swinub - (467, 92, -1084)
+3. Defence - Lairon - (-784, 43, -705)
+4. Special Attack - Golduck - (-297, 62, -1235)
 5. Special Defence - 
-6. Speed - 
+6. Speed - Raichu - (6, 115, 519)
 
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
 
