@@ -3,6 +3,8 @@ One of the unique features on Terra is our quests! To make the map more interact
 
 Below are _most_ of the quests on Terra. Some quests require pre-reqs before doing them. Quests in _italics_ are legendary quests!
 
+**Legendary Quest locations are at the bottom of the page! View at your own risk!**
+
 ### Nyr
 <details> 
   <summary>These quests start in or around Nyr, spawnpoint of the Vanha region.</summary>
