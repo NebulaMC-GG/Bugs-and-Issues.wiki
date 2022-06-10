@@ -80,7 +80,6 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 50. All Legends Of Arceus Evolution's  
 
 **Competitive Tips**
-***
 
 
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
