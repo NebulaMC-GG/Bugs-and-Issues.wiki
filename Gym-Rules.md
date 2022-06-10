@@ -1,4 +1,4 @@
-Welcome to the Oblique gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
+Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
 1. Players may re-fight a gym once every 12 hours, excluding Fire normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
@@ -77,17 +77,11 @@ Welcome to the Oblique gyms! The gyms here are meant to be an introduction to co
 47. Caylrex (including forms
 48. Spectrier
 49. Mega-Blastoise
+50. All Legends Of Arceus Evolution's  
 
+**Competitive Tips**
+***
 
-**COMPETITIVE TIPS**
-
-You should EV train all your Pokemon. EV training can be summed up as defeating a specific Pokemon to raise a certain stat of your Pokemon. Pokemon that are easy to find include
-1. HP - Slowpoke - (-156, 63, -231)
-2. Attack - Swinub - (467, 92, -1084)
-3. Defence - Lairon - (-784, 43, -705)
-4. Special Attack - Golduck - (-297, 62, -1235)
-5. Special Defence - 
-6. Speed - Raichu - (6, 115, 519)
 
 You can check your EVs by using /evs followed by the slot number. 255 is the maximum number of EVs you can put into a specific stat with every 4EVs raising the stat by 1 point (This assumes the Pokemon is level 100)
 
