@@ -1,7 +1,7 @@
 # Quests
-One of the unique features on Terra is our quests! To make the map more interactive, we've added LOTS of NPCs around the map with quests for our players to do. Whether it's stopping Team Rocket or just helping people with their problems, quests are what make Oblique stand out from the rest! Best of all, you are rewarded after completing a quest. Prizes include cash, quest points, items, and sometimes Pokemon! Legendary quests give a textured legend from the quest!
+One of the unique features on NebulaMC is our quests (when they go live)! To make the map more interactive, we've added LOTS of NPCs around the map with quests for our players to do. Whether it's stopping Team Rocket or just helping people with their problems, quests are what make NebulaMC stand out from the rest! Best of all, you are rewarded after completing a quest. Prizes include cash, quest points, items, and sometimes Pokemon! Legendary quests give a textured legend from the quest!
 
-Below are _most_ of the quests on Terra. Some quests require pre-reqs before doing them. Quests in _italics_ are legendary quests!
+Below are _most_ of the quests, some require pre-reqs before doing them. Quests in _italics_ are legendary quests!
 
 **Legendary Quest locations are at the bottom of the page! View at your own risk!**
 
