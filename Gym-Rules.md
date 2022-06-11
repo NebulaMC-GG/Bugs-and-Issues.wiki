@@ -28,7 +28,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 10. Legacy UB movesets
 
 **BANNED POKEMON** 
-1. Alakazam-Mega
+1. Ursaluna
 2. Blaziken-Mega
 3. Gengar-Mega
 4. Kangaskhan-Mega
@@ -76,8 +76,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 46. Eternatus
 47. Caylrex (including forms
 48. Spectrier
-49. Mega-Blastoise
-50. All Legends Of Arceus Evolution's  
+49. Mega-Blastoise 
 
 **Competitive Tips**
 
