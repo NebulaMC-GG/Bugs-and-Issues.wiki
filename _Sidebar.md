@@ -1,7 +1,6 @@
 ## Oblique
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
-* [**Guilds**](https://github.com/ObliqueNET/Terra/wiki/Guilds)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
 * [**Monthly Crazy Crates**](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
