@@ -7,7 +7,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 4. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
 5. Mega Evolution is banned in the Vanha normal gyms.
 6. Using the bag option is banned.
-7. Z-Moves are only allowed in advanced Vanha gyms. Attacking Z-moves only. Kommonium Z is banned. 
+7. Z-Moves are only allowed in advanced Vanha gyms. Kommonium Z is banned. 
 8. Causing an infinite battle is banned.
 9. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 10. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
