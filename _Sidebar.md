@@ -1,4 +1,4 @@
-## Oblique
+## Nebula
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
