@@ -1,1 +1,1 @@
-Oblique Network - play.obliquemc.net @Miasku
+NebulaMC Network - play.nebulamc.gg @Mirascen
