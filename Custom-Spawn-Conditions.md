@@ -2,7 +2,7 @@ _Nebula has made numerous changes to spawn conditions for balancing reasons. In 
 
 ***
 **Better Spawner Biome Categories**
-_Some pokémon on Nebula use entire biome categories in their spawning. You will see some of these categories in the spawn conditions below. A link to the categories and the biomes They include is here:
+_Some pokémon on Nebula use entire biome categories in their spawning. You will see some of these categories in the spawn conditions below. A link to the categories and the biomes They include is here: [Better Spawner Categories](https://github.com/NebulaMC-GG/Support/wiki/Better-Spawner-Categories)
 **Regular Pokémon (A-Z)**.)_
 > **BOLDORE**
 > * Spawns on: Land / Underground Y level <70
