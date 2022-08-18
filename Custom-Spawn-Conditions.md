@@ -96,14 +96,14 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 7.5
 
-> **SHELLOS EAST _(CUSTOM NEBULA)_**
+> **SHELLOS EAST _(CUSTOM NEBULA POKEMON)_**
 > * Spawns on: Land
 > * Biome: **Beaches** / Warm Ocean / Lukewarm Ocean
 > * Time: Dawn / Day
 > * Weather: All
 > * Rarity: 100.0
 
-> **SHELLOS WEST _(CUSTOM NEBULA)_**
+> **SHELLOS WEST _(CUSTOM NEBULA POKEMON)_**
 > * Spawns on: Land
 > * Biome: **Beaches** / Warm Ocean / Lukewarm Ocean
 > * Time: Dusk / Night
