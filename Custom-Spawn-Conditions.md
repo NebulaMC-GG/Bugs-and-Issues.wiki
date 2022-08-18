@@ -14,6 +14,6 @@ _**Regular Pokémon (A-Z)**_
 
 > **CRYOGONAL**
 > * Spawns on: Land
-> * Biome
+> * Biome: **Freezing** / **Mountainous**
 ***
 
