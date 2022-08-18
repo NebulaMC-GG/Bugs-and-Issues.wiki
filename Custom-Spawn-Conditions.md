@@ -126,6 +126,7 @@ _**Regular Pokémon (A-Z)**_
 
 ***
 **_Due to a bug present in Pixelmon, Ultra Space is currently closed due to stability issues. As such, Ultra Beasts currently spawn in the Overworld!_**
+
 _**Ultra Beasts (A-Z)**_
 > **BLACEPHALON**
 > * Spawns on: Land
