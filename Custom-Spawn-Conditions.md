@@ -198,3 +198,45 @@ _**Ultra Beasts (A-Z)**_
 > * Weather: Rain / Storm
 > * Rarity: 0.1
 
+_**Legendary Pokémon (A-Z)**_
+> **AZELF**
+> * Spawns on: Surface Water / Land
+> * Biome: **Forests** / **Lakes**
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **CALYREX**
+> * Spawns on: Land
+> * Biome: **Freezing Forests**
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **COBALION**
+> * Spawns on: Land
+> * Biome: **Hills**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **COSMOG**
+> * Spawns on: Land
+> * Biome: Sunflower Plains
+> * Time: Dusk / Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **CRESSELIA**
+> * Spawns on: Land
+> * Biome: **Birches**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 3.0 _[Full Moon]_ / 2.5 _[Waxing Gibbous]_ / 2.0 _[First Quarter]_ / 1.5 _[Waxing Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
+
+> **DARKRAI**
+> * Spawns on: Land
+> * Biome: **Roofed**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 3.0 _[New Moon]_ / 2.5 _[WaNing Gibbous]_ / 2.0 _[Last Quarter]_ / 1.5 _[Waning Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
