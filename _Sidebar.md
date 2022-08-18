@@ -2,7 +2,7 @@
 * [**Home**](https://github.com/ObliqueNetwork/Terra/wiki)
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
-* [**Monthly Crazy Crates**](https://github.com/ObliqueNET/Terra/wiki/Monthly-Crazy-Crates)
+* [**Custom Spawn Conditions**](https://github.com/ObliqueNET/Terra/wiki/Custom-Spawn-Conditions)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 * [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Spawns)
