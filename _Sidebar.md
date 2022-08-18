@@ -3,6 +3,7 @@
 * [**Issue Tracker**](https://github.com/ObliqueNetwork/Terra/issues)
 * [**Crates**](https://github.com/ObliqueNET/Terra/wiki/Crates)
 * [**Custom Spawn Conditions**](https://github.com/ObliqueNET/Terra/wiki/Custom-Spawn-Conditions)
+* [**Better Spawner Categories**](https://github.com/NebulaMC-GG/Support/wiki/Better-Spawner-Categories)
 * [**Quests**](https://github.com/ObliqueNET/Terra/wiki/Quests)
 * [**Legendary Riddles**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Riddles)
 * [**Legendary Spawns**](https://github.com/ObliqueNET/Terra/wiki/Legendary-Spawns)
