@@ -125,3 +125,75 @@ _**Regular Pokémon (A-Z)**_
 > * Rarity: 10.0 _[New Moon]_ / 5.0 _[Waning Crescent & Waxing Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
 
 ***
+
+_**Ultra Beasts (A-Z)**_
+> **BLACEPHALON**
+> * Spawns on: Land
+> * Biome: **Flowery**
+> * Time: Dawn / Morning
+> * Weather: Sunny
+> * Rarity: 0.1
+
+> **BUZZWOLE**
+> * Spawns on: Treetop
+> * Biome: **Jungles**
+> * Time: Afternoon / Dusk
+> * Weather: Sunny
+> * Rarity: 0.1
+
+> **CELESTEELA**
+> * Spawns on: Land
+> * Biome: **Savannas**
+> * Time: Day
+> * Weather: All
+> * Rarity: 0.1
+
+> **GUZZLORD**
+> * Spawns on: Land
+> * Biome: **Mesas**
+> * Time: Night
+> * Weather: All
+> * Rarity: 0.1
+
+> **KARTANA**
+> * Spawns on: Treetop
+> * Biome: **Forests**
+> * Time: Dawn / Dusk
+> * Weather: Sunny
+> * Rarity: 0.1
+
+> **NIHILEGO**
+> * Spawns on: Seafloor
+> * Biome: Deep Ocean / Deep Cold Ocean
+> * Time: Night
+> * Weather: All
+> * Rarity: 0.1
+
+> **PHEROMOSA**
+> * Spawns on: Treetop
+> * Biome: **Arid**
+> * Time: Day
+> * Weather: Sunny
+> * Rarity: 0.1
+
+> **POIPOLE**
+> * Spawns on: Land
+> * Biome: **Swamps**
+> * Time: Night
+> * Weather: All
+> * Rarity: 0.1
+
+> **STAKATAKA**
+> * Spawns on: Land
+> * Biome: **Mountainous**
+> * Time: Dusk / Night
+> * Weather: All
+> * Rarity: 0.1
+
+> **XURKITREE**
+> * Spawns on: Land
+> * Biome: **Birches**
+> * Time: Night / Dawn
+> * Weather: Rain / Storm
+> * Rarity: 0.1
+
