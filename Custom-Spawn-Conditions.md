@@ -467,7 +467,7 @@ _**Legendary Pokémon (A-Z)**_
 
 > **REGIGIGAS**
 > * Spawns on: Underground (Any Y Level)
-> * Biome: **savannas**
+> * Biome: **Savannas**
 > * Time: Afternoon / Dusk
 > * Weather: All
 > * Legendary Rarity: 2.5
