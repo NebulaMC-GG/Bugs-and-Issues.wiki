@@ -240,3 +240,52 @@ _**Legendary Pokémon (A-Z)**_
 > * Time: Night
 > * Weather: All
 > * Legendary Rarity: 3.0 _[New Moon]_ / 2.5 _[WaNing Gibbous]_ / 2.0 _[Last Quarter]_ / 1.5 _[Waning Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
+
+> **DEOXYS**
+> * Spawns on: Land
+> * Biome: End Highlands / Snowy Taiga Mountains
+> * Time: Morning / Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **DIANCIE**
+> * Spawns on: Underground Y level <50
+> * Biome: **Mountainous**
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 5.0
+
+> **ENAMORUS**
+> * Spawns on: Air
+> * Biome: **Flowery**
+> * Time: Dawn / Dusk
+> * Weather: All
+> * Legendary Rarity: 2.0
+
+> **ENTEI**
+> * Spawns on: Land
+> * Biome: **Mountainous**
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ETERNATUS**
+> * Spawns on: Land
+> * Biome: **Swamps** / End Barrens
+> * Time: Dawn / Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GENESECT**
+> * Spawns on: Land
+> * Biome: **Mountainous Forests**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GLASTRIER**
+> * Spawns on: Land
+> * Biome: Snowy Tundra
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
