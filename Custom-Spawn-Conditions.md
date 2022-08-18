@@ -366,3 +366,81 @@ _**Legendary Pokémon (A-Z)**_
 > * Time: Afternoon
 > * Weather: All
 > * Legendary Rarity: 2.5
+
+> **MAGEARNA**
+> * Spawns on: Indoors (Only on Birch Planks!)
+> * Biome: **Roofed**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MANAPHY**
+> * Spawns on: Water
+> * Biome: Warm Ocean / Lukewarm Ocean
+> * Time: Morning
+> * Weather: Sunny
+> * Legendary Rarity: 2.5
+
+> **MARSHADOW**
+> * Spawns on: Land
+> * Biome: **Hellish** / Badlands Plateau
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MELOETTA**
+> * Spawns on: Land
+> * Biome: **Flowery**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MELTAN**
+> * Spawns on: Land
+> * Biome: **Mountainous** / **Snowy Mountains**
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MESPRIT**
+> * Spawns on: Surface Water / Land
+> * Biome: **Birches** / **Lakes**
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MEW**
+> * Spawns on: Land
+> * Biome: Modified Jungle
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **MEWTWO**
+> * Spawns on: Land
+> * Biome: **Jungles**
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 0.5
+
+> **NECROZMA**
+> * Spawns on: Land
+> * Biome: Dark Forest
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **RAIKOU**
+> * Spawns on: Land
+> * Biome: **Savannas**
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **RAYQUAZA**
+> * Spawns on: Air
+> * Biome: **Mountainous**
+> * Time: Afternoon / Dusk
+> * Weather: All
+> * Legendary Rarity: 2.5
+
