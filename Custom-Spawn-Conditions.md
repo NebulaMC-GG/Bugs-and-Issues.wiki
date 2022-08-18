@@ -351,7 +351,7 @@ _**Legendary Pokémon (A-Z)**_
 > * Biome: Modified Wooded Badlands Plateau / Wooded Badlands Plateau / Modified Badlands Plateau
 > * Time: Dawn / Morning
 > * Weather: All
-> * Legendary Rarity: 2.0
+> * Legendary Rarity: 2.5
 
 > **LATIAS**
 > * Spawns on: Air
@@ -444,3 +444,198 @@ _**Legendary Pokémon (A-Z)**_
 > * Weather: All
 > * Legendary Rarity: 2.5
 
+> **REGICE**
+> * Spawns on: Underground (Any Y Level)
+> * Biome: **Freezing**
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **REGIDRAGO**
+> * Spawns on: Manmade Blocks (Some examples of manmade blocks are Cobblestone, Nether Bricks, Bricks, Purpur, Planks, Wool, Concrete.)
+> * Biome: **Hellish** / **Redwoods**
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **REGIELEKI**
+> * Spawns on: Manmade Blocks (Some examples of manmade blocks are Cobblestone, Nether Bricks, Bricks, Purpur, Planks, Wool, Concrete.)
+> * Biome: **End** / **Savannas**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **REGIGIGAS**
+> * Spawns on: Underground (Any Y Level)
+> * Biome: **savannas**
+> * Time: Afternoon / Dusk
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **REGIROCK**
+> * Spawns on: Underground (Any Y Level)
+> * Biome: **Mesas**
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **REGISTEEL**
+> * Spawns on: Underground (Any Y Level)
+> * Biome: **Arid**
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **RESHIRAM**
+> * Spawns on: Land
+> * Biome: Giant Tree Taiga Hills
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **SHAYMIN**
+> * Spawns on: Land
+> * Biome: **Flowery**
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **SPECTRIER**
+> * Spawns on: Land
+> * Biome: Swamp
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **SUICUNE**
+> * Spawns on: Land
+> * Biome: **Beaches**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **TAPU BULU**
+> * Spawns on: Land
+> * Biome: Jungle
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **TAPU FINI**
+> * Spawns on: Surface Water
+> * Biome: Jungle / Warm Ocean
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **TAPU KOKO**
+> * Spawns on: Land
+> * Biome: Jungle
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **TAPU LELE**
+> * Spawns on: Land
+> * Biome: Jungle
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **TERRAKION**
+> * Spawns on: Land
+> * Biome: **Hills**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **THUNDURUS**
+> * Spawns on: Air
+> * Biome: **Plains (Category)**
+> * Time: Morning
+> * Weather: Rain / Storm
+> * Legendary Rarity: 5.0
+
+> **TORNADUS**
+> * Spawns on: Air
+> * Biome: **Plains (Category)**
+> * Time: Afternoon
+> * Weather: Rain / Storm
+> * Legendary Rarity: 5.0
+
+> **TYPE:NULL**
+> * Spawns on: Land
+> * Biome: Jungle Edge
+> * Time: Dusk / Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **UXIE**
+> * Spawns on: Surface Water / Land
+> * Biome: **Roofed** / **Lakes**
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **VIRIZION**
+> * Spawns on: Land
+> * Biome: **Hills**
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **VOLCANION**
+> * Spawns on: Liquid Floor (1-tile deep water)
+> * Biome: Desert Lakes
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.0
+
+> **XERNEAS**
+> * Spawns on: Land
+> * Biome: Dark Forest
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **YVELTAL**
+> * Spawns on: Air
+> * Biome: Taiga Mountains
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ZACIAN**
+> * Spawns on: Land
+> * Biome: Forest / Birch Forest
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ZAMAZENTA**
+> * Spawns on: Land
+> * Biome: Forest / Birch Forest
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ZARUDE**
+> * Spawns on: Treetop
+> * Biome: **Jungles**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ZEKROM**
+> * Spawns on: Land
+> * Biome: Giant Tree Taiga Hills
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **ZERAORA**
+> * Spawns on: Land
+> * Biome: Shattered Savanna Plateau
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
