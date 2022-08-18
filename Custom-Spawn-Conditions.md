@@ -125,5 +125,3 @@ _**Regular Pokémon (A-Z)**_
 > * Rarity: 10.0 _[New Moon]_ / 5.0 _[Waning Crescent & Waxing Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
 
 ***
-
-***
