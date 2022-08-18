@@ -239,7 +239,7 @@ _**Legendary Pokémon (A-Z)**_
 > * Biome: **Roofed**
 > * Time: Night
 > * Weather: All
-> * Legendary Rarity: 3.0 _[New Moon]_ / 2.5 _[WaNing Gibbous]_ / 2.0 _[Last Quarter]_ / 1.5 _[Waning Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
+> * Legendary Rarity: 3.0 _[New Moon]_ / 2.5 _[Waning Gibbous]_ / 2.0 _[Last Quarter]_ / 1.5 _[Waning Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
 
 > **DEOXYS**
 > * Spawns on: Land
@@ -287,5 +287,82 @@ _**Legendary Pokémon (A-Z)**_
 > * Spawns on: Land
 > * Biome: Snowy Tundra
 > * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GROUDON**
+> * Spawns on: Land
+> * Biome: Desert Hills
+> * Time: Day
+> * Weather: Clear
+> * Legendary Rarity: 2.5
+
+> **HEATRAN**
+> * Spawns on: Underground Lava (Overworld) Y level <50 / Surface Lava (Nether)
+> * Biome: **Mesas** / Basalt Deltas
+> * Time: All
+> * Weather: All
+> * Legendary Rarity: 5.0
+
+> **HOOPA**
+> * Spawns on: Land
+> * Biome: **Arid** / Small End Islands
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **JIRACHI**
+> * Spawns on: Land
+> * Biome: Modified Gravelly Mountains
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **KELDEO**
+> * Spawns on: Land
+> * Biome: **Lakes** / River
+> * Time: Day
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **KUBFU**
+> * Spawns on: Land
+> * Biome: Bamboo Jungle / Bamboo Jungle Hills
+> * Time: Afternoon
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **KYOGRE**
+> * Spawns on: Water
+> * Biome: Deep Ocean / Deep Warm Ocean / Deep Lukewarm Ocean / Deep Cold Ocean / Deep Frozen Ocean
+> * Time: Night
+> * Weather: Rain / Storm
+> * Legendary Rarity: 2.5
+
+> **KYUREM**
+> * Spawns on: Land
+> * Biome: Ice Spikes
+> * Time: Afternoon / Dusk
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **LANDORUS**
+> * Spawns on: Air
+> * Biome: Modified Wooded Badlands Plateau / Wooded Badlands Plateau / Modified Badlands Plateau
+> * Time: Dawn / Morning
+> * Weather: All
+> * Legendary Rarity: 2.0
+
+> **LATIAS**
+> * Spawns on: Air
+> * Biome: Ocean / Warm Ocean
+> * Time: Morning
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **LATIOS**
+> * Spawns on: Air
+> * Biome: Ocean / Warm Ocean
+> * Time: Afternoon
 > * Weather: All
 > * Legendary Rarity: 2.5
