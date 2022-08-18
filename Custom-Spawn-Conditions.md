@@ -15,5 +15,17 @@ _**Regular Pokémon (A-Z)**_
 > **CRYOGONAL**
 > * Spawns on: Land
 > * Biome: **Freezing** / **Mountainous**
+> * Time: Morning
+> * Weather: Rain / Storm
+> * Rarity: 40.0
+
+> **DITTO**
+> * Spawns on: Land
+> * Biome: **Freezing Mountains**
+> * Time: All Day
+> * Weather: All
+> * Rarity: 0.5
+
 ***
 
+***
