@@ -26,6 +26,104 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 0.5
 
+> **DURALUDON**
+> * Spawns on: Land
+> * Biome: **Mountainous**
+> * Time: Day
+> * Weather: All
+> * Rarity: 6.0
+
+> **EMOLGA**
+> * Spawns on: Land / Treetop
+> * Biome: **Jungles** / **Birches**
+> * Time: Day
+> * Weather: All
+> * Rarity: 40.0
+
+> **GOOMY**
+> * Spawns on: Land
+> * Biome: **Swamps**
+> * Time: Night
+> * Weather: Rain / Storm
+> * Rarity: 90.0
+
+> **JOLTEON**
+> * Spawns on: Land
+> * Biome: **Savannas** / **Birches**
+> * Time: Night
+> * Weather: All
+> * Rarity: 0.5
+
+> **LUXIO**
+> * Spawns on: Land
+> * Biome: **Savannas** / **Birches**
+> * Time: Night
+> * Weather: All
+> * Rarity: 30.0
+
+> **LUXRAY**
+> * Spawns on: Land
+> * Biome: **Savannas** / **Birches**
+> * Time: Night
+> * Weather: All
+> * Rarity: 0.5
+
+> **MIMIKYU**
+> * Spawns on: Land
+> * Biome: **Roofed**
+> * Time: Dawn / Dusk
+> * Weather: All
+> * Rarity: 10.0
+
+> **MUDKIP**
+> * Spawns on: Land
+> * Biome: **Swamps**
+> * Time: Night
+> * Weather: Rain / Storm
+> * Rarity: 5.0
+
+> **OSHAWOTT**
+> * Spawns on: Land
+> * Biome: Beach / Stone Shore
+> * Time: Afternoon
+> * Weather: All
+> * Rarity: 10.0
+
+> **ROTOM**
+> * Spawns on: Land
+> * Biome: **Roofed**
+> * Time: Night
+> * Weather: All
+> * Rarity: 7.5
+
+> **SHELLOS EAST _(CUSTOM NEBULA)_**
+> * Spawns on: Land
+> * Biome: **Beaches** / Warm Ocean / Lukewarm Ocean
+> * Time: Dawn / Day
+> * Weather: All
+> * Rarity: 100.0
+
+> **SHELLOS WEST _(CUSTOM NEBULA)_**
+> * Spawns on: Land
+> * Biome: **Beaches** / Warm Ocean / Lukewarm Ocean
+> * Time: Dusk / Night
+> * Weather: All
+> * Rarity: 100.0
+
+> **SHINX**
+> * Spawns on: Land
+> * Biome: **Savannas** / **Birches**
+> * Time: Night
+> * Weather: All
+> * Rarity: 170.0
+
+> **SPIRITOMB**
+> * Spawns on: Land
+> * Biome: **Roofed**
+> * Time: Night
+> * Weather: All
+> * Rarity: 10.0 _[New Moon]_ / 5.0 _[Waning Crescent & Waxing Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
+
 ***
 
 ***
