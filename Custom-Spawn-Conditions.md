@@ -2,7 +2,11 @@ _Nebula has made numerous changes to spawn conditions for balancing reasons. In 
 
 ***
 **Better Spawner Biome Categories**
-_Nebula uses 'Better Spawners', which groups whole groups of Vanilla biomes into single-word categories. Below is a list of all Better Spawner categories and the biomes they group._
+_Nebula uses 'Better Spawners', which groups whole groups of Vanilla biomes into single-word categories. Below is a list of all Better Spawner categories and the biomes they group. ('+ Hills' means it includes the regular biome, plus the 'Hills' version. Meaning if 'Desert + Hills' is listed, that means Desert and Desert Hills are both included.)_
+1. **'All Forests'** 
+* Birch Forest / Dark Forest + Hills / Flower Forest / Forest / Giant Spruce Taiga + Hills / Giant Tree Taiga + Hills / Taiga + Hills / Taiga Mountains / Tall Birch Forest + Hills / Wooded Hills
+2. **'Arid'** 
+* Desert + Hills / Desert Lakes
 ***
 **Regular Pokémon (A-Z)**
 > **BOLDORE**
