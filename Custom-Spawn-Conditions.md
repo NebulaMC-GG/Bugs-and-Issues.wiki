@@ -577,6 +577,9 @@ _**Legendary Pokémon (A-Z)**_
 > * Weather: All
 > * Legendary Rarity: 2.5
 
+> **VICTINI**
+> * Event Reward
+
 > **VIRIZION**
 > * Spawns on: Land
 > * Biome: **Hills**
