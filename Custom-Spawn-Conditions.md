@@ -171,7 +171,7 @@ _**Ultra Beasts (A-Z)**_
 > * Rarity: 0.1
 
 > **PHEROMOSA**
-> * Spawns on: Treetop
+> * Spawns on: Land
 > * Biome: **Arid**
 > * Time: Day
 > * Weather: Sunny
