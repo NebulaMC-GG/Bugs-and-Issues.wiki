@@ -54,6 +54,27 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 0.5
 
+> **LOMBRE**
+> * Spawns on: Land
+> * Biome: **Swamps** / **Lakes**
+> * Time: All Day
+> * Weather: Rain / Storm
+> * Rarity: 8.0
+
+> **LOTAD**
+> * Spawns on: Land
+> * Biome: **Swamps** / **Lakes**
+> * Time: All Day
+> * Weather: Rain / Storm
+> * Rarity: 130.0
+
+> **LUDICOLO**
+> * Spawns on: Land
+> * Biome: **Swamps** / **Lakes**
+> * Time: All Day
+> * Weather: Rain / Storm
+> * Rarity: 0.5
+
 > **LUXIO**
 > * Spawns on: Land
 > * Biome: **Savannas** / **Birches**
@@ -89,6 +110,13 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 10.0
 
+> **PANPOUR**
+> * Spawns on: Treetop
+> * Biome: **Jungles**
+> * Time: All Day
+> * Weather: Rain / Storm
+> * Rarity: 30.0
+
 > **ROTOM**
 > * Spawns on: Land
 > * Biome: **Roofed**
@@ -117,12 +145,26 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 170.0
 
+> **SIMIPOUR**
+> * Spawns on: Land / Treetop
+> * Biome: **Jungles**
+> * Time: All Day
+> * Weather: Rain / Storm
+> * Rarity: 0.5
+
 > **SPIRITOMB**
 > * Spawns on: Land
 > * Biome: **Roofed**
 > * Time: Night
 > * Weather: All
 > * Rarity: 10.0 _[New Moon]_ / 5.0 _[Waning Crescent & Waxing Crescent]_ / 0.0 _[All other moons. (DOES NOT SPAWN DURING OTHER MOONS)]_
+
+> **SUDOWOODO**
+> * Spawns on: Land
+> * Biome: **Redwoods**
+> * Time: All Day
+> * Weather: Clear
+> * Rarity: 30.0
 
 ***
 **_Due to a bug present in Pixelmon, Ultra Space is currently closed due to stability issues. As such, Ultra Beasts currently spawn in the Overworld!_**
