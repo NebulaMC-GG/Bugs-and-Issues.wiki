@@ -362,7 +362,7 @@ _**Legendary Pokémon (A-Z)**_
 
 > **KELDEO**
 > * Spawns on: Land
-> * Biome: **Lakes** / River
+> * Biome: River
 > * Time: Day
 > * Weather: All
 > * Legendary Rarity: 2.5
