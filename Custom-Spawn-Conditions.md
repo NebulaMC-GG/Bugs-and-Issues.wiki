@@ -8,7 +8,7 @@ _**Regular Pokémon (A-Z)**_
 > **BOLDORE**
 > * Spawns on: Land / Underground Y level <70
 > * Biome: Shattered Savanna / Shattered Savanna Plateau / **Mesas** / Any biome Underground
-> * Time: All Day
+> * Time: All
 > * Weather: All
 > * Rarity: 8.0
 
@@ -315,6 +315,27 @@ _**Legendary Pokémon (A-Z)**_
 > * Spawns on: Land
 > * Biome: **Swamps** / End Barrens
 > * Time: Dawn / Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GALARIAN ARTICUNO**
+> * Spawns on: Land
+> * Biome: **Freezing Mountains**
+> * Time: Night
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GALARIAN MOLTRES**
+> * Spawns on: Land
+> * Biome: **Hellish**
+> * Time: All
+> * Weather: All
+> * Legendary Rarity: 2.5
+
+> **GALARIAN ZAPDOS**
+> * Spawns on: Land
+> * Biome: **Mesas**
+> * Time: Day
 > * Weather: All
 > * Legendary Rarity: 2.5
 
