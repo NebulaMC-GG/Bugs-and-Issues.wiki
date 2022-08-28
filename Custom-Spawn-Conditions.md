@@ -166,6 +166,20 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: Clear
 > * Rarity: 30.0
 
+> **SUPERNOVA SOLROCK _(CUSTOM NEBULA POKEMON)_**
+> * Spawns on: Land
+> * Biome: **Arid**
+> * Time: Day
+> * Weather: Clear
+> * Rarity: 5.0
+
+> **TIDAL LUNATONE _(CUSTOM NEBULA POKEMON)_**
+> * Spawns on: Land
+> * Biome: **Freezing**
+> * Time: Night
+> * Weather: Rain / Storm
+> * Rarity: 5.0
+
 ***
 **_Due to a bug present in Pixelmon, Ultra Space is currently closed due to stability issues. As such, Ultra Beasts currently spawn in the Overworld!_**
 
