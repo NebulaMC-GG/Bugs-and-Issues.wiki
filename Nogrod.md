@@ -52,8 +52,8 @@ These will not be the only wild pokémon you will see in Nogrod, but the followi
 
 If you venture into the mine shafts beneath the city you will find more pokémon. The mines can be accessed from the cave side of the city. The following pokémon inhabit the mines:
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
 |[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1|-784, 43, -705|
 |[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2|-784, 43, -705|
 |[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
