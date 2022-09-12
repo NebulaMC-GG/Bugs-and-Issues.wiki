@@ -37,8 +37,8 @@ ___
 ### Pokémon Spawning
 These will not be the only wild Pokémon you will see in Agni, but the following are Pokémon that have a spawner in the town or that you will otherwise see the most of. 
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
 |[Slowpoke]|HP|-607, 35, -71|
 |[Sandile]|ATTACK|-604, 37, -154|
 |[Nincada]|DEFENSE|-651, 38, -42|
