@@ -32,7 +32,7 @@ ___
 ### NPCs 
 
 #### Move Tutor
-212, 87, 1009
+117, 117, 1099
 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Price** |
