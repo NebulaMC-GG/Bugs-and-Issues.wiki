@@ -10,58 +10,49 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 ## Notable Features
 
 ### Dark Gym
-Kuan-Ti is home to the Dark type Gym, located in the north-west corner of the city. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Rock gym in Skadi.
+Kuan-Ti is home to the Dark type Gym. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Fighting gym in Skadi.
 
 Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|Dendromorph|Bluespider20|
-|lolsikinz|Doughnutchicken|
-|RudolfShmitler|Katadreme|
-|SweetEZ|lexjo|
-||__Project|
-||ZipperMan500|
-
 ### Normal Rewards (Level Limit 45)
-* Fog Badge
-* ₽9,000
-* [TR95: Throat Chop](https://pixelmonmod.com/wiki/index.php?title=Throat_Chop)
-* [Focus Sash](https://pixelmonmod.com/wiki/index.php?title=Focus_Sash)
+* Kurai Badge
+* ₽14,000
+* [TR95: Throat Chop]
+* [TR68: Nasty Plot]
+* [Destiny Knot]
+* [Everstone]
+* Regular Ability Token
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Cosmetic Crate Key
 * ₽20,000
-* Sablenite
-* [TM164: Dark Pulse](https://pixelmonmod.com/wiki/index.php?title=Dark_Pulse)
-* [Flame Orb](https://pixelmonmod.com/wiki/index.php?title=Flame_Orb)
+* Darkinium-Z
+* [TM164: Dark Pulse]
+* [TM81: Foul Play]
 
 ___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
-|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|1|-409, 77, -1256|
-|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|2|-297, 62, -1235|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
+|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|-409, 77, -1256|
+|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|-297, 62, -1235|
 ___
 
 ### NPCs 
 
 #### Move Tutor
-Kuan-Ti's move tutor is located on the top floor of a tower at the southern edge of the city, at coordinates -426, 152, -1151. This NPC charges mind badges for her services. 
+Kuan-Ti's move tutor is located at coordinates -426, 152, -1151. This NPC charges Heart Scales for their services. 
 
 #### Moves Taught
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Drain Punch|Physical|Fighting|75|100%|An energy-draining punch. The user's HP is restored by half the damage taken by the target.|3 MB|
-|Focus Punch|Physical|Fighting|150|100%|The user focuses its mind before launching a punch. This move fails if the user is hit before it is used.|1 MB|
-|Low Kick|Physical|Fighting|--|100%|A powerful low kick that makes the target fall over. The heavier the target, the greater the move's power.|2 MB|
-|Secret Sword|Special|Fighting|85|100%|The user cuts with its long horn. The odd power contained in the horn does physical damage to the target.|4 MB|
-|Superpower|Physical|Fighting|120|100%|The user attacks the target with great power. However, this also lowers the user's Attack and Defense stats.|4 MB|
-|Coaching|Status|Fighting|--|--|The user properly coaches its ally Pokémon, boosting their Attack and Defense stats.|1 MB|
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Price** |
+| ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Drain Punch|Physical|Fighting|75|100%|3 MB|
+|Drain Punch|Physical|Fighting|75|100%|3 MB|
+|Drain Punch|Physical|Fighting|75|100%|3 MB|
+|Drain Punch|Physical|Fighting|75|100%|3 MB|
 
 ***
 
