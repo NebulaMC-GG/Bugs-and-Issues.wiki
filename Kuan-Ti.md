@@ -37,47 +37,32 @@ These will not be the only wild Pokemon you will see in Kuan-Ti, but the followi
 
 |Pokémon|EV Type|Location|
 |:--------:|:-------:|:----:|
-|[Phanpy](https://pixelmonmod.com/wiki/index.php?title=Phanpy)|HEALTH POINT|-409, 77, -1256|
-|[Golduck](https://pixelmonmod.com/wiki/index.php?title=Golduck)|SPECIAL ATTACK|-297, 62, -1235|
+|Whismur|HP|-380 70 -1318|
+|Zangoose|ATTACK|-452 66 -1269|
+|Torkoal|DEFENSE|-459 -95 -1203|
+|Natu|SPECIAL ATTACK|-396 78 -1234|
+|Flabebe|SPECIAL DEFENSE|-409 77 -1255|
+|Wimpod|SPEED|-361 64 -1252|
 ___
 
 ### NPCs 
 
 #### Move Tutor
-Kuan-Ti's move tutor is located at coordinates -426, 152, -1151. This NPC charges Heart Scales for their services. 
+Kuan-Ti's move tutor is located at coordinates -430, 88, -1236. This NPC charges Heart Scales for their services. 
 
 #### Moves Taught
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Price** |
 | ------------- | ------------- | ----- | ----- | ----- | ----- |
-|Drain Punch|Physical|Fighting|75|100%|3 MB|
-|Drain Punch|Physical|Fighting|75|100%|3 MB|
-|Drain Punch|Physical|Fighting|75|100%|3 MB|
-|Drain Punch|Physical|Fighting|75|100%|3 MB|
-
-***
-
-## Economy
-
-### Kuan-ti Pokémart
-Like other towns, Kuan-ti has more than one Pokémart each with an identical stock. These shops are particularly notable for selling the Shiny Stone. This shop's specialty Poké Balls are the Premier Ball and the Safari Ball.
-
-#### Kuan-Ti's Pokemart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Safari Ball](https://pixelmonmod.com/wiki/index.php?title=Safari_Ball)| ₽100  |
-| [Premier Ball](https://pixelmonmod.com/wiki/index.php?title=Premier_Ball)| ₽50   |
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Acacia Logs|₽10|
-|   Stone Bricks|₽5|
-|   Mossy Stone Brick |₽10|
-|   Cracked Stone Brick |₽10|
-|   Chiseled Stone Brick |₽10|
-|   Bricks|₽15|
-
+|Corrosive Gas|Status|Poison|--|--|2 HS|
+|Dark Pulse|Special|Dark|80|100%|5 HS|
+|Foul Play|Physical|Dark|95|100%|5 HS|
+|Gastro Acid|Status|Poison|--|--|3 HS|
+|Gunk Shot|Physical|Poison|120|80%|6 HS|
+|Knock Off|Physical|Dark|65|100%|5 HS|
+|Lash Out|Physical|Dark|75|100%|3 HS|
+|Poison Jab|Physical|Poison|80|100%|4 HS|
+|Sludge Bomb|Special|Poison|90|100%|5 HS|
+|Snarl|Special|Dark|55|95%|3 HS|
+|Snatch|Status|Dark|--|--|3 HS|
+|Throat Chop|Physical|Dark|80|100%|4 HS|
+___
