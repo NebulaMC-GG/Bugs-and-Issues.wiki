@@ -35,7 +35,7 @@ ___
 212, 87, 1009
 
 #### Moves Taught
-| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Effect** | **Price** |
+| **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Price** |
 | ------------- | ------------- | ----- |----- |----- |------------------ |----- |
 |Bounce|Physical|Flying|85|85%|The user bounces up high, then drops on the target on the second turn. This may also leave the target with paralysis.|2 MB|
 |Defog|Status|Flying|--|--|A strong wind blows away the target's barriers such as Reflect or Light Screen. This also lowers the target's evasiveness.|3 MB|
@@ -51,71 +51,8 @@ ___
 
 ### Pokémon Spawning
 
-|Pokémon|EV Type|Amount|Location|
+|Pokémon|EV Type|Location|
 |:--------:|:-------:|:----:|:----:|
+|Castform|HP|138 106 1122|
+|Castform|HP|138 106 1122|
 ___
-
-## Economy
-
-#### Highrift's Pokémart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Heal Ball](https://pixelmonmod.com/wiki/index.php?title=Heal_Ball)| ₽100  |
-| [Luxury Ball](https://pixelmonmod.com/wiki/index.php?title=Luxury_Ball)| ₽50    |
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   White Wool|₽10|
-|   Glowstone|₽50|
-|   Bookshelves|₽40|
-|   End Stone|₽40|
-|   End Rod|₽40|
-|   Music Discs|₽500|
-
-
-#### Florist's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Allium| ₽10     |
-|Poppy| ₽10    |
-|Dandelion| ₽10    |
-|Blue Orchid| ₽10  |
-|Azure Bluet| ₽10    |
-|Red Tulip| ₽15     |
-|White Tulip| ₽10 |
-| Orange Tulip|₽10|
-| Pink Tulip|₽10|
-|   Oxeye Daisy|₽10|
-|   Lilac|₽20|
-|   Rose Bush|₽20|
-|   Peony|₽20|
-|   Mycelium|₽25|
-|   Grass Block|₽25|
-|   Podzol|₽25|
-
-
-#### Farmer's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-|Apple| ₽10     |
-|Potato| ₽10    |
-|Carrot| ₽10    |
-| Egg| ₽10  |
-| Raw Beef| ₽50    |
-|Raw Porkchop | ₽50|
-|Raw Chicken| ₽50 |
-|Hay Bale|₽50|
-
-#### Baker's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Cake| ₽150     |
-| Cookie| ₽10     |
-| Pumpkin Pie| ₽25     |
-| Bread| ₽25     |
-| Cocoa Beans|₽10|
