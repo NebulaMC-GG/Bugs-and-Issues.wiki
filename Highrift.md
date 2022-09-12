@@ -14,18 +14,22 @@ Highrift is home to the Dragon/Steel type gym, located in the giant building in 
 Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokémon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 95)
-* Legend Badge
-* ₽15,000
-* Shiny Voucher
-* [TR79: Heavy Slam](https://pixelmonmod.com/wiki/index.php?title=Heavy_Slam)
-* [Shed Shell](https://pixelmonmod.com/wiki/index.php?title=Shed_Shell)
+* Doragon Badge
+* ₽18,000
+* [TR62: Dragon Pulse]
+* [TR79: Heavy Slam]
+* [Shed Shell]
+* [Quick Claw]
+* Nature Token
+* Shiny Token
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Astral Crate Key
 * ₽20,000
-* Charizardite X
-* [TR24: Outrage](https://pixelmonmod.com/wiki/index.php?title=Outrage)
-* [Red Card](https://pixelmonmod.com/wiki/index.php?title=Red_Card)
+* Dragonium-Z
+* [TR24: Outrage]
+* [TR70: Outrage]
+* [Red Card]
 
 ___
 
