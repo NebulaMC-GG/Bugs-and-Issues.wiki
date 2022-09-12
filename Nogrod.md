@@ -49,6 +49,10 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 |Steel Roller|Steel|Physical|130|100%|4 HS|
 |Steel Roller|Steel|Physical|130|100%|4 HS|
 |Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
 Scorching Sands - 4
 Earth Power - 5
 Drill Run - 3
