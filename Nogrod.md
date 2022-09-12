@@ -15,98 +15,61 @@ Nogrod is home to the Ground type gym, located on the north wall of the large, o
 Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 35)
-* Quake Badge
-* ₽7,000
-* [TR67: Earth Power](https://pixelmonmod.com/wiki/index.php?title=Earth_Power)
-* [Assault Vest](https://pixelmonmod.com/wiki/index.php?title=Assault_Vest)
+* Jimen Badge
+* ₽12,000
+* [TM15: Dig]
+* [TR76: Stealth Rock]
+* [Assault Vest]
+* [Smooth Rock]
+* Form Modifier Token
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Megastone Crate Key
 * ₽20,000
-* Garchompite
-* [TR10: Earthquake](https://pixelmonmod.com/wiki/index.php?title=Earthquake)
-* [Rocky Helmet](https://pixelmonmod.com/wiki/index.php?title=Rocky_Helmet)
+* Groundium-Z
+* [TR10: Earthquake]
+* [TR67: Earth Power]
 
 ___
 
 ### NPCs 
 
 #### Move Tutor
-Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player mind badges as currency for his services.
+Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a small house on the bottom level of the large cave on the east side of the city. This NPC will charge the player Heart Scales as currency for his services.
 
 #### Moves Taught
-<!--images here later maybe description of each move? Fix Agni's to do so too?-->
-| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Iron Defense|Steel|Status|--|--|The user hardens its body's surface like iron, sharply raising its Defense stat.|1 MB|
-|Iron Head|Steel|Physical| 80 |100% |30% chance to cause the target to flinch|3 MB|
-|Iron Tail|Steel|Physical| 100|75% |The target is slammed with a steel-hard tail. This may also lower the target's Defense stat.|3 MB|
-|Stealth Rock|Rock|Status|--|--|The user lays a trap of levitating stones around the opposing team. The trap hurts opposing Pokémon that switch into battle.|3 MB|
-|Meteor Beam|Rock|Special|120|90%|In this two-turn attack, the user gathers space power and boosts its Sp. Atk stat, then attacks the target on the next turn.|2 MB|
-|Steel Beam|Steel|Special|140|95%|The user fires a beam of steel that it collected from its entire body. This also damages the user.|4 MB|
-|Steel Roller|Steel|Physical|130|100%|	The user attacks while destroying the terrain. This move fails when the ground hasn't turned into a terrain.|2 MB|
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Price** |
+| ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Iron Defense|Steel|Status|--|--|3 HS|
+|Iron Head|Steel|Physical|80|100%|5 HS|
+|Iron Tail|Steel|Physical|100|75%|4 HS|
+|Stealth Rock|Rock|Status|--|--|5 HS|
+|Meteor Beam|Rock|Special|120|90%|6 HS|
+|Steel Beam|Steel|Special|140|95%|5 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+|Steel Roller|Steel|Physical|130|100%|4 HS|
+Scorching Sands - 4
+Earth Power - 5
+Drill Run - 3
+Stomping Tantrum - 5
+Spikes - 4
+Bulldoze - 4
+High Horsepower - 5
+Stone Edge - 6
+Rock Slide - 5
+Flash Cannon - 5
 ___
 
 ### Pokémon Spawning
 These will not be the only wild pokémon you will see in Nogrod, but the following are pokémon that have a spawner in the town or that you will otherwise see the most of.
 
-If you venture into the mine shafts beneath the city you will find more pokémon. The mines can be accessed from the cave side of the city. The following pokémon inhabit the mines:
-
 |Pokémon|EV Type|Location|
 |:--------:|:-------:|:----:|
-|[Aron](https://pixelmonmod.com/wiki/index.php?title=Aron)|DEFENSE|1|-784, 43, -705|
-|[Lairon](https://pixelmonmod.com/wiki/index.php?title=Lairon)|DEFENSE|2|-784, 43, -705|
-|[Boldore](https://pixelmonmod.com/wiki/index.php?title=Boldore)|ATTACK/DEFENSE|1/1|-818, 40, -674|
+|Makuhita|HP|Pending|
+|Timburr|ATTACK|Pending|
+|Klink|DEFENSE|Pending|
+|Chingling|SPECIAL ATTACK|Pending|
+|Hitmonchan|SPECIAL DEFENSE|Pending|
+|Dugtrio|SPEED|Pending|
 ___
-
-## Economy
-
-
-### Nogrod Pokémart
-Nogrod has several Pokémarts dotted around its vast cave systems. Each Pokémart in Nogrod, however, has an identical selection of items. The Pokémart closest to the warp location of the city is inside a short tunnel on the west side of the city. This shop's specialty Poke'balls are the Heavy Ball and the Timer Ball.
-#### Nogrod's Pokémart Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Heavy Ball](https://pixelmonmod.com/wiki/index.php?title=Heavy_Ball)| ₽100|
-| [Timer Ball](https://pixelmonmod.com/wiki/index.php?title=Timer_Ball)| ₽200|
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Stone|₽5|
-|   Andesite|₽5|
-|   Diorite|₽5|
-|   Granite|₽5|
-|   Aluminum Ingot|₽15|
-|   Iron Ingot|₽25|
-|   Gold Ingot|₽30|
-|   Coal|₽5|
-
-### Gem Seller
-A miner has taken up residence in the surface Pokémart, selling various gems and sparkly things mined from the city.
-
-#### Gem Seller's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Ruby Block| ₽50|
-|Crystal Block| ₽50|
-|Amethyst Block| ₽50|
-| Sapphire Block| ₽50|
-| Lapis Lazuli| ₽10|
-|   Pixelmon Gems| ₽100|
-
-### Nogrod Bakery
-A small building serves as both bar and beneath the streets of Nogrod. Locals converge on this safe haven to discuss rumors and trade gossip during breaks from the mine.
-
-#### Bakery Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Cake| ₽150     |
-| Cookie| ₽10     |
-| Pumpkin Pie| ₽25     |
-| Bread| ₽25     |
-| Cocoa Beans|₽10|
