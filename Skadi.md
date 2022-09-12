@@ -38,7 +38,7 @@ ___
 ### NPCs 
 
 #### Move Tutor
-425, 79, -985
+471, 77, -1046
 
 #### Moves Offered
 | **Move** | **Type** |**P/S** | **Power** | **Accuracy** | **Price** |
