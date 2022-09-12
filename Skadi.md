@@ -8,28 +8,28 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 
 ## Notable Features
 
-### Ghost / Rock Gym
-Skadi is home to the combo Ghost and Rock type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Fog Badge from Kuan-Ti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Relic Badge, will be able to challenge the Water/Normal Gym in Ione.
+### Ghost / Fighting Gym
+Skadi is home to the combo Ghost and Fighting type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Kurai Badge from Kuan-Ti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Gosuto Badge, will be able to challenge the Water/Grass Gym in Ione.
 
-Ghost type Pokémon are weak against Dark and Ghost attacks. Rock type Pokémon are weak against Grass, Water, Fighting, Ground and Steel attacks. Keep that in mind when building a team to take on the gym.
+Ghost type Pokémon are weak against Dark and Ghost attacks. Fighting type Pokémon are weak against Psychic, Fairy, and Flying attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 65)
-* Relic Badge
-* ₽12,000
-* [TM30: Shadow Ball](https://pixelmonmod.com/wiki/index.php?title=Shadow_Ball)
-* [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
+* Gosuto Badge
+* ₽16,000
+* [TM86: Phantom Force]
+* [TM63: Drain Punch]
+* [Life Orb]
+* [Focus Sash]
+* Max Level Token
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Cosmetic Crate Key
 * ₽20,000
-* Banettite
-* [TR75: Stone Edge](https://pixelmonmod.com/wiki/index.php?title=Stone_Edge)
-* [Weakness Policy](https://pixelmonmod.com/wiki/index.php?title=Weakness_Policy)
+* Fightinium-Z
+* [TR33: Shadow Ball]
+* [TR53: Close Combat]
 
 ___
-
-### Ice Rock
-Skadi is the only known place to house an Ice Rock, needed to evolve Eevee into Glaceon. it is located on the west side of the southern lake, at coordinates 393, 78, -918.
 
 ### Enchantment Table
 Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
@@ -41,44 +41,29 @@ ___
 425, 79, -985
 
 #### Moves Offered
-| **Move** | **Type** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Foul Play|Dark|Physical|95|100%|The user turns the target's power against it. The higher the target's Attack stat, the greater the move's power.|3 MB|
-|Ice Punch|Ice|Physical|75|100%|The target is punched with an icy fist. This may also leave the target frozen.|3 MB|
-|Icy Wind|Ice|Special|55|95%|The user attacks with a gust of chilled air. This also lowers the opposing Pokémon's Speed stats.|2 MB|
-|Knock Off|Dark|Physical|65|100%|The user slaps down the target's held item, and that item can't be used in that battle. The move does more damage if the target has a held item.|4 MB|
-|Snatch|Dark|Status|--|100%|The user steals the effects of any attempts to use a healing or stat-changing move.|1 MB|
-|Spite|Ghost|Status|--|100%|The user unleashes its grudge on the move last used by the target by cutting 4 PP from it.|1 MB|
-|Throat Chop|Dark|Physical|80|100%|The user attacks the target's throat, and the resultant suffering prevents the target from using moves that emit sound for two turns.|3 MB|
-|Lash Out|Dark|Physical|75|100%|The user lashes out to vent its frustration toward the target. If its stats were lowered during the turn, the power of this move is doubled.|3 MB|
-|Triple Axel|Ice|Physical|20|90%|A consecutive three-kick attack that becomes more powerful with each successful hit.|3 MB|
-|Poltergeist|Ghost|Physical|110|90%|The user attacks the target by controlling the target's item. The move fails if the target doesn't have an item.|4 MB|
+| **Move** | **Type** |**P/S** | **Power** | **Accuracy** | **Price** |
+| ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Ice Ball|Ice|Physical|30|90%|4 HS|
+|Ice Beam|Ice|Special|95|100%|6 HS|
+|Ice Fang|Ice|Physical|65|95%|3 HS|
+|Ice Punch|Ice|Physical|75|100%|4 HS|
+|Icy Wind|Ice|Special|55|95%|3 HS|
+|Ominous Wind|Ghost|Special|110|100%|3 HS|
+|Poltergeist|Ghost|Physical|110|90%|5 HS|
+|Spite|Ghost|Status|--|100%|2 HS|
+|Shadow Claw|Ghost|Physical|70|100%|4 HS|
+|Shadow Ball|Ghost|Special|80|100%|5 HS|
+|Triple Axel|Ice|Physical|20|90%|5 HS|
 ___
 
 ### Pokémon Spawning
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
-|[Swinub](https://pixelmonmod.com/wiki/index.php?title=Swinub)|ATTACK EV|1|467, 92, -1084|
-|[Zubat](https://pixelmonmod.com/wiki/index.php?title=Zubat)|SPEED EV|1|586, 115, -1022|
-|[Golbat](https://pixelmonmod.com/wiki/index.php?title=Golbat)|SPEED EVS|2|586, 115, -1022|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
+|Lapras|HP|Pending|
+|Stantler|ATTACK|Pending|
+|Dusclops|DEFENSE/SPECIAL DEFENSE|Pending|
+|Mareep|SPECIAL ATTACK|Pending|
+|Misdreavus|SPECIAL DEFENSE|Pending|
+|Sneasel|SPEED|Pending|
 ___
-## Economy
-
-#### Skadi's Pokémart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Dusk Ball](https://pixelmonmod.com/wiki/index.php?title=Dusk_Ball)| ₽200|
-| [Quick Ball](https://pixelmonmod.com/wiki/index.php?title=Quick_Ball)| ₽200|
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Spruce Logs|₽10|
-|   Ice|₽15|
-|   Packed Ice|₽30|
-|   Snow|₽10|
