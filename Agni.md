@@ -39,12 +39,12 @@ These will not be the only wild Pokémon you will see in Agni, but the following
 
 |Pokémon|EV Type|Location|
 |:--------:|:-------:|:----:|
-|[Slowpoke]|HP|-607, 35, -71|
-|[Sandile]|ATTACK|-604, 37, -154|
-|[Nincada]|DEFENSE|-651, 38, -42|
-|[Slugma]|SPECIAL ATTACK|-648, 40, -101|
-|[Lotad]|SPECIAL DEFENSE|-584, 36, -102|
-|[Diglett]|SPEED|-560, 43, -49|
+|Slowpoke|HP|-607, 35, -71|
+|Sandile|ATTACK|-604, 37, -154|
+|Nincada|DEFENSE|-651, 38, -42|
+|Slugma|SPECIAL ATTACK|-648, 40, -101|
+|Lotad|SPECIAL DEFENSE|-584, 36, -102|
+|Diglett|SPEED|-560, 43, -49|
 ___
 
 ### NPCs 
