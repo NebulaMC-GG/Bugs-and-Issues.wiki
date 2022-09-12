@@ -54,7 +54,7 @@ ___
 ### Pokémon Spawning
 
 |Pokémon|EV Type|Location|
-|:--------:|:-------:|:----:|:----:|
+|:--------:|:-------:|:----:|
 |Swalot|HP|Pending|
 |Mightyena|ATTACK|Pending|
 |Metang|DEFENSE|Pending|
