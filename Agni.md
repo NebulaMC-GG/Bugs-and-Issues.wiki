@@ -9,25 +9,28 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 
 ## Notable Features
 
-### Fire Gym
-Agni is home to the Fire type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the Ground gym in Nogrod.
+### Electric Gym
+Agni is home to the Electric type gym, located in the north of the town. The gym's Pokémon will all be level 20. Challenger's Pokémon may be up to level 25. Players who managed to defeat one of the gym leaders here will be able to challenge the Ground gym in Nogrod.
 
-Fire type Pokémon are weak against Water, Rock, and Ground attacks. Keep that in mind when building a team to take on the gym.
+Electric type Pokémon are weak against Ground attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 25)
-* Heat Badge
-* ₽5,000
-* [TR02: Flamethrower](https://pixelmonmod.com/wiki/index.php?title=Flamethrower)
-* [Choice Scarf](https://pixelmonmod.com/wiki/index.php?title=Choice_Scarf)
-* [Choice Band](https://pixelmonmod.com/wiki/index.php?title=Choice_Band)
-* [Choice Specs](https://pixelmonmod.com/wiki/index.php?title=Choice_Specs)
+* Dendo Badge
+* ₽10,000
+* [TR08: Thunderbolt]
+* [TR86: Wild Charge]
+* [Choice Band]
+* [Choice Specs]
+* [Choice Scarf]
+* [Air Balloon]
+* [Regular Ability Token]
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Megastone Crate Key
 * ₽20,000
-* Houndoomite
-* [TR15: Fire Blast](https://pixelmonmod.com/wiki/index.php?title=Fire_Blast)
-* [Heat Rock](https://pixelmonmod.com/wiki/index.php?title=Heat_Rock)
+* Electrium-Z
+* [TM14: Thunder Wave]
+* [TR09: Thunder]
 
 ___
 
@@ -36,72 +39,28 @@ These will not be the only wild Pokémon you will see in Agni, but the following
 
 |Pokémon|EV Type|Amount|Location|
 |:--------:|:-------:|:----:|:----:|
-|[Aipom](https://pixelmonmod.com/wiki/index.php?title=Aipom)|SPEED|1|-631, 36, -39|
-|[Smeargle](https://pixelmonmod.com/wiki/index.php?title=Smeargle)|SPEED|1|-585, 36, -105|
-|[Numel](https://pixelmonmod.com/wiki/index.php?title=Numel)|SPECIAL ATTACK|1|-564, 47, -40|
+|[Slowpoke]|HP|-607, 35, -71|
+|[Sandile]|ATTACK|-604, 37, -154|
+|[Nincada]|DEFENSE|-651, 38, -42|
+|[Slugma]|SPECIAL ATTACK|-648, 40, -101|
+|[Lotad]|SPECIAL DEFENSE|-584, 36, -102|
+|[Diglett]|SPEED|-560, 43, -49|
 ___
 
 ### NPCs 
 
 #### Move Tutor
-Agni is home to a Move Tutor, located at coordinates -688, 56, -110, On the western edge of the town. This NPC will charge the player mind badges as currency for his services.
+Agni is home to a Move Tutor, located at coordinates -574, 44, -150. This NPC will charge the player Heart Scales as currency for his services.
 
 #### Moves
 | **Move** | **Typing** | **P/S** | **Power** | **Accuracy** | **Effect** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
-|Blast Burn|Fire|Special|150|90%|The target is razed by a fiery explosion. The user can't move on the next turn.| 4 MB |
-|Drill Run|Ground|Physical|80|95%|The user crashes into its target while rotating its body like a drill. Critical hits land more easily.| 3 MB |
-|Earth Power|Ground|Special|90|100%|The user makes the ground under the target erupt with power. May also lower the target's Sp. Def.| 3 MB |
-|Fire Pledge|Fire|Special|80|100%|A column of fire hits the target. When used with its grass equivalent, its power increases and a vast sea of fire appears.| 3 MB|
-|Fire Punch|Fire|Physical|75|100%|The target is punched with a fiery fist. This may also leave the target with a burn.| 3 MB|
-|Heat Wave|Fire|Special|95|90%|The user attacks by exhaling hot breath on the opposing Pokémon. This may also leave those Pokémon with a burn.| 3 MB|
-|Stomping Tantrum|Ground|Physical|75|100%|Driven by frustration, the user attacks the target. If the user's previous move has failed, the power of this move doubles.| 3 MB|
-|Burning Jealousy|Fire|Special|70|100%|The user attacks with energy from jealousy. This leaves all opposing Pokémon that have had their stats boosted during the turn with a burn.| 3 MB|
-|Scorching Sands|Ground|Special|70|100%|The user throws scorching sand at the target to attack. This may also leave the target with a burn.| 3MB
+|Blast Burn|Fire|Special|150|90%| 6 HS |
+|Burning Jealousy|Fire|Special|70|100%| 4 HS |
+|Fire Fang|Fire|Physical|65|95%| 3 HS |
+|Fire Pledge|Fire|Special|80|100%| 3 HS |
+|Fire Punch|Fire|Physical|75|100%| 4 HS |
+|Flamethrower|Fire|Special|95|100%| 6 HS |
+|Heat Wave|Fire|Special|95|90%| 5 HS |
+|Mystical Fire|Fire|Special|75|100%| 5 HS |
 ___
-
-## Economy
-
-
-### Agni Pokémart
-Agni's Pokémart is located on the east side of the town. The 'Agni Inn' is located near the center of the town, and has an identical stock. These shops are particularly notable for selling the Fire Stone. This shop's specialty Poké Balls are the Repeat Ball and the Fast Ball.
-
-#### Agni's Pokémart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Repeat Ball](https://pixelmonmod.com/wiki/index.php?title=Repeat_Ball)| ₽175  |
-| [Fast Ball](https://pixelmonmod.com/wiki/index.php?title=Fast_Ball)| ₽100    |
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Sand|₽15|
-|   Sandstone|₽15|
-|   Chiseled Sandstone|₽15|
-|   Smooth Sandstone|₽15|
-|   Red Sand|₽20|
-|   Red Sandstone|₽20|
-|   Chiseled Red Sandstone|₽20|
-|   Smooth Red Sandstone|₽20|
-|   Glass|₽15|
-|   Terracotta|₽10|
-|   Stained Terracotta|₽15|
-|   Glazed Terracotta|₽15|
-|   Cactus|₽10|
-|   Blaze Rod|₽100|
-
-### Bakery
-A bakery is located in the back section of the eastern Pokémart.
-
-#### Bakery Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Cake| ₽150     |
-| Cookie| ₽10     |
-| Pumpkin Pie| ₽25     |
-| Bread| ₽25     |
-| Cocoa Beans|₽10|
