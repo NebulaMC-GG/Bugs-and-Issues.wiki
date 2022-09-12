@@ -53,7 +53,7 @@ ___
 Agni is home to a Move Tutor, located at coordinates -574, 44, -150. This NPC will charge the player Heart Scales as currency for his services.
 
 #### Moves
-| **Move** | **Typing** | **P/S** | **Power** | **Accuracy** | **Effect** | **Cost** |
+| **Move** | **Typing** | **P/S** | **Power** | **Accuracy** | **Cost** |
 | ------------- | ------------- |--|--|--|--|--|
 |Blast Burn|Fire|Special|150|90%| 6 HS |
 |Burning Jealousy|Fire|Special|70|100%| 4 HS |
