@@ -13,17 +13,6 @@ Highrift is home to the Dragon/Steel type gym, located in the giant building in 
 
 Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokémon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
-### Gym Leaders
-|Gym Leaders|Wildcards|
-|---|---|
-|ElementalMP|Bluespider20|
-|l3rnt|Doughnutchicken|
-|Sapphire_bb|Katadreme|
-|SweetEZ|lexjo|
-||__Project|
-||ZipperMan500|
-
-
 ### Normal Rewards (Level Limit 95)
 * Legend Badge
 * ₽15,000
