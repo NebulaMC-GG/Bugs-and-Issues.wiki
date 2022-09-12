@@ -1,7 +1,7 @@
 Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to competitive play have a normal mode and a level 100 advanced difficulty. This page will give you everything you need to know about the gyms, along with some pointers for getting started.
 
 **RULES**
-1. Players may re-fight a gym once every 12 hours, excluding Electric normal, which has a 8 hour cool-down between fights. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
+1. Players may re-fight a gym once every hour. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
 3. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms (excluding ace example Vanha Electric level 25 for player).
 4. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
@@ -15,7 +15,6 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
-
 1. OHKO Moves
 2. Double Team/Minimize
 3. F.E.A.R. of any form
@@ -25,7 +24,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 7. No Dynamaxing
 8. Moody
 9. Arena Trap and Shadow Tag
-10.Legends of arceus special moves example (victory dance,Wave crash)
+10.Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
 
 **BANNED POKEMON** 
 1. Ursaluna
