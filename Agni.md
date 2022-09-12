@@ -54,7 +54,7 @@ Agni is home to a Move Tutor, located at coordinates -574, 44, -150. This NPC wi
 
 #### Moves
 | **Move** | **Typing** | **P/S** | **Power** | **Accuracy** | **Cost** |
-| ------------- | ------------- |--|--|--|--|--|
+| ------------- | ------------- |--|--|--|--|
 |Blast Burn|Fire|Special|150|90%| 6 HS |
 |Burning Jealousy|Fire|Special|70|100%| 4 HS |
 |Fire Fang|Fire|Physical|65|95%| 3 HS |
