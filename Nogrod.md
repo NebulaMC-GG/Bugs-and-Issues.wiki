@@ -40,29 +40,23 @@ Nogrod is home to a Move Tutor, located at coordinates -710, 76, -690, in a smal
 #### Moves Taught
 | **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Price** |
 | ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Bulldoze|Ground|Physical|60|100%|4 HS|
+|Drill Run|Ground|Physical|80|95%|3 HS|
+|Earth Power|Ground|Special|90|100%|5 HS|
+|Flash Cannon|Steel|Special|80|100%|5 HS|
+|High Horsepower|Ground|Physical|95|95%|5 HS|
 |Iron Defense|Steel|Status|--|--|3 HS|
 |Iron Head|Steel|Physical|80|100%|5 HS|
 |Iron Tail|Steel|Physical|100|75%|4 HS|
-|Stealth Rock|Rock|Status|--|--|5 HS|
 |Meteor Beam|Rock|Special|120|90%|6 HS|
+|Rock Slide|Rock|Physical|75|90%|5 HS|
+|Scorching Sands|Ground|Special|70|100%|4 HS|
+|Spikes|Ground|Status|--|--|4 HS|
+|Stealth Rock|Rock|Status|--|--|5 HS|
 |Steel Beam|Steel|Special|140|95%|5 HS|
 |Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-|Steel Roller|Steel|Physical|130|100%|4 HS|
-Scorching Sands - 4
-Earth Power - 5
-Drill Run - 3
-Stomping Tantrum - 5
-Spikes - 4
-Bulldoze - 4
-High Horsepower - 5
-Stone Edge - 6
-Rock Slide - 5
-Flash Cannon - 5
+|Stomping Tantrum|Ground|Physical|75|100%|5 HS|
+|Stone Edge|Rock|Physical|100|80%|6 HS|
 ___
 
 ### Pokémon Spawning
