@@ -28,7 +28,7 @@ Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type
 * ₽20,000
 * Dragonium-Z
 * [TR24: Outrage]
-* [TR70: Outrage]
+* [TR70: Flash Cannon]
 * [Red Card]
 
 ___
