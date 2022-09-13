@@ -23,7 +23,8 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
 8. Moody
-9. Arena Trap and Shadow Tag                                                                                                                    10.Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
+9. Arena Trap and Shadow Tag                                                                                                                    
+10.Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
 
 **BANNED POKEMON** 
 1. Ursaluna
