@@ -24,7 +24,6 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 7. No Dynamaxing
 8. Moody
 9. Arena Trap and Shadow Tag
-
 10.Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
 
 **BANNED POKEMON** 
