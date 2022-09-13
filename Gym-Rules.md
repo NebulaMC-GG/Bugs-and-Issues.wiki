@@ -11,7 +11,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 8. Causing an infinite battle is banned.
 9. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 10. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
-11. Players may use 1 legendary/mythical/ultra beast on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
+11. Players may use 2 legendary/mythical/ultra beast on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
