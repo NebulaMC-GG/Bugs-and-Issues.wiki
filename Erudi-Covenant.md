@@ -15,14 +15,22 @@ ___
 | **Move** | **Attack Type** |**Typing** | **Power** | **Accuracy** | **Price** |
 | ------------- | ------------- | ----- | ----- | ----- | ----- |
 |Ally Switch|Status|Psychic|--|--|3 HS|
+|Calm Mind|Status|Psychic|--|--|5 HS|
+|Expanding Force|Special|Psychic |80|100%|6 HS|
 |Gravity|Status|Psychic|--|--|2 HS|
+|Hyper Beam|Special|Normal|--|--|8 HS|
+|Magic Coat|Status|Psychic|--|--|3 HS|
+|Magic Room|Status|Psychic|--|--|3 HS|
+|Psycho Cut|Physical|Psychic|70|100%|5 HS|
+|Psychic|Special|Psychic|90|100%|6 HS|
+|Relic Song|Special|Normal|75|100%|5 HS|
+|Rest|Status|Psychic|--|--|3 HS|
+|Role Play|Status|Psychic|--|--|3 HS|
+|Swift|Special|Normal|60|--|3 HS|
 |Telekinesis|Status|Psychic|--|--|2 HS|
-|Role Play|Status|Dragon|130|90%|8 HS|
-|Dragon Ascent|Physical|Dragon|120|100%|10 HS|
-|Dragon Pulse|Special|Dragon|85|100%|6 HS|
-|Dual Chop|Physical|Dragon|40|90%|4 HS|
-|Dual Wingbeat|Physical|Flying|40|90%|5 HS|
-|Outrage|Physical|Dragon|120|100%|7 HS|
-|Sky Attack|Physical|Flying|200|90%|6 HS|
-|Tailwind|Status|Flying|--|--|4 HS|
+|Trick|Status|Psychic|--|--|4 HS|
+|Tri-Attack|Special|Normal|80|100%|5 HS|
+|Terrain Pulse|Special|Normal|50|100%|3 HS|
+|Wonder Room|Status|Psychic|--|--|3 HS|
+|Zen Headbutt|Physical|Psychic|80|90%|5 HS|
 ___
