@@ -13,108 +13,59 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 ## Notable Features
 
 ### Bug / Fairy Gym
-Arvandor is home to the combo Bug and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Rain Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Insect Badge, which they'll need to challenge the Electric/Flying Gym in Tesla.
+Arvandor is home to the combo Bug and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Kusa Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Yosei Badge, which they'll need to challenge the Electric/Flying Gym in Tesla.
 
 Bug type Pokémon are weak against Flying, Fire and Rock attacks. Fairy type Pokémon are weak to Poison and Steel attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 75)
-* Insect Badge
-* ₽13,000
-* [TR61: Bug Buzz](https://pixelmonmod.com/wiki/index.php?title=Bug_Buzz)
-* [Leftovers](https://pixelmonmod.com/wiki/index.php?title=Leftovers)
+* Yosei Badge
+* ₽18,000
+* [TR61: Bug Buzz]
+* [TR92: Dazzling Gleam]
+* [White Herb]
+* [Red Card]
+* Random Max IV Token
 
 ### Advanced Rewards (Level Limit 100)
-* Champion Crate Key
+* Solar Crate Key
 * ₽20,000
-* Beedrillite
-* [TR90: Play Rough](https://pixelmonmod.com/wiki/index.php?title=Play_Rough)
-* [Sitrus Berry](https://pixelmonmod.com/wiki/index.php?title=Sitrus_Berry)
+* Buginium-Z
+* [TR61: Bug Buzz]
+* [TR90: Play Rough]
 
 ___
 
 ### NPCs 
 
 #### Move Tutor
-847, 91, 583
+905, 84, 661
 
 #### Moves Taught
-| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Bug Bite|Bug|Physical|60|100%|The user bites the target. If the target is holding a Berry, the user eats it and gains its effect.|2 MB|
-|Frenzy Plant|Grass|Special|150|90%|The user slams the target with an enormous tree. The user can't move on the next turn.|4 MB|
-|Giga Drain|Grass|Special|75|100%|A nutrient-draining attack. The user's HP is restored by half the damage taken by the target.|3 MB|
-|Grass Pledge|Grass|Special|80|100%|A column of grass hits the target. When used with its water equivalent, its power increases and a vast swamp appears.|3 MB|
-|Seed Bomb|Grass|Physical|80|100%|The user slams a barrage of hard-shelled seeds on the target from above.|3 MB|
-|Signal Beam|Bug|Special|75|100%|The user attacks with a sinister beam of light. May also confuse the target.|3 MB|
-|Synthesis|Grass|Status|--|--|The user restores its own HP. The amount of HP regained varies with the weather.|3 MB|
-|Worry Seed|Grass|Status|--|--|A seed that causes worry is planted on the target. It prevents sleep by making the target's Ability Insomnia.|1 MB|
-|Misty Explosion|Fairy|Special|100|100%|The user attacks everything around it and faints upon using this move. This move's power is increased on Misty Terrain.|3 MB
-|Grassy Glide|Grass|Physical|70|100%|Gliding on the ground, the user attacks the target. This move always goes first on Grassy Terrain.|4 MB|
-|Skitter Smack|Bug|Physical|70|90%|The user skitters behind the target to attack. This also lowers the target's Sp. Atk stat.|3 MB|
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Price** |
+| ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Baby-Doll Eyes|Fairy|Status|--|--|2 HS|
+|Dazzling Gleam|Fairy|Special|80|100%|5 HS|
+|Energy Ball|Grass|Special|90|100%|6 HS|
+|Frenzy Plant|Grass|Special|150|90%|6 HS|
+|Giga Drain|Grass|Special|75|100%|5 HS|
+|Grass Pledge|Grass|Special|80|100%|3 HS|
+|Grassy Glide|Grass|Physical|70|100%|5 HS|
+|Magical Leaf|Grass|Special|60|--|3 HS|
+|Misty Explosion|Fairy|Special|100|100%|6 HS|
+|Play Rough|Fairy|Physical|90|90%|5 HS|
+|Seed Bomb|Grass|Physical|80|100%|6 HS|
+|Synthesis|Grass|Status|--|--|4 HS|
+|Worry Seed|Grass|Status|--|--|2 HS|
 ___
 
 ### Pokémon Spawning
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
-|[Ponyta](https://pixelmonmod.com/wiki/index.php?title=Ponyta)|SPEED|1|984, 70, 503|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
+|Slakoth|HP|934 73 551|
+|Nuzleaf|ATTACK|878 69 662|
+|Pineco|DEFENSE|927 72 579|
+|Beautifly|SPECIAL ATTACK|869 71 607|
+|Venonat|SPECIAL DEFENSE|888 74 666|
+|Ponyta|SPEED|985 71 497|
 ___
-
-## Economy
-
-### Arvandor's Pokémart
-Arvandor's Pokémart resides in the first floor of one of the stilted buildings near the giant chasm at the center of Arvandor.
-
-#### Arvandor's Pokémart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Moon Ball](https://pixelmonmod.com/wiki/index.php?title=Moon_Ball)| ₽100  |
-| [Love Ball](https://pixelmonmod.com/wiki/index.php?title=Love_Ball)| ₽100    |
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Birch Logs|₽10|
-|   Oak Logs|₽10|
-
-### Florist
-A small florist has opened up directly off the main road of Arvandor.
-
-#### Florist's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| Allium| ₽10     |
-|Poppy| ₽10    |
-|Dandelion| ₽10    |
-|Blue Orchid| ₽10  |
-|Azure Bluet| ₽10    |
-|Red Tulip| ₽15     |
-|White Tulip| ₽10 |
-| Orange Tulip|₽10|
-| Pink Tulip|₽10|
-|   Oxeye Daisy|₽10|
-|   Lilac|₽20|
-|   Rose Bush|₽20|
-|   Peony|₽20|
-|   Mycelium|₽25|
-|   Grass Block|₽25|
-|   Podzol|₽25|
-
-### Arvandor Farmer
-A local farmer has entered a deal with the local Pokémart, selling his produce out of the same building as the standard wares.
-
-#### Farmer's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-|Apple| ₽10     |
-|Potato| ₽10    |
-|Carrot| ₽10    |
-| Egg| ₽10  |
-| Raw Beef| ₽50    |
-|Raw Porkchop | ₽50|
-|Raw Chicken| ₽50 |
-|Hay Bale|₽50|
