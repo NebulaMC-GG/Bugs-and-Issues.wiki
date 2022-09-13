@@ -9,23 +9,26 @@ With a central water pump in the middle of the town, flowing all the way down fr
 ## Notable Features
 Formerly sitting atop the gleaming ocean, the council of Ione have decided on a more defensive formation for their new location. Built based on the stairs, connecting stairways were built between each level to ensure that the stairways may be removed to segregate the threat based on height.
 
-### Water / Normal Gym
-Ione is home to the water type gym, located at the top edge of town. The gym's Pokémon will all be level 60. Challenger's Pokémon may be up to level 65. A player must also have the Relic Badge from Skadi's gym to challenge Ione's gym.  Players who managed to defeat one of the gym leaders here will receive the Rain Badge, which is needed to challenge the Bug/Fairy Gym in Arvandor.
+### Water / Grass Gym
+Ione is home to the Water/Grass type gym, located at the top edge of town. The gym's Pokémon will all be level 60. Challenger's Pokémon may be up to level 65. A player must also have the Gosuto Badge from Skadi's gym to challenge Ione's gym. Players who managed to defeat one of the gym leaders here will receive the Kusa Badge, which is needed to challenge the Bug/Fairy Gym in Arvandor. The gym leaders here prefer double battles.
 
-Water type Pokémon are weak against Grass and Electric attacks. Normal type Pokemon are weak against Fighting attacks. Keep that in mind when building a team to take on the gym.
+Water type Pokémon are weak against Grass and Electric attacks. Grass type Pokemon are weak against Flying, Bug, and Fire attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 55)
-* Rain Badge
-* ₽11,000
-* [TR00: Swords Dance](https://pixelmonmod.com/wiki/index.php?title=Swords_Dance)
-* [Life Orb](https://pixelmonmod.com/wiki/index.php?title=Life_Orb)
+* Kusa Badge
+* ₽18,000
+* [TR65: Energy Ball]
+* [TR84: Scald]
+* [Leftovers]
+* [Eviolite]
+* Growth Modifier Token
 
 ### Advanced Rewards (Level Limit 100)
+* Cosmetic Crate Key
 * ₽20,000
-* Champion Crate Key
-* Swampertite 
-* [TR98: Liquidation](https://pixelmonmod.com/wiki/index.php?title=Liquidation)
-* [Damp Rock](https://pixelmonmod.com/wiki/index.php?title=Damp_Rock)
+* Waterium-Z
+* [TR03: Hydro Pump]
+* [TM28: Giga Drain]
 
 ___
 
@@ -34,52 +37,24 @@ ___
 755 102 -74
 
 #### Moves Taught
-| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Effect** | **Price** |
-| ------------- | ------------- | ----- |----- |----- |------------------ |----- |
-|Aqua Tail|Water|Physical|90|90%|The user attacks by swinging its tail like a wave in a raging storm.|3 MB|
-|Hydro Cannon|Water|Special|150|90%|The target is hit with a watery blast. The user can't move on the next turn.|4 MB|
-|Liquidation|Water|Physical|85|100%|The user slams into the target using a full-force blast of water. This may also lower the target's Defense stat.|2 MB|
-|Water Pledge|Water|Special|80|100%|Works together with Grass Pledge and Fire Pledge to create special effects.|3 MB|
-|Water Pulse|Water|Special|60|100%|The user attacks the target with a pulsing blast of water. This may also confuse the target.|2 MB|
-|Flip Turn|Water|Physical|60|100%|	After making its attack, the user rushes back to switch places with a party Pokémon in waiting.|3 MB|
+| **Move** | **Typing** |**P/S** | **Power** | **Accuracy** | **Price** |
+| ------------- | ------------- | ----- | ----- | ----- | ----- |
+|Aqua Tail|Water|Physical|90|90%|4 MB|
+|Flip Turn|Water|Physical|60|100%|5 HS|
+|Hydro Cannon|Water|Special|150|90%|6 HS|
+|Liquidation|Water|Physical|85|100%|6 HS|
+|Water Pledge|Water|Special|80|100%|3 HS|
+|Water Pulse|Water|Special|60|100%|4 HS|
 ___
 
 ### Pokémon Spawning
 
-|Pokémon|EV Type|Amount|Location|
-|:--------:|:-------:|:----:|:----:|
+|Pokémon|EV Type|Location|
+|:--------:|:-------:|:----:|
+|Marill|HP|Pending|
+|Krabby|ATTACK|Pending|
+|Poliwrath|DEFENSE|Pending|
+|Psyduck|SPECIAL ATTACK|Pending|
+|Ledian|SPECIAL DEFENSE|Pending|
+|Illumise|SPEED|Pending|
 ___
-## Economy
-
-#### Ione's Pokémart stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-| [Poké Ball](https://pixelmonmod.com/wiki/index.php?title=Pok%C3%A9_Ball)| ₽50     |
-|[Great Ball](https://pixelmonmod.com/wiki/index.php?title=Great_Ball)| ₽100    |
-|[Ultra Ball](https://pixelmonmod.com/wiki/index.php?title=Ultra_Ball)| ₽175    |
-| [Dive Ball](https://pixelmonmod.com/wiki/index.php?title=Dive_Ball)| ₽100  |
-| [Net Ball](https://pixelmonmod.com/wiki/index.php?title=Net_Ball)| ₽100    |
-|   [Potion](https://pixelmonmod.com/wiki/index.php?title=Potion) | ₽25     |
-|[Super Potion](https://pixelmonmod.com/wiki/index.php?title=Super_Potion)| ₽50 |
-|   [Hyper Potion](https://pixelmonmod.com/wiki/index.php?title=Hyper_Potion)|₽100|
-|   [Full Heal](https://pixelmonmod.com/wiki/index.php?title=Full_Heal)|₽100|
-|   [Revive](https://pixelmonmod.com/wiki/index.php?title=Revive)|₽250|
-|   Dark Oak Logs|₽10|
-|   Quartz Blocks|₽30|
-|   Prismarine|₽30|
-|   Prismarine Bricks|₽30|
-|   Dark Prismarine|₽30|
-|   Sea Lantern|₽50|
-|   Ink Sac|₽20|
-
-#### Farmer's Stock
-| **Item** |**Price**|
-|:--------:|:-------:|
-|Apple| ₽10     |
-|Potato| ₽10    |
-|Carrot| ₽10    |
-| Egg| ₽10  |
-| Raw Beef| ₽50    |
-|Raw Porkchop | ₽50|
-|Raw Chicken| ₽50 |
-|Hay Bale|₽50|
