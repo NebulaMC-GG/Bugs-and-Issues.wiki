@@ -180,80 +180,6 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: Rain / Storm
 > * Rarity: 5.0
 
-***
-**_Due to a bug present in Pixelmon, Ultra Space is currently closed due to stability issues. As such, Ultra Beasts currently spawn in the Overworld!_**
-
-_**Ultra Beasts (A-Z)**_
-> **BLACEPHALON**
-> * Spawns on: Land
-> * Biome: **Flowery**
-> * Time: Dawn / Morning
-> * Weather: Sunny
-> * Rarity: 0.1
-
-> **BUZZWOLE**
-> * Spawns on: Treetop
-> * Biome: **Jungles**
-> * Time: Afternoon / Dusk
-> * Weather: Sunny
-> * Rarity: 0.1
-
-> **CELESTEELA**
-> * Spawns on: Land
-> * Biome: **Savannas**
-> * Time: Day
-> * Weather: All
-> * Rarity: 0.1
-
-> **GUZZLORD**
-> * Spawns on: Land
-> * Biome: **Mesas**
-> * Time: Night
-> * Weather: All
-> * Rarity: 0.1
-
-> **KARTANA**
-> * Spawns on: Treetop
-> * Biome: **Forests**
-> * Time: Dawn / Dusk
-> * Weather: Sunny
-> * Rarity: 0.1
-
-> **NIHILEGO**
-> * Spawns on: Seafloor
-> * Biome: Deep Ocean / Deep Cold Ocean
-> * Time: Night
-> * Weather: All
-> * Rarity: 0.1
-
-> **PHEROMOSA**
-> * Spawns on: Land
-> * Biome: **Arid**
-> * Time: Day
-> * Weather: Sunny
-> * Rarity: 0.1
-
-> **POIPOLE**
-> * Spawns on: Land
-> * Biome: **Swamps**
-> * Time: Night
-> * Weather: All
-> * Rarity: 0.1
-
-> **STAKATAKA**
-> * Spawns on: Land
-> * Biome: **Mountainous**
-> * Time: Dusk / Night
-> * Weather: All
-> * Rarity: 0.1
-
-> **XURKITREE**
-> * Spawns on: Land
-> * Biome: **Birches**
-> * Time: Night / Dawn
-> * Weather: Rain / Storm
-> * Rarity: 0.1
-
 _**Legendary Pokémon (A-Z)**_
 > **AZELF**
 > * Spawns on: Surface Water / Land
@@ -447,7 +373,7 @@ _**Legendary Pokémon (A-Z)**_
 > **MAGEARNA**
 > * Spawns on: Indoors (Only on Birch Planks!)
 > * Biome: **Roofed**
-> * Time: Night
+> * Time: Day
 > * Weather: All
 > * Legendary Rarity: 2.5
 
