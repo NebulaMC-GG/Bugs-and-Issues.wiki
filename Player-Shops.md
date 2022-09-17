@@ -24,5 +24,6 @@ The **4th** line is used to measure the price of the item you're selling, or how
 
 ![](https://i.imgur.com/7VG5IP2.png)
 
+_Still confused? No worries! [Here's a YouTube Tutorial](https://www.youtube.com/watch?v=MXCpwJaxozg&t=123s) for the basics of the SignShop Plugin!_
 
 
