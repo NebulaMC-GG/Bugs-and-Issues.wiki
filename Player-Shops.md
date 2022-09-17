@@ -8,7 +8,7 @@ _PlayerShops on NebulaMC are powered by SignShops for Spigot. They work on a lin
 
 ***
 
-**1.** Place a chest containing **ONLY** the item you want to sell per-transaction in its exact quantity. For example, if you want to sell 16 diamonds at a time, you place 16 diamonds in the chest. You will be able to fill this chest **after** your sign is linked. 
+**1.** Place a chest containing **ONLY** the item you want to sell per-transaction in its exact quantity. For example, if you want to sell 16 diamonds at a time, you place 16 diamonds in the chest. If you want to sell 5 Pokeballs at a time, you place 5 Pokeballs in the chest. You will be able to fill this chest **after** your sign is linked. 
 
 **2.** Place down a sign and format it like the image embedded below. If you want to sell items to other players, the **1st** line should be `[Buy]`. 
 
