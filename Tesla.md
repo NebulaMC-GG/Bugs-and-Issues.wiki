@@ -55,10 +55,10 @@ ___
 
 |Pokémon|EV Type|Location|
 |:--------:|:-------:|:----:|
-|Swalot|HP|Pending|
-|Mightyena|ATTACK|Pending|
-|Metang|DEFENSE|Pending|
-|Flaafy|SPECIAL ATTACK|Pending|
-|Hypno|SPECIAL DEFENSE|Pending|
-|Electrode|SPEED|Pending|
+|Swalot|HP|-58 101 452|
+|Mightyena|ATTACK|71 73 543|
+|Metang|DEFENSE|24 100 532|
+|Flaafy|SPECIAL ATTACK|-102 79 464|
+|Hypno|SPECIAL DEFENSE|-5 101 480|
+|Electrode|SPEED|-30 101 484|
 ___
