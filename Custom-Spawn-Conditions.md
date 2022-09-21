@@ -581,7 +581,11 @@ _**Legendary Pokémon (A-Z)**_
 > * Legendary Rarity: 2.5
 
 > **VICTINI**
-> * Event Reward
+> * Spawns on: Treetops
+> * Biome: **Savannas**
+> * Time: Day
+> * Weather: Sunny
+> * Legendary Rarity: 1.0
 
 > **VIRIZION**
 > * Spawns on: Land
