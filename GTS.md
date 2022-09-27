@@ -51,7 +51,7 @@
 
 ***
 
-> FAQ
+**_FAQ_**
 
 _"How many listings can I have at a time?"_
 > **You can have 3 active listings on the GTS at any single time!**
