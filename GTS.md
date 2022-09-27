@@ -61,3 +61,6 @@ _"Can I put eggs on the GTS?"_
 
 _"I bought/sold something on the GTS, and all my money is gone!"_
 > **Don't panic! This is a visual glitch and is easily solved by selling or buying anything from a shopkeeper NPC at /warp market, or by altering your balance in any other way!**
+
+_"I tried to delist my pokémon, but I didn't get it back! Where is it?"_
+> **After you right-clicked your active listing to get your pokémon back, it was moved to the 'Timed Out' menu. Claim it from there!**
