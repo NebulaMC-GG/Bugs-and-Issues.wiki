@@ -1,4 +1,4 @@
-**_Nebula proudly uses EnvyGTS, a state-of-the-art plugin for Player-to-Player pokémon trading and commerce! On this page you'll find a tutorial for using it on the NebulaMC Network!_**
+**_Nebula proudly uses EnvyGTS, a state-of-the-art plugin for Player-to-Player pokémon trading and commerce! On this page you'll find a tutorial for using it on the NebulaMC Network, and an FAQ section for common problems at the bottom of the page!_**
 
 ***
 **HOW TO SELL A POKÉMON USING GTS**
