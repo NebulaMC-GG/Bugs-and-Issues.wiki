@@ -56,7 +56,7 @@
 _"How many listings can I have at a time?"_
 > **You can have 3 active listings on the GTS at any single time!**
 
-_"Can I put eggs on the GTS?_
+_"Can I put eggs on the GTS?"_
 > **You cannot make a listing containing an unhatched egg on the GTS.**
 
 
