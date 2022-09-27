@@ -59,4 +59,5 @@ _"How many listings can I have at a time?"_
 _"Can I put eggs on the GTS?"_
 > **You cannot make a listing containing an unhatched egg on the GTS.**
 
-
+_"I bought/sold something on the GTS, and all my money is gone!"_
+> **Don't panic! This is a visual glitch and is easily solved by selling or buying anything from a shopkeeper NPC at /warp market, or by altering your balance in any other way!**
