@@ -50,3 +50,13 @@
 ![image](https://user-images.githubusercontent.com/42212238/192401866-1886c698-1c92-4d5e-a15d-af2278b81ab7.png)
 
 ***
+
+> FAQ
+
+_"How many listings can I have at a time?"_
+> **You can have 3 active listings on the GTS at any single time!**
+
+_"Can I put eggs on the GTS?_
+> **You cannot make a listing containing an unhatched egg on the GTS.**
+
+
