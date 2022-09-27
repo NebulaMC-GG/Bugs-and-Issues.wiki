@@ -3,7 +3,7 @@
 ***
 **HOW TO SELL A POKÉMON USING GTS**
 
-> 1. Use **/gts** to open the GTS menu. From here, listed left-to-right, you'll be able to see all the current listings, collect the pokemon from the listing you just purchased, reclaim your pokémon that may not have sold in your allotted time, and post new listings! To post a new listing, you click the trade machine icon on the far right, **'Sell Item'**.
+> 1. Use **/gts** to open the GTS menu. From here, listed left-to-right, you'll be able to see all the current listings, collect the pokemon from the listings you have purchased, reclaim your pokémon that may not have sold in your allotted time, and post new listings! To post a new listing, you click the trade machine icon on the far right, **'Sell Item'**.
 
 ![image](https://user-images.githubusercontent.com/42212238/192393930-5f73c081-91d9-4a8f-856b-eb2fd46a769e.png)
 
