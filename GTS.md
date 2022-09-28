@@ -15,9 +15,9 @@
 
 ***
 
-> 3. After you have selected the pokémon you want to make a listing for, left-click its sprite in the menu. This will cause a glowing version of the sprite to appear. _If it doesn't, don't worry! The pokémon has still been selected._ After this is done, **click the pokeball icon that says 'CONFIRM'**
+> 3. After you have selected the pokémon you want to make a listing for, left-click its sprite in the menu. This will cause the sprite of the pokemon you selected to begin to glow! Click the pokeball icon to confirm your selection and move on to the adjustment menu!
 
-![image](https://user-images.githubusercontent.com/42212238/192395956-7ebfcae8-5a53-46b3-b4d5-768da30187bf.png)
+![image](https://user-images.githubusercontent.com/42212238/192660968-b90ef73a-604f-48dd-814f-19ca849a174e.png)
 
 ***
 
