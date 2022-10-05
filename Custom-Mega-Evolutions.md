@@ -121,7 +121,7 @@ _**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can 
 > * **Ability:** Magic Bounce
 > * **Base Stats:**
 
-![Hatterene](https://user-images.githubusercontent.com/42212238/193979139-9d8407f7-10c5-48f8-87fe-b5819ea2bdab.png)
+![Hatterene](https://user-images.githubusercontent.com/42212238/193993916-eaed57b6-188c-4c36-bbe7-6ba0994e7aa8.png)
 
 ***
 
