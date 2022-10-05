@@ -135,7 +135,7 @@ _**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can 
 ***
 
 > **LAPRAS**
-> * **Type:** Water/Ice
+> * **Type:** Water/Dragon
 > * **Ability:** Liquid Voice
 > * **Base Stats:**
 
