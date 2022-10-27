@@ -1,4 +1,4 @@
-_**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can mega evolve them in battle, just like Charizard, Mewtwo, Swampert, and more! All of Nebula's custom Mega Evolutions use 'DNA Splicers' as their megastone. These can be acquired by defeating bosses and dynamax raids! You require a Mega Ring to be able to use Mega Evolution.**_
+_**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can mega evolve them in battle, just like Charizard, Mewtwo, Swampert, and more! All of Nebula's custom Mega Evolutions use 'Soul Dew' as their megastone. These can be purchased for $60,000 ingame at /warp market! You require a Mega Ring to be able to use Mega Evolution.**_
 
 
 ***
