@@ -27,11 +27,11 @@ _**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can 
 ***
 
 > **BUTTERFREE**
-> * **Type:** Bug/Flying
-> * **Ability:** Compound Eyes
+> * **Type:** Bug/Dragon
+> * **Ability:** Tinted Lens
 > * **Base Stats:**
 
-![Butterfree](https://user-images.githubusercontent.com/42212238/193978531-2f66cb31-1947-4a14-b6b7-813d169174c3.png)
+![Butterfree](https://user-images.githubusercontent.com/42212238/198180298-9bad4f35-7c0a-4c36-81d3-8694dedddc7a.png)
 
 ***
 
@@ -148,7 +148,7 @@ _**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can 
 > * **Ability:** Iron Fist
 > * **Base Stats:**
 
-![Machamp](https://user-images.githubusercontent.com/42212238/193979309-86a625bb-5d42-45f9-aff4-f684f54a8bee.png)
+![Machamp](https://user-images.githubusercontent.com/42212238/198180326-17dcdecd-a3ae-4433-bb44-7806116ca165.png)
 
 ***
 
