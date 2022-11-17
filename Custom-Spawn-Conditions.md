@@ -40,6 +40,13 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 40.0
 
+> **FALINKS _(CUSTOM NEBULA POKEMON)_**
+> * Spawns on: Surface Water
+> * Biome: Cold Ocean / Frozen Ocean / Deep Cold Ocean / Deep Frozen Ocean
+> * Time: Dusk / Night (Only during New Moon)
+> * Weather: All
+> * Rarity: 0.5
+
 > **FLOETTE (AZ)**
 > * Spawns on: Land
 > * Biome: **Flowery**
