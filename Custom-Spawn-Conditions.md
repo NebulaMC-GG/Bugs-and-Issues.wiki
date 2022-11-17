@@ -40,6 +40,13 @@ _**Regular Pokémon (A-Z)**_
 > * Weather: All
 > * Rarity: 40.0
 
+> **FLOETTE (AZ)**
+> * Spawns on: Land
+> * Biome: **Flowery**
+> * Time: Day
+> * Weather: All
+> * Rarity: 0.1
+
 > **GOOMY**
 > * Spawns on: Land
 > * Biome: **Swamps**
