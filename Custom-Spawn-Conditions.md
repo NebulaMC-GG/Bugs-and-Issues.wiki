@@ -595,11 +595,11 @@ _**Legendary Pokémon (A-Z)**_
 > * Legendary Rarity: 2.5
 
 > **VICTINI**
-> * Spawns on: Treetops
+> * Spawns on: Land
 > * Biome: **Savannas**
 > * Time: Day
 > * Weather: Sunny
-> * Legendary Rarity: 1.0
+> * Legendary Rarity: 2.5
 
 > **VIRIZION**
 > * Spawns on: Land
