@@ -148,7 +148,7 @@ _**On NebulaMC, Gigantamax forms are also Mega Pokemon! This means that you can 
 > * **Ability:** Iron Fist
 > * **Base Stats:**
 
-![Machamp](https://user-images.githubusercontent.com/42212238/198180326-17dcdecd-a3ae-4433-bb44-7806116ca165.png)
+![Machamp](https://user-images.githubusercontent.com/42212238/202531290-06daca87-c830-46c1-9e09-3fc012dc3c66.png)
 
 ***
 
