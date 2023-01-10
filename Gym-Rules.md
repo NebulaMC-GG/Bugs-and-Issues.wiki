@@ -77,7 +77,6 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 48. Spectrier
 49. Mega-Blastoise 
 50. Godoof
-51. Regigigas
 
 **Competitive Tips**
 
