@@ -78,6 +78,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 49. Mega-Blastoise 
 50. Godoof
 51. Regigigas
+52. Meowscarada
 
 **Competitive Tips**
 
