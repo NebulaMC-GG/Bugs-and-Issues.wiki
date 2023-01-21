@@ -1,6 +1,6 @@
 
 # The NebulaMC Network
-_Making Pixelmon Great Again since a year ago, give or take_
+
 
 ## Mission Statement
 Our team has built NebulaMC around three important values for a single purpose: being the server you call home. The very core of any server is the people that play it. By encouraging stronger friendships in our playerbase, Nebula helps create a happy environment that will keep you coming back. 
