@@ -80,6 +80,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 51. Regigigas
 52. Meowscarada
 53. 'Lovely' form pokemon.
+54. Iron Jet
 
 **Competitive Tips**
 
