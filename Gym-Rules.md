@@ -25,7 +25,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 8. Moody
 9. Arena Trap and Shadow Tag                                                                                                                    
 10. Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
-11. Shed tail
+11. Shed tail, Last Respects
 
 **BANNED POKEMON** 
 1. Ursaluna
