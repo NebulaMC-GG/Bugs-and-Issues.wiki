@@ -81,9 +81,8 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 51. Regigigas
 52. Meowscarada
 53. 'Lovely' form pokemon.
-54. Iron Jet
-55. Dubious Quartz
-56. 'Geode' form pokemon.
+54. 'Geode' form pokemon.
+55. Paradox Pokemon (incl. Iron Jet / Dubious Quartz)
 
 **Competitive Tips**
 
