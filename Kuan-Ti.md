@@ -1,6 +1,6 @@
 # Lore
 The name Kuan-Ti was a title before it was the town’s name, as it was originally given to the best warriors and leaders within the Ashi clan. The town was established by the last honored Kuan-Ti upon the clan establishing the town.
-The Ashi clan has always had roots in traditional fighting styles, with not just weapons but fist and foot. However, they recently changed to dark type as to show the fighting spirit slowly dying out. In the past the gym has branched out in different fighting styles depending on who lead the gym at the time, once going as far as introducing stealth and poison into their Gym’s style. This however was short lived as they were accused of being Ninjas. As they were vastly overpowered, they quickly switched to a more traditional style.
+The Ashi clan has always had roots in traditional fighting styles, with not just weapons but fist and foot. However, they recently changed to psychic type as to show the fighting spirit slowly dying out. In the past the gym has branched out in different fighting styles depending on who lead the gym at the time, once going as far as introducing stealth and poison into their Gym’s style. This however was short lived as they were accused of being Ninjas. As they were vastly overpowered, they quickly switched to a more traditional style.
 Fun fact: Kuan-Ti and Ione have an ongoing rivalry that has lasted generations!
 ##### Coordinates: -445, 65, -1275
 
@@ -9,26 +9,29 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 
 ## Notable Features
 
-### Dark Gym
-Kuan-Ti is home to the Dark type Gym. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Fighting gym in Skadi.
+### psychic Gym
+Kuan-Ti is home to the psychic  type Gym. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Fighting gym in Skadi.
 
-Dark type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
+psychic type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 45)
-* Kurai Badge
-* ₽14,000
-* [TR95: Throat Chop]
-* [TR68: Nasty Plot]
-* [Destiny Knot]
-* [Everstone]
+* Seishin badge
+* 14,000
+* 1x future sight
+* 1x destiny knots
+* 1x psyshock
+* 1x Everstone
 * Regular Ability Token
 
 ### Advanced Rewards (Level Limit 100)
 * Cosmetic Crate Key
-* ₽20,000
-* Darkinium-Z
-* [TM164: Dark Pulse]
-* [TM81: Foul Play]
+* ₽50,000
+* 1x psychinium-Z
+* 1x psychic 
+* 1x calm mind
+1x mind plate
+1x kuan-ti tag
+1x mind badge
 
 ___
 
