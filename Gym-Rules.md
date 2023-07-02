@@ -77,12 +77,13 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 47. Caylrex (including forms
 48. Spectrier
 49. Mega-Blastoise 
-50. Godoof
-51. Regigigas
-52. Meowscarada
-53. 'Lovely' form pokemon.
-54. 'Geode' form pokemon.
-55. Paradox Pokemon (incl. Iron Jet / Dubious Quartz)
+50. Mega Machamp
+51. Godoof
+52. Regigigas
+53. Meowscarada
+54. 'Lovely' form pokemon.
+55. 'Geode' form pokemon.
+56. Paradox Pokemon (incl. Iron Jet / Dubious Quartz)
 
 **Competitive Tips**
 
