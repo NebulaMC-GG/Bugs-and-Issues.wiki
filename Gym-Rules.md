@@ -3,7 +3,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 **RULES**
 1. Players may re-fight a gym once every hour. Gym Leaders are allowed to accept fights before the cool-down expires however this is up to them. Please do not hound them. 
 2. Borrowed Pokemon will result in an instant disqualification. 
-3. Players' Pokemon may be 5 levels higher than the gym leaders' Pokemon in Normal Vanha gyms (excluding ace example Vanha Electric level 25 for player).
+3. Players' Pokemon must be at the level cap which go in gym order 25,35,45,55,65,75,85,95. the gym leaders pokemon will be 5 levels under excluding their ace which will match the players level cap.
 4. Players must disable leveling before challenging the gym. To do this go to your Pokemon's summary and above the level button click the L and click "Yes". Do this for each Pokemon.
 5. Mega Evolution is banned in the Vanha normal gyms.
 6. Using the bag option is banned.
@@ -96,7 +96,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 65. Volcarona? (Tera)
 66. spectrier 
 67. glastrier
-
+68. Calyrex shadow and ice rider forms
 **Competitive Tips**
 
 
