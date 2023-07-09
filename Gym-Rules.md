@@ -11,7 +11,8 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 8. Causing an infinite battle is banned.
 9. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 10. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
-11. Players may use 2 legendary/mythical/ultra beast on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
+11. Players may use 2 legendary/mythical/ultra beast/paradox pokemon on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
+12. Terastalization is only allowed in Advanced Gyms
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
@@ -25,7 +26,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 8. Moody
 9. Arena Trap and Shadow Tag                                                                                                                    
 10. Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
-11. Shed Tail, Last Respects
+11. Shed Tail, Last Respects, rage fist, revival blessing
 
 **BANNED POKEMON** 
 1. Ursaluna
@@ -63,27 +64,38 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 33. Xerneas
 34. Yveltal
 35. Zekrom
-36. Zygarde (All forms)
-37. Battle Bond Greninja
-38. Cinderace
-39. Rillaboom
-40. Galarian Darmanitan
-41. Dracovish
-42. Magearna
-43. Zacian
-44. Zamazenta
-45. Urshifu (Single strike)
-46. Eternatus
-47. Caylrex (including forms
-48. Spectrier
-49. Mega-Blastoise 
-50. Mega Machamp
-51. Godoof
-52. Regigigas
-53. Meowscarada
-54. 'Lovely' form pokemon.
-55. 'Geode' form pokemon.
-56. Paradox Pokemon (incl. Iron Jet / Dubious Quartz)
+36. Zygarde 50%, 100, Power construct ability.
+37. Galarian Darmanitan
+38. Dracovish
+39. Magearna
+40. Zacian
+41. Urshifu (Single strike)
+42. Eternatus
+43. Spectrier
+44. Mega-Blastoise 
+45. Mega Machamp
+46. Godoof
+47. Regigigas
+48. 'Lovely' form pokemon Megas.
+49. 'Geode' form pokemon Megas.
+50. iron jet
+51. Iron Bundle
+52. Flutter Mane
+53. Palafin
+54. Miraidon
+55. Koraidon
+56. Regieleki (Tera)
+57. Shedinja (Tera)
+58. Dubious Quartz
+59. Paradox Deoxys (All forms)
+60. Necrozma Blade, Colossus, and Titan
+61. Chi-Yu
+62. Chien-Pao
+63. Roaring Moon (tera)
+64. Espathra
+65. Volcarona? (Tera)
+66. spectrier 
+67. glastrier
 
 **Competitive Tips**
 
