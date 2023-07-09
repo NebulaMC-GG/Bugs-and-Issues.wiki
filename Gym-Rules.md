@@ -97,6 +97,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 66. spectrier 
 67. glastrier
 68. Calyrex shadow and ice rider forms
+
 **Competitive Tips**
 
 
