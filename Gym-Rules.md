@@ -12,7 +12,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 9. Illegally evolved Pokemon are banned (Example: A level 25 Floatzel even though it evolves at 26).
 10. Legendary Pokemon and Ultra Beasts are banned in all normal Vanha gym fights.
 11. Players may use 2 legendary/mythical/ultra beast/paradox pokemon on their team for Vanha Advanced Gyms. Please check the banned Pokemon list to see illegal Pokemon. 
-12. Terastalization is only allowed in Advanced Gyms
+12. Terastalization is only allowed in Advanced Gyms.
 
 **CLAUSES AND BANNED MOVES/ABILITIES**
 
@@ -26,7 +26,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 8. Moody
 9. Arena Trap and Shadow Tag                                                                                                                    
 10. Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
-11. Shed Tail, Last Respects, rage fist, revival blessing
+11. Shed Tail, Last Respects, Rage Fist, Revival Blessing
 
 **BANNED POKEMON** 
 1. Ursaluna
@@ -64,7 +64,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 33. Xerneas
 34. Yveltal
 35. Zekrom
-36. Zygarde 50%, 100, Power construct ability.
+36. Zygarde 50%, 100, Power Construct ability.
 37. Galarian Darmanitan
 38. Dracovish
 39. Magearna
@@ -78,7 +78,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 47. Regigigas
 48. 'Lovely' form pokemon Megas.
 49. 'Geode' form pokemon Megas.
-50. iron jet
+50. Iron Jet
 51. Iron Bundle
 52. Flutter Mane
 53. Palafin
@@ -91,12 +91,11 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 60. Necrozma Blade, Colossus, and Titan
 61. Chi-Yu
 62. Chien-Pao
-63. Roaring Moon (tera)
+63. Roaring Moon (Tera)
 64. Espathra
-65. Volcarona? (Tera)
-66. spectrier 
-67. glastrier
-68. Calyrex shadow and ice rider forms
+65. Volcarona (Tera)
+66. Spectrier
+68. Calyrex Shadow and Ice Rider forms
 
 **Competitive Tips**
 
