@@ -95,8 +95,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 64. Roaring Moon (Tera)
 65. Espathra
 66. Volcarona (Tera)
-67. Spectrier
-68. Calyrex Shadow and Ice Rider forms
+67. Calyrex Shadow and Ice Rider forms
 
 **Competitive Tips**
 
