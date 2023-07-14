@@ -69,32 +69,33 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 38. Dracovish
 39. Magearna
 40. Zacian
-41. Urshifu (Single strike)
-42. Eternatus
-43. Spectrier
-44. Mega-Blastoise 
-45. Mega Machamp
-46. Godoof
-47. Regigigas
-48. 'Lovely' form pokemon Megas.
-49. 'Geode' form pokemon Megas.
-50. Iron Jet
-51. Iron Bundle
-52. Flutter Mane
-53. Palafin
-54. Miraidon
-55. Koraidon
-56. Regieleki (Tera)
-57. Shedinja (Tera)
-58. Dubious Quartz
-59. Paradox Deoxys (All forms)
-60. Necrozma Blade, Colossus, and Titan
-61. Chi-Yu
-62. Chien-Pao
-63. Roaring Moon (Tera)
-64. Espathra
-65. Volcarona (Tera)
-66. Spectrier
+41. Zamazenta-Crowned
+42. Urshifu (Single strike)
+43. Eternatus
+44. Spectrier
+45. Mega-Blastoise 
+46. Mega Machamp
+47. Godoof
+48. Regigigas
+49. 'Lovely' form pokemon Megas.
+50. 'Geode' form pokemon Megas.
+51. Iron Jet
+52. Iron Bundle
+53. Flutter Mane
+54. Palafin
+55. Miraidon
+56. Koraidon
+57. Regieleki (Tera)
+58. Shedinja (Tera)
+59. Dubious Quartz
+60. Paradox Deoxys (All forms)
+61. Necrozma Blade, Colossus, and Titan
+62. Chi-Yu
+63. Chien-Pao
+64. Roaring Moon (Tera)
+65. Espathra
+66. Volcarona (Tera)
+67. Spectrier
 68. Calyrex Shadow and Ice Rider forms
 
 **Competitive Tips**
