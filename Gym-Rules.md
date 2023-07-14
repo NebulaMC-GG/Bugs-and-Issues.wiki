@@ -96,6 +96,7 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 65. Espathra
 66. Volcarona (Tera)
 67. Calyrex Shadow and Ice Rider forms
+68. Landorus-Incarnate
 
 **Competitive Tips**
 
