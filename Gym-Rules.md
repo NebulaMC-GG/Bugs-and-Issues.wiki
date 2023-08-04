@@ -23,80 +23,79 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 5. Species Clause (Players can't have 2 or more Pokemon of the same dex number. For example, a player can have a Slowbro and a Slowking but can't have multiple Rotoms, regardless of form.)
 6. Sleep Clause (If a player has already put a Pokemon on his/her opponent's side to sleep and it is still sleeping, another one can't be put to sleep.)
 7. No Dynamaxing
-8. Moody
-9. Arena Trap, Power Construct, and Shadow Tag.                                                                                                                    
-10. Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
-11. Shed Tail, Last Respects, Rage Fist, Revival Blessing
+8. Arena Trap, Moody, Power Construct, and Shadow Tag.                                                                                                                    
+9. Legends of Arceus special moves, for example, Wave Crash, Victory Dance.
+10. Shed Tail, Last Respects, Rage Fist, Revival Blessing
 
 **BANNED POKEMON** 
 1. Arceus
-2.  Blastoise-Mega
-3.  Blaziken-Mega
-4.  Calyrex Shadow and Ice Rider forms
-5.  Chi-Yu
-6.  Chien-Pao
-7.  Darkrai
-8.  Deoxys
-9.  Dialga
-10.  Dracovish
-11.  Dubious Quartz
-12.  Espathra
-13.  Eternatus
-14.  Flutter Mane
-15.  Galarian Darmanitan
-16.  Genesect
-17.  Gengar-Mega
-18.  'Geode' form Mega Pokemon
-19.  Giratina
-20.  Godoof
-21.  Groudon
-22.  Ho-Oh
-23.  Iron Bundle
-24.  Iron Jet
-25.  Kangaskhan-Mega
-26.  Kartana
-27.  Koraidon
-28.  Kyogre
-29.  Kyurem-Black
-30.  Kyurem-White
-31.  Landorus-Incarnate
-32.  Lucario-Mega
-33.  Lugia
-34.  Lunala
-35.  'Lovely' form Mega Pokemon
-36.  Machamp-Mega
-37.  Magearna
-38.  Marshadow
-39.  Melmetal
-40.  Metagross-Mega
-41.  Mewtwo
-42.  Miraidon
-43.  Naganadel
-44.  Necrozma Blade/Colossus/Titan
-45.  Necrozma Dawn Wings/Dusk Mane
-46.  Palafin
-47.  Palkia
-48.  Paradox Deoxys (All forms)
-49.  Pheromosa
-50.  Rayquaza (includes Mega)
-51.  Regieleki (Tera)
-52.  Regigigas
-53.  Reshiram
-54.  Roaring Moon (Tera)
-55.  Salamence-Mega
-56.  Shaymin-Sky
-57.  Shedinja (Tera)
-58.  Solgaleo
-59.  Spectrier
-60.  Ursaluna
-61.  Urshifu (Single strike)
-62.  Volcarona (Tera)
-63.  Xerneas
-64.  Yveltal
-65.  Zacian
-66.  Zamazenta-Crowned
-67.  Zekrom
-68.  Zygarde 50% and 100%
+2. Blastoise-Mega
+3. Blaziken-Mega
+4. Calyrex Shadow and Ice Rider forms
+5. Chi-Yu
+6. Chien-Pao
+7. Darkrai
+8. Deoxys
+9. Dialga
+10. Dracovish
+11. Dubious Quartz
+12. Espathra
+13. Eternatus
+14. Flutter Mane
+15. Galarian Darmanitan
+16. Genesect
+17. Gengar-Mega
+18. 'Geode' form Mega Pokemon
+19. Giratina
+20. Godoof
+21. Groudon
+22. Ho-Oh
+23. Iron Bundle
+24. Iron Jet
+25. Kangaskhan-Mega
+26. Kartana
+27. Koraidon
+28. Kyogre
+29. Kyurem-Black
+30. Kyurem-White
+31. Landorus-Incarnate
+32. Lucario-Mega
+33. Lugia
+34. Lunala
+35. 'Lovely' form Mega Pokemon
+36. Machamp-Mega
+37. Magearna
+38. Marshadow
+39. Melmetal
+40. Metagross-Mega
+41. Mewtwo
+42. Miraidon
+43. Naganadel
+44. Necrozma Blade/Colossus/Titan
+45. Necrozma Dawn Wings/Dusk Mane
+46. Palafin
+47. Palkia
+48. Paradox Deoxys (All forms)
+49. Pheromosa
+50. Rayquaza (includes Mega)
+51. Regieleki (Tera)
+52. Regigigas
+53. Reshiram
+54. Roaring Moon (Tera)
+55. Salamence-Mega
+56. Shaymin-Sky
+57. Shedinja (Tera)
+58. Solgaleo
+59. Spectrier
+60. Ursaluna
+61. Urshifu (Single strike)
+62. Volcarona (Tera)
+63. Xerneas
+64. Yveltal
+65. Zacian
+66. Zamazenta-Crowned
+67. Zekrom
+68. Zygarde 50% and 100%
 
 **Competitive Tips**
 
