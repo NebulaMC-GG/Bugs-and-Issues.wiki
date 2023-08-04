@@ -29,74 +29,75 @@ Welcome to the NebulaMC gyms! The gyms here are meant to be an introduction to c
 11. Shed Tail, Last Respects, Rage Fist, Revival Blessing
 
 **BANNED POKEMON** 
-1. Ursaluna
+1. Arceus
 2. Blaziken-Mega
-3. Gengar-Mega
-4. Kangaskhan-Mega
-5. Lucario-Mega
-6. Metagross-Mega
-7. Salamence-Mega
-8. Arceus
-9. Darkrai
-10. Deoxys
-11. Dialga
-12. Genesect
-13. Giratina
-14. Groudon
-15. Ho-Oh
-16. Kartana
-17. Kyogre
-18. Kyurem-Black
-19. Kyurem-White
-20. Lugia
-21. Lunala
-22. Marshadow
-23. Melmetal
-24. Mewtwo
-25. Naganadel
-26. Necrozma Dawn Wings/Dusk Mane
-27. Palkia
-28. Pheromosa
-29. Rayquaza (includes Mega)
-30. Reshiram
-31. Shaymin-Sky
-32. Solgaleo
-33. Xerneas
-34. Yveltal
-35. Zekrom
-36. Zygarde 50%, 100, Power Construct ability.
-37. Galarian Darmanitan
-38. Dracovish
-39. Magearna
-40. Zacian
-41. Zamazenta-Crowned
-42. Urshifu (Single strike)
-43. Eternatus
-44. Spectrier
-45. Mega-Blastoise 
-46. Mega Machamp
-47. Godoof
-48. Regigigas
-49. 'Lovely' form pokemon Megas.
-50. 'Geode' form pokemon Megas.
-51. Iron Jet
-52. Iron Bundle
-53. Flutter Mane
-54. Palafin
-55. Miraidon
-56. Koraidon
-57. Regieleki (Tera)
-58. Shedinja (Tera)
-59. Dubious Quartz
-60. Paradox Deoxys (All forms)
-61. Necrozma Blade, Colossus, and Titan
-62. Chi-Yu
-63. Chien-Pao
-64. Roaring Moon (Tera)
-65. Espathra
-66. Volcarona (Tera)
-67. Calyrex Shadow and Ice Rider forms
-68. Landorus-Incarnate
+3. Calyrex Shadow and Ice Rider forms
+4. Chi-Yu
+5. Chien-Pao
+6. Darkrai
+7. Deoxys
+8. Dialga
+9. Dracovish
+10. Dubious Quartz
+11. Espathra
+12. Eternatus
+13. Flutter Mane
+14. Galarian Darmanitan
+15. Genesect
+16. Gengar-Mega
+17. 'Geode' form pokemon Megas
+18. Giratina
+19. Godoof
+20. Groudon
+21. Ho-Oh
+22. Iron Bundle
+23. Iron Jet
+24. Kangaskhan-Mega
+25. Kartana
+26. Koraidon
+27. Kyogre
+28. Kyurem-Black
+29. Kyurem-White
+30. Landorus-Incarnate
+31. Lucario-Mega
+32. Lugia
+33. Lunala
+34. 'Lovely' form pokemon Megas
+35. Magearna
+36. Marshadow
+37. Mega-Blastoise
+38. Mega Machamp
+39. Melmetal
+40. Metagross-Mega
+41. Mewtwo
+42. Miraidon
+43. Naganadel
+44. Necrozma Blade, Colossus, and Titan
+45. Necrozma Dawn Wings/Dusk Mane
+46. Palafin
+47. Palkia
+48. Paradox Deoxys (All forms)
+49. Pheromosa
+50. Rayquaza (includes Mega)
+51. Regieleki (Tera)
+52. Regigigas
+53. Reshiram
+54. Roaring Moon (Tera)
+55. Salamence-Mega
+56. Shaymin-Sky
+57. Shedinja (Tera)
+58. Solgaleo
+59. Spectrier
+60. Ursaluna
+61. Urshifu (Single strike)
+62. Volcarona (Tera)
+63. Xerneas
+64. Yveltal
+65. Zacian
+66. Zamazenta-Crowned
+67. Zekrom
+68. Zygarde 50%, 100, Power Construct ability.
+
 
 **Competitive Tips**
 
