@@ -15,23 +15,26 @@ Agni is home to the Electric type gym, located in the north of the town. The gym
 Electric type Pokémon are weak against Ground attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 25)
-* Dendo Badge
-* ₽10,000
-* [TR08: Thunderbolt]
-* [TR86: Wild Charge]
-* [Choice Band]
-* [Choice Specs]
-* [Choice Scarf]
-* [Air Balloon]
-* [Regular Ability Token]
+* The Heat Badge
+* ₽25,000
+* [TM35: Flamethrower]
+* [TM38: Fire Blast]
+* [Heat Rock]
+* [Weakness Policy]
+* [Power Bracer]
+* [Power Belt]
+* [2x IV Boosters (5 minutes)]
 
 ### Advanced Rewards (Level Limit 100)
-* Megastone Crate Key
-* ₽20,000
-* Electrium-Z
-* [TM14: Thunder Wave]
-* [TR09: Thunder]
-
+* The Volcano Badge
+* ₽65,000
+* Flame Plate
+* Firium-Z
+* [TM43:Overheat]
+* [TR55:Flare Blitz]
+* 2x Shiny Balls
+* Random Legendary
+* Agni Tag
 ___
 
 ### Pokémon Spawning
