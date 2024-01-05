@@ -14,24 +14,31 @@ Kuan-Ti is home to the psychic  type Gym. The gym's Pokémon will all be level 4
 
 psychic type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 45)
-* Seishin badge
-* 14,000
-* 1x future sight
-* 1x destiny knots
-* 1x psyshock
-* 1x Everstone
-* Regular Ability Token
+### Nebula Dex Rewards (Level Limit 100)
+* The Storm badge
+* 25,000
+* TM12: Taunt
+* TM31: Brick Break
+* Punching Glove
+* Eviolite
+* Power Weight
+* Power Anklet
+* EV Yield Booster (30 minutes)
+* Battle Exp Booster (30 minutes)
 
-### Advanced Rewards (Level Limit 100)
-* Cosmetic Crate Key
-* ₽50,000
-* 1x psychinium-Z
-* 1x psychic 
-* 1x calm mind
-1x mind plate
-1x kuan-ti tag
-1x mind badge
+
+### Anything Goes Rewards (Level Limit 100)
+* The Kurai Badge
+* 65,000 Coins
+* Dread Plate
+* Fist Plate
+* TR53: Close Combat
+* TR68: Nasty Plot
+* Darkinium-Z
+* Fightinium-Z
+* 2x Shiny Balls
+* Random Legendary
+
 
 ___
 
