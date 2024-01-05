@@ -27,12 +27,17 @@ Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this i
 * Challenger Tag
 
 ### Advanced Rewards (Level Limit 100)
-* Megastone Crate Key
-* ₽20,000
+* The Jimen Badge
+* ₽65,000
+* Earth Plate
+* Stone Plate
 * Groundium-Z
+* Rockiumz-Z
 * [TR10: Earthquake]
-* [TR67: Earth Power]
-* ₽20,000
+* [TR75: Stone Edge]
+* 2x Shiny Balls
+* Random Legendary
+* Nogrod Tag
 
 ___
 
