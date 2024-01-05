@@ -9,10 +9,11 @@ Kuan-Ti, sitting on an Extreme Hills biome perched by an ocean, the architecture
 
 ## Notable Features
 
-### psychic Gym
-Kuan-Ti is home to the psychic  type Gym. The gym's Pokémon will all be level 40. Challenger's Pokémon may be up to level 45. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Fighting gym in Skadi.
+### Kuan-Ti Gym
 
-psychic type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep this in mind when building a team to take on the gym.
+Kuan-Ti is home to the Dark/Fighting type Gym. A player must have beaten the gym in Nogrod to challenge Kuan-Ti's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Ghost/Ice gym in Skadi.
+
+Dark type Pokémon are weak against Bug, Fairy and Fighting type attacks. Fighting type Pokémon are weak against Flying, Psychic and Fairy type attacks. Keep this in mind when building a team to take on the gym.
 
 ### Nebula Dex Rewards (Level Limit 100)
 * The Storm badge
@@ -26,7 +27,6 @@ psychic type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep thi
 * EV Yield Booster (30 minutes)
 * Battle Exp Booster (30 minutes)
 
-
 ### Anything Goes Rewards (Level Limit 100)
 * The Kurai Badge
 * 65,000 Coins
@@ -38,9 +38,6 @@ psychic type Pokémon are weak against Bug, Fairy and Fighting attacks. Keep thi
 * Fightinium-Z
 * 2x Shiny Balls
 * Random Legendary
-
-
-___
 
 ### Pokémon Spawning
 These will not be the only wild Pokemon you will see in Kuan-Ti, but the following are Pokemon that have a spawner in the town or that you will otherwise see the most of.
