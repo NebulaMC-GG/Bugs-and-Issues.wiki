@@ -13,23 +13,31 @@ Skadi is home to the combo Ghost and Fighting type Gym, located a fair bit east 
 
 Ghost type Pokémon are weak against Dark and Ghost attacks. Fighting type Pokémon are weak against Psychic, Fairy, and Flying attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 65)
-* Gosuto Badge
-* ₽16,000
-* [TM86: Phantom Force]
-* [TM63: Drain Punch]
-* [Life Orb]
-* [Focus Sash]
-* Max Level Token
+### Nebula Dex Rewards (Level Limit 100)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
 
-### Advanced Rewards (Level Limit 100)
-* Cosmetic Crate Key
-* ₽20,000
-* Fightinium-Z
-* [TR33: Shadow Ball]
-* [TR53: Close Combat]
 
-___
+### Anything Goes Rewards (Level Limit 100)
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+*
+* 
+* 
+
 
 ### Enchantment Table
 Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
