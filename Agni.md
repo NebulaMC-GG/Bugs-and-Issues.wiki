@@ -14,9 +14,9 @@ Agni is home to the Electric type gym, located in the north of the town. The gym
 
 Electric type Pokémon are weak against Ground attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 100)
+### Nebula Dex Rewards (Level Limit 100)
 * The Heat Badge
-* ₽25,000
+* 25,000 Coins
 * TM35: Flamethrower
 * TM38: Fire Blast
 * Heat Rock
@@ -25,9 +25,9 @@ Electric type Pokémon are weak against Ground attacks. Keep that in mind when b
 * Power Belt
 * 2x IV Boosters (5 minutes)
 
-### Advanced Rewards (Level Limit 100)
+### Anything Goes Rewards (Level Limit 100)
 * The Volcano Badge
-* ₽65,000
+* 65,000 Coins
 * Flame Plate
 * Firium-Z
 * TM43:Overheat
@@ -35,7 +35,6 @@ Electric type Pokémon are weak against Ground attacks. Keep that in mind when b
 * 2x Shiny Balls
 * Random Legendary
 * Agni Tag
-___
 
 ### Pokémon Spawning
 These will not be the only wild Pokémon you will see in Agni, but the following are Pokémon that have a spawner in the town or that you will otherwise see the most of. 
