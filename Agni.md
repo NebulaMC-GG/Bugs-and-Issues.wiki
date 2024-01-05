@@ -9,7 +9,7 @@ A rare Mesa biome setting in an oasis home to many, Agni encompasses sandy clay 
 
 ## Notable Features
 
-### Electric Gym
+### Agni Gym
 Agni is home to the Fire type gym, located in the north of the town. Players who managed to defeat one of the gym leaders here will be able to challenge the Ground gym in Nogrod.
 
 Fire type Pokémon are weak against Water, Rock and Ground attacks. Keep that in mind when building a team to take on the gym.
