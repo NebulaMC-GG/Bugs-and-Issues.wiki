@@ -39,8 +39,6 @@ Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Rock type P
 * Random Legendary
 * Nogrod Tag
 
-___
-
 ### NPCs 
 
 #### Move Tutor
