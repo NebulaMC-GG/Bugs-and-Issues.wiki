@@ -17,21 +17,21 @@ Electric type Pokémon are weak against Ground attacks. Keep that in mind when b
 ### Normal Rewards (Level Limit 25)
 * The Heat Badge
 * ₽25,000
-* [TM35: Flamethrower]
-* [TM38: Fire Blast]
-* [Heat Rock]
-* [Weakness Policy]
-* [Power Bracer]
-* [Power Belt]
-* [2x IV Boosters (5 minutes)]
+* TM35: Flamethrower
+* TM38: Fire Blast
+* Heat Rock
+* Weakness Policy
+* Power Bracer
+* Power Belt
+* 2x IV Boosters (5 minutes)
 
 ### Advanced Rewards (Level Limit 100)
 * The Volcano Badge
 * ₽65,000
 * Flame Plate
 * Firium-Z
-* [TM43:Overheat]
-* [TR55:Flare Blitz]
+* TM43:Overheat
+* TR55:Flare Blitz
 * 2x Shiny Balls
 * Random Legendary
 * Agni Tag
