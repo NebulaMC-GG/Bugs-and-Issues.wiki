@@ -14,7 +14,7 @@ Agni is home to the Electric type gym, located in the north of the town. The gym
 
 Electric type Pokémon are weak against Ground attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 25)
+### Normal Rewards (Level Limit 100)
 * The Heat Badge
 * ₽25,000
 * TM35: Flamethrower
