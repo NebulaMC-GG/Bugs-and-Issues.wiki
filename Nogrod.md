@@ -9,12 +9,12 @@ A mountainous town dictated by a large series of underground caves. The cavernou
 
 ## Notable Features
  
-### Ground/Rock Gym
-Nogrod is home to the Ground type gym, located on the north wall of the large, open cave on the east side of the city. The gym's Pokémon will all be level 30. Challenger's Pokémon may be up to level 35. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Dark gym in Kuan-Ti.
+### Nogrod Gym
+Nogrod is home to the Ground/Rock type gym, located on the north wall of the large, open cave on the east side of the city. A player must have beaten the gym in Agni to challenge Nogrod's gym. Players who managed to defeat one of the gym leaders here will be able to challenge the Dark/Fighting gym in Kuan-Ti.
 
-Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this in mind when building a team to take on the gym.
+Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Rock type Pokémon are weak to Fighting, Ground, Water, Grass, and Steel type attacks. Keep this in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 100)
+### Nebula Dex Rewards (Level Limit 100)
 * The Boulder Badge
 * ₽25,000
 * TM71: Stone Edge
@@ -26,7 +26,7 @@ Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this i
 * 2x IV Spawn Boosters (10 minutes)
 * Challenger Tag
 
-### Advanced Rewards (Level Limit 100)
+### Anything Goes Rewards (Level Limit 100)
 * The Jimen Badge
 * ₽65,000
 * Earth Plate
