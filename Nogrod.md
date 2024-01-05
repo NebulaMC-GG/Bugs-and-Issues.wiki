@@ -14,14 +14,17 @@ Nogrod is home to the Ground type gym, located on the north wall of the large, o
 
 Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 35)
-* Jimen Badge
-* ₽12,000
-* [TM15: Dig]
-* [TR76: Stealth Rock]
-* [Assault Vest]
-* [Smooth Rock]
-* Form Modifier Token
+### Normal Rewards (Level Limit 100)
+* The Boulder Badge
+* ₽25,000
+* TM71: Stone Edge
+* TM78: Bulldoze
+* Smooth Rock
+* Rocky Helmet
+* Power Lens
+* Power Band
+* 2x IV Spawn Boosters (10 minutes)
+* Challenger Tag
 
 ### Advanced Rewards (Level Limit 100)
 * Megastone Crate Key
@@ -29,6 +32,7 @@ Ground type Pokémon are weak to Water, Grass, and Ice type attacks. Keep this i
 * Groundium-Z
 * [TR10: Earthquake]
 * [TR67: Earth Power]
+* ₽20,000
 
 ___
 
