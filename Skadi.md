@@ -11,7 +11,7 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 ### Skadi Gym
 Skadi is home to the combo Ghost/Ice type Gym, located a fair bit east of the northern lake. A player must also have the Kurai Badge from Kuan-Ti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Fog Badge, will be able to challenge the Water/Grass Gym in Ione.
 
-Ghost type Pokémon are weak against Dark and Ghost attacks. Fighting type Pokémon are weak against Psychic, Fairy, and Flying attacks. Keep that in mind when building a team to take on the gym.
+Ghost type Pokémon are weak against Dark and Ghost attacks. Ice type Pokémon are weak against Fire, Fighting, Rock, and Steel attacks. Keep that in mind when building a team to take on the gym.
 
 ### Nebula Dex Rewards (Level Limit 100)
 * The Fog Badge
