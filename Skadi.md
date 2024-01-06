@@ -35,7 +35,7 @@ Ghost type Pokémon are weak against Dark and Ghost attacks. Fighting type Poké
 * Icium-Z
 * Ghostium-Z
 * 2x Shiny Balls
-* Solar Crate Key
+* Random Legendary
 * Skadi Tag
 
 ### Enchantment Table
