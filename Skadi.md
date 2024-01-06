@@ -8,36 +8,35 @@ The many features of Skadi’s barren, frozen landscape are expansive and not as
 
 ## Notable Features
 
-### Ghost / Fighting Gym
-Skadi is home to the combo Ghost and Fighting type Gym, located a fair bit east of the northern lake. The gym's Pokémon will all be level 50. Challenger's Pokemon may be up to level 55. A player must also have the Kurai Badge from Kuan-Ti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Gosuto Badge, will be able to challenge the Water/Grass Gym in Ione.
+### Skadi Gym
+Skadi is home to the combo Ghost/Ice type Gym, located a fair bit east of the northern lake. A player must also have the Kurai Badge from Kuan-Ti's gym to challenge Skadi's gym. Players who managed to defeat one of the gym leaders here will receive the Fog Badge, will be able to challenge the Water/Grass Gym in Ione.
 
 Ghost type Pokémon are weak against Dark and Ghost attacks. Fighting type Pokémon are weak against Psychic, Fairy, and Flying attacks. Keep that in mind when building a team to take on the gym.
 
 ### Nebula Dex Rewards (Level Limit 100)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-
+* The Fog Badge
+* 25,000 Coins
+* TM14: Blizzard
+* TM65: Shadow Claw
+* Icy Rock
+* Life Orb
+* Destiny Knot
+* Everstone
+* Player Exp Booster (30 minutes)
+* Hidden Ability Spawns Booster (30 minutes)
 
 ### Anything Goes Rewards (Level Limit 100)
-* 
-* 
-* 
-* 
-* 
-* 
-* 
-*
-* 
-* 
-
+* The Kasai Badge
+* 65,000 Coins
+* Spooky Plate
+* Icicle Plate
+* TR05: Ice Beam
+* TR53: Shadow Ball
+* Icium-Z
+* Ghostium-Z
+* 2x Shiny Balls
+* Solar Crate Key
+* Skadi Tag
 
 ### Enchantment Table
 Skadi is one of the few places in the adventure map to offer an enchantment table capable of giving level 30 enchantments. The others being Tesla and Arvandor. The table is located inside the alchemist's shop at coordinates 489, 79, -960, on the east side of the town.
