@@ -13,21 +13,30 @@ Tesla is home to the Electric/Flying type gym, located in the building with smok
 
 Electric type Pokémon are weak against Ground type attacks. Flying type Pokémon are weak against Rock, Electric, and Ice type attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 85)
-* Doku Badge
-* ₽18,000
-* [TR78: Sludge Wave]
-* [TM40: Aerial Ace]
-* [Heavy-Duty Boots]
-* [Throat Spray]
-* Hidden Ability Token
+### Nebula Dex Rewards (Level Limit 100)
+* The Dendo Badge
+* 25,000 Coins
+* TM62: Acrobatics
+* TM72: Volt Switch
+* Heavy-Duty Boots
+* Electric Seed
+* Assault Vest
+* Choice Band
+* Boss Spawns Booster
+* Hidden Ability Spawns Booster
 
-### Advanced Rewards (Level Limit 100)
-* Solar Crate Key
-* ₽20,000
-* Flyinium-Z
-* [TR66: Brave Bird]
-* [TR22: Sludge Bomb]
+### Anything Goes Rewards (Level Limit 100)
+* The Zephyr Badge
+* 65,000 Coins
+* Zap
+* Sky Plate
+* TR08: Thunderbolt
+* TR66: Brave Bird
+* Flynium-Z
+* Electrium-Z
+* 2 Shiny Balls
+* Random Legendary
+* Tesla Tag
 
 ___
 
