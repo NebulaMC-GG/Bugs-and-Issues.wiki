@@ -21,7 +21,7 @@ Psychic type Pokémon are weak against Ghost, Dark and Bug type attacks. Fairy t
 * The Yosei Badge
 * 25,000 Coins
 * TM04: Calm Mind
-* T?M99: Dazzling Gleam
+* TM99: Dazzling Gleam
 * Psychic Seed
 * Misty Seed
 * Choice Specs
