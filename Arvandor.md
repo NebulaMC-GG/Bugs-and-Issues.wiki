@@ -12,26 +12,36 @@ Among rolling, grassy hills, one might find the serene village of Arvandor. As y
 
 ## Notable Features
 
-### Bug / Fairy Gym
-Arvandor is home to the combo Bug and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. The gym's Pokémon will all be level 70. Challenger's Pokémon may be up to level 75. A player must also have the Kusa Badge from Ione's gym to challenge Arvandor's gym. Players who managed to defeat one of the gym leaders here will receive the Yosei Badge, which they'll need to challenge the Electric/Flying Gym in Tesla.
+### Arvandor Gym
+Arvandor is home to the combo Psychic and Fairy type Gym, located towards the left side of town inside a cave with a giant tree. A player must also have the Kusa Badge from Ione's gym to challenge Arvandors gym. Players who managed to defeat one of the gym leaders here will receive the Yosei Badge, which they'll need to challenge the Electric/Flying Gym in Tesla.
 
-Bug type Pokémon are weak against Flying, Fire and Rock attacks. Fairy type Pokémon are weak to Poison and Steel attacks. Keep that in mind when building a team to take on the gym.
+Psychic type Pokémon are weak against Ghost, Dark and Bug type attacks. Fairy type Pokémon are weak to Poison and Steel type attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 75)
-* Yosei Badge
-* ₽18,000
-* [TR61: Bug Buzz]
-* [TR92: Dazzling Gleam]
-* [White Herb]
-* [Red Card]
-* Random Max IV Token
+### Nebula Dex Rewards (Level Limit 100)
+* The Yosei Badge
+* 25,000 Coins
+* TM04: Calm Mind
+* T?M99: Dazzling Gleam
+* Psychic Seed
+* Misty Seed
+* Choice Specs
+* Light Clay
+* Player Exp Booster
+* Battle Exp Booster
+* Vanquisher Tag
 
-### Advanced Rewards (Level Limit 100)
-* Solar Crate Key
-* ₽20,000
-* Buginium-Z
-* [TR61: Bug Buzz]
-* [TR90: Play Rough]
+### Anything Goes Rewards (Level Limit 100)
+* The Soul Badge
+* 65,000 Coins
+* Pixie Plate
+* Mind Plate
+* TR11: Psychic
+* TR90: Play Rough
+* Psychium-Z
+* Fairium-Z
+* 2 Shiny Balls
+* Random Legendary
+* Arvandor Tag
 
 ___
 
