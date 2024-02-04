@@ -9,26 +9,35 @@ With a central water pump in the middle of the town, flowing all the way down fr
 ## Notable Features
 Formerly sitting atop the gleaming ocean, the council of Ione have decided on a more defensive formation for their new location. Built based on the stairs, connecting stairways were built between each level to ensure that the stairways may be removed to segregate the threat based on height.
 
-### Water / Grass Gym
-Ione is home to the Water/Grass type gym, located at the top edge of town. The gym's Pokémon will all be level 60. Challenger's Pokémon may be up to level 65. A player must also have the Gosuto Badge from Skadi's gym to challenge Ione's gym. Players who managed to defeat one of the gym leaders here will receive the Kusa Badge, which is needed to challenge the Bug/Fairy Gym in Arvandor. The gym leaders here prefer double battles.
+### Ione Gym
+Ione is home to the Water/Grass type gym, located at the top edge of town. A player must also have the  Badge from Skadi's gym to challenge Ione's gym. Players who managed to defeat one of the gym leaders here will receive the Kusa Badge, which is needed to challenge the Psychic/Fairy Gym in Arvandor.
 
 Water type Pokémon are weak against Grass and Electric attacks. Grass type Pokemon are weak against Flying, Bug, and Fire attacks. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 55)
-* Kusa Badge
-* ₽18,000
-* [TR65: Energy Ball]
-* [TR84: Scald]
-* [Leftovers]
-* [Eviolite]
-* Growth Modifier Token
+### Nebula Dex Rewards (Level Limit 100)
+* The Kusa Badge
+* 25,000 Coins
+* TM53: Energy Ball
+* TM55: Scald
+* Damp Rock
+* Leftovers
+* Grassy Seed
+* Mirror Herb
+* Boss Spawns Booster
+* Shiny Spawns Booster
 
-### Advanced Rewards (Level Limit 100)
-* Cosmetic Crate Key
-* ₽20,000
+### Anything Goes Rewards (Level Limit 100)
+* The Rain Badge
+* 65,000 Coins
+* Splash Plate
+* Meadow Plate
+* TR03: Hydro Pump
+* TR71: Leaf Storm
 * Waterium-Z
-* [TR03: Hydro Pump]
-* [TM28: Giga Drain]
+* Grassium-Z
+* 2 Shiny Balls
+* Random Legendary
+* Ione Tag
 
 ___
 
