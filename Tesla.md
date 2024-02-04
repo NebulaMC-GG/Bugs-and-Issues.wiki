@@ -8,10 +8,10 @@ A new trend has hit the city, that for forecasting the future. It has taken such
 
 ## Notable Features
 
-### Poison / Flying Gym
-Tesla is home to the Poison/Flying type gym, located in the building with smoke coming out of it on the top floor. The gym's Pokémon will all be level 80. Challenger's Pokémon may be up to level 85. A player must also have the Yosei Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Doku Badge, which is needed to challenge the Dragon/Steel Gym in Highrift.
+### Tesla Gym
+Tesla is home to the Electric/Flying type gym, located in the building with smoke coming out of it on the top floor. A player must also have the Yosei Badge from Arvandor's gym to challenge Tesla's gym. Players who managed to defeat one of the gym leaders here will receive the Doku Badge, which is needed to challenge the Dragon/Steel Gym in Highrift.
 
-Poison type Pokémon are weak against Ground and Psychic attacks. Flying type Pokémon are weak against Rock, Electric, and Ice attacks. Keep that in mind when building a team to take on the gym.
+Electric type Pokémon are weak against Ground type attacks. Flying type Pokémon are weak against Rock, Electric, and Ice type attacks. Keep that in mind when building a team to take on the gym.
 
 ### Normal Rewards (Level Limit 85)
 * Doku Badge
