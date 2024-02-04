@@ -8,28 +8,37 @@ Towering above the ocean, Highrift oversees a Taiga and gravel beach, and is sur
 
 ## Notable Features
 
-### Dragon / Steel Gym
-Highrift is home to the Dragon/Steel type gym, located in the giant building in town. The gym's Pokémon will all be level 90. Challenger's Pokémon may be up to level 95. A player must also have the Doku Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Legend Badge, which is needed to enter the Elite 4.
+### Highrift Gym
+Highrift is home to the Dragon/Steel type gym, located in the giant building in town. A player must also have the Dendo Badge from Tesla's gym to challenge Highrift's gym. Players who managed to defeat one of the gym leaders here will receive the Doragon Badge, which is needed to enter the Elite 4.
 
 Dragon type Pokémon are weak against Dragon, Ice, and Fairy attacks. Steel type Pokémon are weak against Fighting, Ground, and Fire types. Keep that in mind when building a team to take on the gym.
 
-### Normal Rewards (Level Limit 95)
-* Doragon Badge
-* ₽18,000
-* [TR62: Dragon Pulse]
-* [TR79: Heavy Slam]
-* [Shed Shell]
-* [Quick Claw]
-* Nature Token
-* Shiny Token
+### Nebula Dex Rewards (Level Limit 100)
+* The Doragon Badge
+* 25,000 Coins
+* TM02: Dragon Claw
+* TM91: Flash Cannon
+* Loaded Dice
+* Booster Energy
+* Focus Sash
+* Choice Scarf
+* Shiny Spawns Booster
+* Hidden Ability Spawns Booster
+* Nature Modifier
+* Conqueror Tag
 
-### Advanced Rewards (Level Limit 100)
-* Astral Crate Key
-* ₽20,000
+### Anything Goes Rewards (Level Limit 100)
+* The Rising Badge
+* 65,000 Coins
+* Draco Plate
+* Iron Plate
+* TR24: Outrage
+* TR70: Flash Cannon
 * Dragonium-Z
-* [TR24: Outrage]
-* [TR70: Flash Cannon]
-* [Red Card]
+* Steelium-Z
+* 2 Shiny Balls
+* Random Legendary
+* Highrift Tag
 
 ___
 
